@@ -1,0 +1,152 @@
+{
+  "voice": "0.76*am_puck + 0.24*af_heart",
+  "speed": 1.12,
+  "podcastWarmth": true,
+  "sentencePause": 0.16,
+  "clausePause": 0.08,
+  "fps": 30,
+  "maxWordsPerPage": 3,
+  "leadPadMs": 30,
+  "tailPadMs": 70,
+  "outputDir": "public/audio/story-railroad-vo",
+  "cues": [
+    {
+      "id": "beat-01-hook",
+      "tailPadMs": 140,
+      "tokens": [
+        "He",
+        "sawed",
+        { "display": "gaps", "spoken": "gaps", "pageBreakAfter": true },
+        "into",
+        "a",
+        { "display": "railroad", "spoken": "railroad", "pageBreakAfter": true },
+        "every",
+        { "display": "39", "spoken": "thirty-nine" },
+        "feet."
+      ]
+    },
+    {
+      "id": "beat-02-race",
+      "text": "You see, two companies are racing to build a railroad along a canyon so deep you can't see the bottom. And whoever finishes first gets the whole country's business.",
+      "pageBreaksAfterWordIndex": [1, 4, 7, 10, 13, 16, 19, 22, 25, 28]
+    },
+    {
+      "id": "beat-03a-boss",
+      "tokens": [
+        "And",
+        "he's",
+        { "display": "the", "spoken": "the", "pageBreakAfter": true },
+        "youngest",
+        { "display": "engineer", "spoken": "engineer", "pageBreakAfter": true },
+        { "display": "on the", "spoken": "on the" },
+        { "display": "job.", "spoken": "job.", "pageBreakAfter": true },
+        "When",
+        "his",
+        { "display": "boss", "spoken": "boss", "pageBreakAfter": true },
+        "sees",
+        "a",
+        { "display": "finger-wide", "spoken": "finger-wide", "pageBreakAfter": true },
+        "gap",
+        "between",
+        { "display": "every", "spoken": "every", "pageBreakAfter": true },
+        "single",
+        { "display": "rail,", "spoken": "rail,", "pageBreakAfter": true },
+        "his",
+        "face",
+        "goes",
+        "purple."
+      ]
+    },
+    {
+      "id": "beat-03b-boss-yell",
+      "voice": "0.74*am_fenrir + 0.26*am_michael",
+      "speed": 1.09,
+      "text": "You're wrecking my railroad!",
+      "pageBreaksAfterWordIndex": [1]
+    },
+    {
+      "id": "beat-03c-refuse",
+      "tailPadMs": 120,
+      "text": "But he won't close a single one.",
+      "pageBreaksAfterWordIndex": [3]
+    },
+    {
+      "id": "beat-04-clickety",
+      "text": "The other company lays their rails end to end, perfectly smooth, and finishes first. Their trains glide across the canyon without a sound, while his go clickety-clack over every gap. The newspapers start calling it the clickety-clack line, and everyone switches to the quiet trains.",
+      "pageBreaksAfterWordIndex": [2, 5, 8, 10, 13, 16, 19, 22, 25, 28, 30, 33, 36, 38, 41]
+    },
+    {
+      "id": "beat-05a-summer",
+      "text": "Then summer comes, and something weird happens. His gaps start shrinking. In May, you can fit a coin in them. By July, barely a sheet of paper. And his boss is thrilled.",
+      "pageBreaksAfterWordIndex": [2, 6, 10, 13, 17, 20, 22, 26, 29]
+    },
+    {
+      "id": "beat-05b-boss-smug",
+      "voice": "0.74*am_fenrir + 0.26*am_michael",
+      "speed": 1.07,
+      "text": "See? Even your gaps know you were wrong.",
+      "pageBreaksAfterWordIndex": [2, 5]
+    },
+    {
+      "id": "beat-06-climax",
+      "tailPadMs": 420,
+      "tokens": [
+        { "display": "Meanwhile,", "spoken": "Meanwhile,", "pageBreakAfter": true },
+        { "display": "on the", "spoken": "on the" },
+        "perfect",
+        { "display": "railroad,", "spoken": "railroad,", "pageBreakAfter": true },
+        "the",
+        { "display": "rails", "spoken": "rails", "pageBreakAfter": true },
+        "have",
+        "started",
+        { "display": "groaning", "spoken": "groaning", "pageBreakAfter": true },
+        { "display": "in the", "spoken": "in the" },
+        "afternoon",
+        { "display": "sun,", "spoken": "sun,", "pageBreakAfter": true },
+        "pushing",
+        "against",
+        "each",
+        { "display": "other", "spoken": "other", "pageBreakAfter": true },
+        "like",
+        "they",
+        { "display": "want", "spoken": "want", "pageBreakAfter": true },
+        "to",
+        "get",
+        { "display": "out.", "spoken": "out.", "pageBreakAfter": true },
+        { "display": "On the", "spoken": "On the" },
+        "hottest",
+        { "display": "day", "spoken": "day", "pageBreakAfter": true },
+        "anyone",
+        "can",
+        { "display": "remember,", "spoken": "remember,", "pageBreakAfter": true },
+        "his",
+        "gaps",
+        "finally",
+        { "display": "close,", "spoken": "close,", "pageBreakAfter": true },
+        "rail",
+        "touching",
+        { "display": "rail.", "spoken": "rail.", "pageBreakAfter": true },
+        "And",
+        "halfway",
+        { "display": "across", "spoken": "across", "pageBreakAfter": true },
+        "the",
+        { "display": "canyon,", "spoken": "canyon,", "pageBreakAfter": true },
+        "the",
+        "perfect",
+        { "display": "railroad", "spoken": "railroad", "pageBreakAfter": true },
+        "kicks",
+        "sideways",
+        "like",
+        "a",
+        { "display": "snake", "spoken": "snake", "pageBreakAfter": true },
+        "right",
+        "as",
+        "a",
+        { "display": "train", "spoken": "train", "pageBreakAfter": true },
+        "rolls",
+        "onto",
+        "it!"
+      ]
+    }
+  ]
+}

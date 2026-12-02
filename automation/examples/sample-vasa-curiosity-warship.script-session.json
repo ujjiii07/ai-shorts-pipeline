@@ -1,0 +1,12 @@
+{
+  "episodeId": "sample-vasa-curiosity-warship",
+  "draftHistory": [
+    {
+      "sha256": "ee4520aaa4fdc11d05a256c80b1ba24f1660afc78b16af09721e39ea751e2edc",
+      "observedAt": "2026-11-15T09:03:13.498772",
+      "validationErrors": []
+    }
+  ],
+  "critiqueHistory": [],
+  "draftV1Sha256": "ee4520aaa4fdc11d05a256c80b1ba24f1660afc78b16af09721e39ea751e2edc"
+}

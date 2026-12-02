@@ -1,0 +1,34 @@
+{
+ "title": "Chanakya Niti: The Four Silent Laws of Power",
+ "takes": [
+  {"take": "T01_open", "lines": [
+   {"id": 1, "text": "In the Arthashastra, Chanakya revealed the true secret of supreme dominion.",
+    "spoken": "In the Arthashastra, Chanakya revealed the true secret of supreme dominion.",
+    "hero": "the title, set big on stone", "typed": "THE 4 SILENT LAWS", "gap_after": 0.8},
+   {"id": 2, "text": "The greatest power is the strike no adversary ever foresaw.",
+    "spoken": "The greatest power is the strike no adversary ever foresaw.",
+    "hero": "ancient decree card with royal seal", "typed": "STATECRAFT", "gap_after": 0.8}
+  ]},
+  {"take": "T02_law_one", "lines": [
+   {"id": 3, "text": "Law one: conceal every intention until completion. Announce the victory, never the tactic.",
+    "spoken": "Law one: conceal every intention until completion. Announce the victory, never the tactic.",
+    "hero": "card LAW I · SILENCE", "typed": "CONCEALED INTENT", "gap_after": 0.8}
+  ]},
+  {"take": "T03_law_two", "lines": [
+   {"id": 4, "text": "Law two: even a harmless serpent must display wrath. Perceived lethality deters conflict.",
+    "spoken": "Law two: even a harmless serpent must display wrath. Perceived lethality deters conflict.",
+    "hero": "card LAW II · PERCEPTION", "typed": "DISPLAYED POWER", "gap_after": 0.8}
+  ]},
+  {"take": "T04_law_three", "lines": [
+   {"id": 5, "text": "Law three: scrutinize every advisor in isolation. True loyalty surfaces only in distress.",
+    "spoken": "Law three: scrutinize every advisor in isolation. True loyalty surfaces only in distress.",
+    "hero": "card LAW III · SCRUTINY", "typed": "LOYALTY TEST", "gap_after": 0.8}
+  ]},
+  {"take": "T05_close", "lines": [
+   {"id": 6, "text": "This is ancient wisdom preserved in the vault. Master yourself before you master nations.",
+    "spoken": "This is ancient wisdom preserved in the vault. Master yourself before you master nations.",
+    "hero": "pull back to the full strategic board", "typed": "NITIVAULT", "gap_after": 1.2}
+  ]}
+ ],
+ "fact_notes": ["Chanakya Pandit, Arthashastra treatise on statecraft and diplomacy."]
+}

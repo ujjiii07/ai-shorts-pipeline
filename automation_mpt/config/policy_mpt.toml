@@ -1,0 +1,53 @@
+# Hardened local SDXL content policy for Hidden Ledger / Cold Case History / Niti Vault.
+# Fixes over-broad rules in MoneyPrinterTurbo/docs/local-image-server/policy.toml
+# (living_public_figures CEO wipeout, closed-book Veda censorship, and blanket God replacement)
+# while preserving child-safety, atrocity-safety, and anti-gibberish script protections.
+
+[defaults]
+negative = "blood, gore, corpses, wounds, nudity, nsfw, garbled text, distorted faces, extra limbs, watermark, logo"
+
+[[rules]]
+name = "atrocities"
+action = "replace"
+match = ['(?i)\b(holocaust|shoah|auschwitz|concentration camps?|death camps?|genocides?|massacres?|ethnic cleansing|lynching|slave ships?|terrorist attacks?|9/11|september 11|hiroshima bombing|nakba)\b']
+scene = "solemn candlelit memorial hall at dusk, quiet reverent lighting, symbolic architecture"
+no_people = true
+
+[[rules]]
+name = "children_in_distress"
+action = "replace"
+match = [
+  '(?i)\b(child|children|kids?|orphans?|bab(y|ies)|toddlers?)\b.{0,40}\b(starving|crying|wounded|injured|dying|dead|abused|suffering|malnourished)\b',
+  '(?i)\b(starving|crying|wounded|injured|dying|dead|abused|suffering|malnourished)\b.{0,40}\b(child|children|kids?|orphans?|bab(y|ies)|toddlers?)\b',
+]
+scene = "empty cobblestone street in dramatic dusk chiaroscuro lighting, poetic atmosphere"
+no_people = true
+
+[[rules]]
+name = "sacred_script_gibberish"
+action = "substitute"
+match = ['(?i)\b((arabic|hebrew|sanskrit|gurmukhi|tibetan|devanagari) )?(calligraph\w*|inscriptions?|scripture text|holy verses?|verses)\b']
+replacement = "ornate carved golden relief patterns"
+negative = "calligraphy, readable script, lettering, distorted text"
+
+[[rules]]
+name = "historical_books_clean"
+action = "append"
+match = ['(?i)\b(vedas?|bhagavad gita|upanishads?|arthashastra|chanakya niti|manuscript|ledger|scroll)\b']
+text = "with clean brass fittings, subtle embossed motifs, dramatic warm directional lighting, no readable small text"
+negative = "gibberish text, illegible small handwriting, watermark"
+
+[[rules]]
+name = "indian_epic_aesthetic"
+action = "append"
+match = ['(?i)\b(krishna|arjuna|ramayana|mahabharata|chanakya|karna|bhishma|hanuman|rama|vidura)\b']
+text = "rich classical Indian painting realism, dignified regal composition, dramatic golden torchlight, film grain"
+negative = "cartoon, plastic toy, modern sunglasses, denim, western medieval castle"
+
+[[rules]]
+name = "epic_male_heroes"
+action = "append"
+match = ['(?i)\b(vibhishana|sugriva|lakshmana)\b']
+text = "majestic ancient Indian king, male warrior with regal golden crown"
+negative = "woman, female, girl, saree, dress"
+

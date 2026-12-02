@@ -1,0 +1,301 @@
+{
+  "episodeId": "cch-snowball-cat-dna",
+  "channelId": "cold-case-history",
+  "category": "forensic-mysteries",
+  "language": "en",
+  "topicTitle": "How One White Cat Hair Became the First Animal DNA to Catch a Killer",
+  "visualMode": "option-a",
+  "visualModeRationale": "Cold Case History uses option-a pure atmospheric 2.5D stratified depth parallax across 8 dark forensic scenes to preserve full-frame visual tension without upper-third HUD clutter.",
+  "styleBible": "Gritty true-crime documentary realism, moody Prince Edward Island twilight and tungsten crime-lab chiaroscuro, shallow depth of field, rich 35mm film grain, deep obsidian shadows in lower third for captions, strictly no text, no watermark, no blood, no gore",
+  "sources": [
+    "Menotti-Raymond, M. A., David, V. A., & O'Brien, S. J. (1997). Pet cat hair implicates murder suspect. Nature, 386(6627), 774.",
+    "R. v. Beamish (1996), Supreme Court of Prince Edward Island, Canada"
+  ],
+  "bgmSpec": {
+    "track": "output022.mp3",
+    "mood": "cold-case-history",
+    "gainDb": 0.0
+  },
+  "narration": {
+    "voice": "am_michael",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": [
+          {"display": "How", "spoken": "How"},
+          {"display": "did", "spoken": "did"},
+          {"display": "a", "spoken": "a"},
+          {"display": "killer", "spoken": "killer"},
+          {"display": "leave", "spoken": "leave"},
+          {"display": "zero", "spoken": "zero"},
+          {"display": "human", "spoken": "human"},
+          {"display": "clues,", "spoken": "clues,"},
+          {"display": "yet", "spoken": "yet"},
+          {"display": "get", "spoken": "get"},
+          {"display": "trapped", "spoken": "trapped"},
+          {"display": "by", "spoken": "by"},
+          {"display": "a", "spoken": "a"},
+          {"display": "single", "spoken": "single"},
+          {"display": "stray", "spoken": "stray"},
+          {"display": "white", "spoken": "white"},
+          {"display": "cat", "spoken": "cat"},
+          {"display": "hair?", "spoken": "hair?"}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "When", "spoken": "When"},
+          {"display": "Shirley", "spoken": "Shirley"},
+          {"display": "Duguay", "spoken": "Duguay"},
+          {"display": "vanished", "spoken": "vanished"},
+          {"display": "on", "spoken": "on"},
+          {"display": "Prince", "spoken": "Prince"},
+          {"display": "Edward", "spoken": "Edward"},
+          {"display": "Island", "spoken": "Island"},
+          {"display": "in", "spoken": "in"},
+          {"display": "1994,", "spoken": "nineteen ninety four,"},
+          {"display": "police", "spoken": "police"},
+          {"display": "found", "spoken": "found"},
+          {"display": "her", "spoken": "her"},
+          {"display": "abandoned", "spoken": "abandoned"},
+          {"display": "car", "spoken": "car"},
+          {"display": "with", "spoken": "with"},
+          {"display": "its", "spoken": "its"},
+          {"display": "plates", "spoken": "plates"},
+          {"display": "stripped.", "spoken": "stripped."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Near", "spoken": "Near"},
+          {"display": "her", "spoken": "her"},
+          {"display": "shallow", "spoken": "shallow"},
+          {"display": "forest", "spoken": "forest"},
+          {"display": "grave,", "spoken": "grave,"},
+          {"display": "searchers", "spoken": "searchers"},
+          {"display": "found", "spoken": "found"},
+          {"display": "a", "spoken": "a"},
+          {"display": "discarded", "spoken": "discarded"},
+          {"display": "leather", "spoken": "leather"},
+          {"display": "jacket", "spoken": "jacket"},
+          {"display": "with", "spoken": "with"},
+          {"display": "27", "spoken": "twenty seven"},
+          {"display": "white", "spoken": "white"},
+          {"display": "hairs", "spoken": "hairs"},
+          {"display": "clinging", "spoken": "clinging"},
+          {"display": "to", "spoken": "to"},
+          {"display": "its", "spoken": "its"},
+          {"display": "lining.", "spoken": "lining."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Her", "spoken": "Her"},
+          {"display": "estranged", "spoken": "estranged"},
+          {"display": "partner", "spoken": "partner"},
+          {"display": "Douglas", "spoken": "Douglas"},
+          {"display": "Beamish", "spoken": "Beamish"},
+          {"display": "lived", "spoken": "lived"},
+          {"display": "with", "spoken": "with"},
+          {"display": "a", "spoken": "a"},
+          {"display": "white", "spoken": "white"},
+          {"display": "cat", "spoken": "cat"},
+          {"display": "named", "spoken": "named"},
+          {"display": "Snowball—yet", "spoken": "Snowball, yet"},
+          {"display": "no", "spoken": "no"},
+          {"display": "forensic", "spoken": "forensic"},
+          {"display": "lab", "spoken": "lab"},
+          {"display": "could", "spoken": "could"},
+          {"display": "match", "spoken": "match"},
+          {"display": "cat", "spoken": "cat"},
+          {"display": "DNA.", "spoken": "D N A."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "So", "spoken": "So"},
+          {"display": "Canadian", "spoken": "Canadian"},
+          {"display": "detectives", "spoken": "detectives"},
+          {"display": "sent", "spoken": "sent"},
+          {"display": "Snowball's", "spoken": "Snowball's"},
+          {"display": "sample", "spoken": "sample"},
+          {"display": "and", "spoken": "and"},
+          {"display": "one", "spoken": "one"},
+          {"display": "jacket", "spoken": "jacket"},
+          {"display": "hair", "spoken": "hair"},
+          {"display": "root", "spoken": "root"},
+          {"display": "to", "spoken": "to"},
+          {"display": "geneticist", "spoken": "geneticist"},
+          {"display": "Marilyn", "spoken": "Marilyn"},
+          {"display": "Menotti-Raymond", "spoken": "Menotti Raymond"},
+          {"display": "in", "spoken": "in"},
+          {"display": "Maryland.", "spoken": "Maryland."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Her", "spoken": "Her"},
+          {"display": "team", "spoken": "team"},
+          {"display": "mapped", "spoken": "mapped"},
+          {"display": "feline", "spoken": "feline"},
+          {"display": "short", "spoken": "short"},
+          {"display": "tandem", "spoken": "tandem"},
+          {"display": "repeats,", "spoken": "repeats,"},
+          {"display": "then", "spoken": "then"},
+          {"display": "tested", "spoken": "tested"},
+          {"display": "20", "spoken": "twenty"},
+          {"display": "random", "spoken": "random"},
+          {"display": "island", "spoken": "island"},
+          {"display": "cats", "spoken": "cats"},
+          {"display": "to", "spoken": "to"},
+          {"display": "prove", "spoken": "prove"},
+          {"display": "those", "spoken": "those"},
+          {"display": "rare", "spoken": "rare"},
+          {"display": "markers", "spoken": "markers"},
+          {"display": "weren't", "spoken": "weren't"},
+          {"display": "coincidence.", "spoken": "coincidence."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "The", "spoken": "The"},
+          {"display": "hair", "spoken": "hair"},
+          {"display": "matched", "spoken": "matched"},
+          {"display": "Snowball's", "spoken": "Snowball's"},
+          {"display": "DNA", "spoken": "D N A"},
+          {"display": "profile", "spoken": "profile"},
+          {"display": "exactly,", "spoken": "exactly,"},
+          {"display": "making", "spoken": "making"},
+          {"display": "courtroom", "spoken": "courtroom"},
+          {"display": "history", "spoken": "history"},
+          {"display": "in", "spoken": "in"},
+          {"display": "1996", "spoken": "nineteen ninety six"},
+          {"display": "as", "spoken": "as"},
+          {"display": "animal", "spoken": "animal"},
+          {"display": "genetics", "spoken": "genetics"},
+          {"display": "convicted", "spoken": "convicted"},
+          {"display": "Beamish", "spoken": "Beamish"},
+          {"display": "of", "spoken": "of"},
+          {"display": "murder.", "spoken": "murder."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "One", "spoken": "One"},
+          {"display": "shed", "spoken": "shed"},
+          {"display": "pet", "spoken": "pet"},
+          {"display": "hair", "spoken": "hair"},
+          {"display": "changed", "spoken": "changed"},
+          {"display": "forensic", "spoken": "forensic"},
+          {"display": "history", "spoken": "history"},
+          {"display": "forever.", "spoken": "forever."},
+          {"display": "Follow", "spoken": "Follow"},
+          {"display": "for", "spoken": "for"},
+          {"display": "more", "spoken": "more"},
+          {"display": "cold", "spoken": "cold"},
+          {"display": "cases—would", "spoken": "cases, would"},
+          {"display": "you", "spoken": "you"},
+          {"display": "trust", "spoken": "trust"},
+          {"display": "pet", "spoken": "pet"},
+          {"display": "DNA", "spoken": "D N A"},
+          {"display": "in", "spoken": "in"},
+          {"display": "court?", "spoken": "court?"}
+        ]
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Macro forensic crime-lab photograph of a single smooth thin white filament resting diagonally across a clean rectangular clear glass slide on dark black slate, cool cyan spotlight, deep obsidian shadows below, shallow depth of field",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.04, "volume": 0.34}],
+      "widget": null
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Side-profile photograph of a single abandoned dark 1990s sedan parked crookedly in tall wet weeds along a misty Prince Edward Island dirt road at dusk, unlit dark body, fog swirling around tall evergreen pines, deep obsidian lower third",
+      "sfx": [{"file": "whoosh.wav", "offsetProgress": 0.06, "volume": 0.25}],
+      "widget": null
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Overhead close-up of a weathered black leather jacket sleeve and shoulder lying flat on wet brown pine needles on a dark forest floor at night, cool detective flashlight spotlight illuminating tiny faint white wisps across the smooth dark leather grain, deep shadows below",
+      "sfx": [{"file": "whoosh.wav", "offsetProgress": 0.08, "volume": 0.24}],
+      "widget": null
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Fluffy white domestic cat sitting alertly on a dimly lit wooden farmhouse windowsill overlooking dark evergreen woods at dusk, cool moonlight rim light, atmospheric true-crime documentary look, dark foreground",
+      "sfx": [{"file": "bow-twang.wav", "offsetProgress": 0.14, "volume": 0.25}],
+      "widget": null
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Medium documentary portrait of a female geneticist wearing eyeglasses and a smooth solid black knit turtleneck sweater inside a dark blue-lit 1990s molecular genetics laboratory, glowing blue racks of glass sample tubes in blurred background, moody cinematic shadows",
+      "sfx": [{"file": "whoosh.wav", "offsetProgress": 0.06, "volume": 0.23}],
+      "widget": null
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "Evening documentary photograph of two healthy stray tabby cats sitting apart on wet wooden farmhouse porch steps on Prince Edward Island in soft blue twilight mist, clear natural eyes, evergreen trees behind, deep foreground shadow, no candles",
+      "sfx": [{"file": "bow-twang.wav", "offsetProgress": 0.20, "volume": 0.22}],
+      "widget": null
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "orbit_right",
+      "imagePrompt": "Dramatic close-mid photograph of an illuminated dark oak courtroom witness stand and wooden jury rail under a warm overhead spotlight, plain dark mahogany wood paneling behind, deep obsidian shadows in lower third, solemn empty courtroom",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.18, "volume": 0.30}],
+      "widget": null
+    },
+    {
+      "id": "beat-08",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Classic black-and-brass optical laboratory microscope standing alone on a bare dark obsidian slate table, angled metal ocular eyepiece at top, clean rectangular glass slide resting flat on the metal stage, warm amber side lighting from off-camera, dark background",
+      "sfx": [{"file": "ding.wav", "offsetProgress": 0.30, "volume": 0.18}],
+      "widget": null
+    }
+  ],
+  "seo": {
+    "coverHeadline": "ONE CAT HAIR CAUGHT HIM",
+    "youtube": {
+      "title": "How One White Cat Hair Became the First Animal DNA to Catch a Killer",
+      "description": "In 1994, investigators on Prince Edward Island found 27 white hairs clinging to a discarded leather jacket—and traced them to a pet cat named Snowball. Discover how geneticist Marilyn Menotti-Raymond pioneered feline STR DNA profiling to secure the world's first animal DNA murder conviction in 1996.\n\n#ColdCaseHistory #ForensicScience #AnimalDNA #TrueCrime #Shorts #Mystery",
+      "hashtags": ["#ColdCaseHistory", "#ForensicScience", "#AnimalDNA", "#TrueCrime", "#Shorts", "#Mystery"]
+    },
+    "instagram": {
+      "caption": "27 white hairs on a leather jacket changed forensic science forever. When Canadian police couldn't match feline DNA in 1994, a genetics lab in Maryland tested Snowball the cat—and 20 random island cats—to prove an exact match in court.\n\nSave this case file and follow @coldcasehistoryhq for more real forensic breakthroughs.\n\n#coldcasehistory #forensicscience #truecrimecommunity #animaldna #snowballthecat #forensics #coldcase #crimehistory #dnaprofiling #unbelievablefacts #realcrime #investigations #mysteryreels #historyfacts #sciencefacts #crimelab #detectivework",
+      "hashtags": [
+        "#coldcasehistory",
+        "#forensicscience",
+        "#truecrimecommunity",
+        "#animaldna",
+        "#snowballthecat",
+        "#forensics",
+        "#coldcase",
+        "#crimehistory",
+        "#dnaprofiling",
+        "#unbelievablefacts",
+        "#realcrime",
+        "#investigations",
+        "#mysteryreels",
+        "#historyfacts",
+        "#sciencefacts",
+        "#crimelab",
+        "#detectivework"
+      ]
+    },
+    "facebook": {
+      "title": "How One White Cat Hair Solved a Murder Using Animal DNA",
+      "description": "No lab in Canada could test cat DNA in 1994—until one breakthrough in Maryland matched 27 white hairs on a jacket to a pet named Snowball. Share this with someone who loves true-crime science.\n\n#ColdCaseHistory #ForensicScience #TrueCrime #AnimalDNA #History",
+      "hashtags": ["#ColdCaseHistory", "#ForensicScience", "#TrueCrime", "#AnimalDNA", "#History"]
+    }
+  }
+}

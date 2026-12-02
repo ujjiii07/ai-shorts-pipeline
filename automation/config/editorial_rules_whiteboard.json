@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-16",
+  "channelId": "draw-the-concept",
+  "audio": {
+    "defaultVoice": "am_michael",
+    "defaultRate": "+4%",
+    "defaultPitch": "+0Hz",
+    "bannedSfxSubstrings": ["shankh", "conch", "heavy_bass_drop"],
+    "allowedSfxFiles": ["paper-whoosh.wav", "pencil-sketch.wav", "chime.wav", "click.wav"],
+    "notes": "Calm, intellectual, high-clarity voice with tactile sketch and paper friction SFX."
+  },
+  "hooks": {
+    "structure": "4_step_napkin_concept",
+    "requiredSteps": [
+      "1 counter_intuitive_truth",
+      "2 physical_visual_metaphor",
+      "3 schematic_breakdown",
+      "4 actionable_takeaway"
+    ],
+    "requireCuriosityGapHook": true,
+    "requirePhysicalVisualMetaphors": true,
+    "minPhysicalMetaphors": 3,
+    "requireClosingCommentCta": true,
+    "preferredEnglishCommentCta": "Have you used this model? Comment below!",
+    "notes": "Every whiteboard script must anchor abstract ideas onto concrete drawable metaphors (e.g. scales, funnels, flywheels, circuits, domino cascades). Never use abstract prose without a drawable object."
+  },
+  "duration": {
+    "minBeats": 4,
+    "maxBeats": 6,
+    "targetMinSec": 30,
+    "targetIdealMaxSec": 45,
+    "hardMaxSec": 60,
+    "minWordsProduction": 75,
+    "maxWordsProduction": 125,
+    "estimatedWps": 2.5
+  },
+  "visuals": {
+    "engine": "whiteboard",
+    "backgroundColor": "#F5EBD7",
+    "strokeColor": "#1A1622",
+    "accentColors": ["#D9534F", "#FF8A3D", "#4FC3F7"],
+    "forbidEmbeddedTextImage": true,
+    "forbid3DTextures": true,
+    "requireParchmentBackground": true,
+    "verticalSafeZone": {
+      "width": 1080,
+      "height": 1920,
+      "centralBox": [0, 656, 1080, 608],
+      "topSafeZone": [0, 120, 1080, 400],
+      "bottomSafeZone": [0, 1520, 1080, 400]
+    }
+  },
+  "critic": {
+    "minScoreToApprove": 8,
+    "maxScoreWithoutIssuesCap": 9,
+    "requireAdversarialRevisionPass": true,
+    "minRound1Improvements": 2,
+    "forbidLightweightCriticModels": true,
+    "notes": "Script Critic validates that each step has a concrete visual sketch descriptor before approval."
+  },
+  "publishing": {
+    "youtubeSelfDeclaredMadeForKids": false,
+    "defaultCategory": "27",
+    "defaultHashtags": [
+      "#MentalModels",
+      "#Productivity",
+      "#Psychology",
+      "#VisualNotes",
+      "#WhiteboardExplainer",
+      "#Shorts"
+    ]
+  }
+}

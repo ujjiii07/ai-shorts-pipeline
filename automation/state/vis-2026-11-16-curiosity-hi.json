@@ -1,0 +1,82 @@
+{
+  "round": 1,
+  "mp4Sha256": "8d1f3e44dea66a48291c7d9ee08b2754ef014c10fc8d6467f95991876f383605",
+  "propsSha256": "ea727edc8d3b9f5b86741f12f66f269f715cb5b0e14f4b6554bea20380adc5c3",
+  "episodeSha256": "970f191ee9179a3d56df4369250c2c91c46bbf626d1344317e2ec7a9e84b2a6f",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited all 3 SFX cues in props.json; only approved audio effects (whoosh, ding, boom) are present. Zero shankh or conch audio detected."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-16/morning/curiosity-hi-am-cold-welding-space-vacuum-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Centered stylized explorer character, brilliant white radiant sun disc, and sailing vessel silhouette in deep blue cosmos.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Pulsing cyan atom model at right, deep space rocket silhouette, and illuminated celestial star sphere.",
+      "characterFraming": "Scientist speaker framed at center bottom with distinct silhouette and full margin safety.",
+      "captionLegibility": "Hinglish curiosity hook captions are prominent, high contrast, and highlighted in yellow.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-vacuum-clash",
+      "visiblePropsObserved": "Spinning yellow-accented gear assembly centered against starry vacuum background.",
+      "characterFraming": "Balanced two-character composition with worried engineer on left and excited scientist speaking on right.",
+      "captionLegibility": "Cold welding explanation captions display cleanly in lower third with yellow word highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-atomic-secret",
+      "visiblePropsObserved": "Rotating Earth globe prop on right and pulsing green atomic lattice model in laboratory environment.",
+      "characterFraming": "Scientist character is cleanly framed on the left with natural posture and zero prop collision.",
+      "captionLegibility": "Protective oxygen layer explanation captions have crisp white font and yellow highlights.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-satellite-crisis",
+      "visiblePropsObserved": "Red-accented jammed gear mechanism and distressed rocket model shaking in vacuum.",
+      "characterFraming": "Worried engineer character framed with expressive facial features and proper margin clearance.",
+      "captionLegibility": "Seized satellite components narration rendered in bold legible text above bottom boundary.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-golden-solution",
+      "visiblePropsObserved": "Spinning golden gear system and pulsing Gold Coating solution banner prop.",
+      "characterFraming": "Engineer character stands confidently in speaking role with zero occlusion.",
+      "captionLegibility": "Gold plating technical solution captions are clearly readable with yellow keyword timing.",
+      "defects": []
+    },
+    {
+      "beatIndex": 6,
+      "beatId": "beat-06-cta",
+      "visiblePropsObserved": "Spinning Earth globe and cyan pulsing atomic model under cosmic celestial lighting.",
+      "characterFraming": "Scientist speaker framed cleanly at bottom margin with proper foot clearance.",
+      "captionLegibility": "Final question and Comment kijiye! call to action are prominent and easy to read.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Flawless Hindi curiosity reel render with bold yellow headline highlights, unobstructed character framing, and verified clean audio cues."
+}

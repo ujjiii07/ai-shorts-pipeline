@@ -1,0 +1,986 @@
+{
+  "episodeId": "pm-kuber-ka-golden-trap-kyun-amrit-bhi-khatarnak-ha",
+  "channelId": "niti-vault",
+  "category": "mythology-strategy",
+  "language": "hinglish",
+  "topicTitle": "Kuber Ka Golden Trap: Kyun Amrit Bhi Khatarnak Hai?",
+  "visualMode": "option-a",
+  "styleBible": "cinematic atmospheric 9:16 documentary style, dark uncluttered lower third",
+  "bgmSpec": {
+    "track": "procedural:mythology-epic",
+    "mood": "mythology-strategy",
+    "gainDb": 0.0
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Atmospheric close-up of a golden ancient coin resting beside a cracked clay cup on a dark stone floor, moody amber rim lighting, shallow depth of field",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.04,
+          "volume": 0.34
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Wide shot of a vast underground cavern filled with piles of gold and jewels under dim blue torchlight, ancient stone pillars in the background",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.45,
+          "volume": 0.28
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Close-up of a mythical creature with glowing eyes looking at a chest overflowing with wealth, shadows dancing on the walls behind",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.82,
+          "volume": 0.34
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Medium shot of a weary king leaning on a staff surrounded by empty treasure chests in a cold stone room, rain visible outside the window",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.12,
+          "volume": 0.25
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Abstract composition of swirling dust particles forming a silhouette of a deity holding a noose, dark background with faint golden glow",
+      "sfx": [
+        {
+          "file": "bow-twang.wav",
+          "offsetProgress": 0.65,
+          "volume": 0.3
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Low angle shot of a massive golden door slowly opening to reveal a blinding light, dust motes floating in the air inside the corridor",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.55,
+          "volume": 0.28
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "High angle shot of a small pot of water reflecting a bright star in the night sky, peaceful ripples disturbing the surface slowly",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.18,
+          "volume": 0.25
+        }
+      ],
+      "widget": null
+    }
+  ],
+  "narration": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": [
+          {
+            "display": "Kya",
+            "spoken": "Kya"
+          },
+          {
+            "display": "aapko",
+            "spoken": "aapko"
+          },
+          {
+            "display": "pata",
+            "spoken": "pata"
+          },
+          {
+            "display": "hai,",
+            "spoken": "hai,"
+          },
+          {
+            "display": "Kyun",
+            "spoken": "Kyun"
+          },
+          {
+            "display": "Kuber",
+            "spoken": "Kuber"
+          },
+          {
+            "display": "ne",
+            "spoken": "ne"
+          },
+          {
+            "display": "amrit",
+            "spoken": "amrit"
+          },
+          {
+            "display": "ke",
+            "spoken": "ke"
+          },
+          {
+            "display": "shikhar",
+            "spoken": "shikhar"
+          },
+          {
+            "display": "par",
+            "spoken": "par"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "chhupa",
+            "spoken": "chhupa"
+          },
+          {
+            "display": "hua",
+            "spoken": "hua"
+          },
+          {
+            "display": "zakhm",
+            "spoken": "zakhm"
+          },
+          {
+            "display": "banaya",
+            "spoken": "banaya"
+          },
+          {
+            "display": "tha",
+            "spoken": "tha"
+          },
+          {
+            "display": "jo",
+            "spoken": "jo"
+          },
+          {
+            "display": "har",
+            "spoken": "har"
+          },
+          {
+            "display": "dhanya",
+            "spoken": "dhanya"
+          },
+          {
+            "display": "ko",
+            "spoken": "ko"
+          },
+          {
+            "display": "khaufnak",
+            "spoken": "khaufnak"
+          },
+          {
+            "display": "suraj",
+            "spoken": "suraj"
+          },
+          {
+            "display": "ki",
+            "spoken": "ki"
+          },
+          {
+            "display": "tarah",
+            "spoken": "tarah"
+          },
+          {
+            "display": "lagta",
+            "spoken": "lagta"
+          },
+          {
+            "display": "hai.",
+            "spoken": "hai."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Kyunki",
+            "spoken": "Kyunki"
+          },
+          {
+            "display": "jab",
+            "spoken": "jab"
+          },
+          {
+            "display": "bhi",
+            "spoken": "bhi"
+          },
+          {
+            "display": "koi",
+            "spoken": "koi"
+          },
+          {
+            "display": "bhagwan",
+            "spoken": "bhagwan"
+          },
+          {
+            "display": "us",
+            "spoken": "us"
+          },
+          {
+            "display": "teer",
+            "spoken": "teer"
+          },
+          {
+            "display": "se",
+            "spoken": "se"
+          },
+          {
+            "display": "chheenega",
+            "spoken": "chheenega"
+          },
+          {
+            "display": "toh",
+            "spoken": "toh"
+          },
+          {
+            "display": "uska",
+            "spoken": "uska"
+          },
+          {
+            "display": "manohar",
+            "spoken": "manohar"
+          },
+          {
+            "display": "swarg",
+            "spoken": "swarg"
+          },
+          {
+            "display": "hi",
+            "spoken": "hi"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "bechara",
+            "spoken": "bechara"
+          },
+          {
+            "display": "kaanpne",
+            "spoken": "kaanpne"
+          },
+          {
+            "display": "wala",
+            "spoken": "wala"
+          },
+          {
+            "display": "dard",
+            "spoken": "dard"
+          },
+          {
+            "display": "bhara,",
+            "spoken": "bhara,"
+          },
+          {
+            "display": "sookha",
+            "spoken": "sookha"
+          },
+          {
+            "display": "hua",
+            "spoken": "hua"
+          },
+          {
+            "display": "khilona",
+            "spoken": "khilona"
+          },
+          {
+            "display": "ban",
+            "spoken": "ban"
+          },
+          {
+            "display": "kar",
+            "spoken": "kar"
+          },
+          {
+            "display": "rukega.",
+            "spoken": "rukega."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Aaj",
+            "spoken": "Aaj"
+          },
+          {
+            "display": "hum",
+            "spoken": "hum"
+          },
+          {
+            "display": "dekhte",
+            "spoken": "dekhte"
+          },
+          {
+            "display": "hain",
+            "spoken": "hain"
+          },
+          {
+            "display": "ki",
+            "spoken": "ki"
+          },
+          {
+            "display": "kaise",
+            "spoken": "kaise"
+          },
+          {
+            "display": "har",
+            "spoken": "har"
+          },
+          {
+            "display": "rang-biranga",
+            "spoken": "rang-biranga"
+          },
+          {
+            "display": "jeevan",
+            "spoken": "jeevan"
+          },
+          {
+            "display": "us",
+            "spoken": "us"
+          },
+          {
+            "display": "andhere",
+            "spoken": "andhere"
+          },
+          {
+            "display": "ghar",
+            "spoken": "ghar"
+          },
+          {
+            "display": "mein",
+            "spoken": "mein"
+          },
+          {
+            "display": "apni",
+            "spoken": "apni"
+          },
+          {
+            "display": "jaan",
+            "spoken": "jaan"
+          },
+          {
+            "display": "daal",
+            "spoken": "daal"
+          },
+          {
+            "display": "kar",
+            "spoken": "kar"
+          },
+          {
+            "display": "bhi",
+            "spoken": "bhi"
+          },
+          {
+            "display": "abhi",
+            "spoken": "abhi"
+          },
+          {
+            "display": "tak",
+            "spoken": "tak"
+          },
+          {
+            "display": "usi",
+            "spoken": "usi"
+          },
+          {
+            "display": "ke",
+            "spoken": "ke"
+          },
+          {
+            "display": "paas",
+            "spoken": "paas"
+          },
+          {
+            "display": "hi",
+            "spoken": "hi"
+          },
+          {
+            "display": "rootha",
+            "spoken": "rootha"
+          },
+          {
+            "display": "hai.",
+            "spoken": "hai."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Yeh",
+            "spoken": "Yeh"
+          },
+          {
+            "display": "woh",
+            "spoken": "woh"
+          },
+          {
+            "display": "ghanta",
+            "spoken": "ghanta"
+          },
+          {
+            "display": "hai",
+            "spoken": "hai"
+          },
+          {
+            "display": "jo",
+            "spoken": "jo"
+          },
+          {
+            "display": "kabhi",
+            "spoken": "kabhi"
+          },
+          {
+            "display": "na",
+            "spoken": "na"
+          },
+          {
+            "display": "chhukega",
+            "spoken": "chhukega"
+          },
+          {
+            "display": "aur",
+            "spoken": "aur"
+          },
+          {
+            "display": "jiske",
+            "spoken": "jiske"
+          },
+          {
+            "display": "andar",
+            "spoken": "andar"
+          },
+          {
+            "display": "se",
+            "spoken": "se"
+          },
+          {
+            "display": "nikalne",
+            "spoken": "nikalne"
+          },
+          {
+            "display": "wala",
+            "spoken": "wala"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "anokha",
+            "spoken": "anokha"
+          },
+          {
+            "display": "awaz",
+            "spoken": "awaz"
+          },
+          {
+            "display": "har",
+            "spoken": "har"
+          },
+          {
+            "display": "insaan",
+            "spoken": "insaan"
+          },
+          {
+            "display": "ko",
+            "spoken": "ko"
+          },
+          {
+            "display": "apne",
+            "spoken": "apne"
+          },
+          {
+            "display": "kanoon",
+            "spoken": "kanoon"
+          },
+          {
+            "display": "ka",
+            "spoken": "ka"
+          },
+          {
+            "display": "dard",
+            "spoken": "dard"
+          },
+          {
+            "display": "samajhne",
+            "spoken": "samajhne"
+          },
+          {
+            "display": "par",
+            "spoken": "par"
+          },
+          {
+            "display": "majboor",
+            "spoken": "majboor"
+          },
+          {
+            "display": "karega.",
+            "spoken": "karega."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Jab",
+            "spoken": "Jab"
+          },
+          {
+            "display": "Kuber",
+            "spoken": "Kuber"
+          },
+          {
+            "display": "ne",
+            "spoken": "ne"
+          },
+          {
+            "display": "us",
+            "spoken": "us"
+          },
+          {
+            "display": "raat",
+            "spoken": "raat"
+          },
+          {
+            "display": "mein",
+            "spoken": "mein"
+          },
+          {
+            "display": "apna",
+            "spoken": "apna"
+          },
+          {
+            "display": "jaadu",
+            "spoken": "jaadu"
+          },
+          {
+            "display": "chhupa",
+            "spoken": "chhupa"
+          },
+          {
+            "display": "liya",
+            "spoken": "liya"
+          },
+          {
+            "display": "tha",
+            "spoken": "tha"
+          },
+          {
+            "display": "toh",
+            "spoken": "toh"
+          },
+          {
+            "display": "usne",
+            "spoken": "usne"
+          },
+          {
+            "display": "socha",
+            "spoken": "socha"
+          },
+          {
+            "display": "tha",
+            "spoken": "tha"
+          },
+          {
+            "display": "ki",
+            "spoken": "ki"
+          },
+          {
+            "display": "ab",
+            "spoken": "ab"
+          },
+          {
+            "display": "koi",
+            "spoken": "koi"
+          },
+          {
+            "display": "bhi",
+            "spoken": "bhi"
+          },
+          {
+            "display": "isse",
+            "spoken": "isse"
+          },
+          {
+            "display": "bacha",
+            "spoken": "bacha"
+          },
+          {
+            "display": "nahi",
+            "spoken": "nahi"
+          },
+          {
+            "display": "aur",
+            "spoken": "aur"
+          },
+          {
+            "display": "sab",
+            "spoken": "sab"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "hi",
+            "spoken": "hi"
+          },
+          {
+            "display": "sookhe",
+            "spoken": "sookhe"
+          },
+          {
+            "display": "huye",
+            "spoken": "huye"
+          },
+          {
+            "display": "sapne",
+            "spoken": "sapne"
+          },
+          {
+            "display": "mein",
+            "spoken": "mein"
+          },
+          {
+            "display": "doob",
+            "spoken": "doob"
+          },
+          {
+            "display": "jayenge.",
+            "spoken": "jayenge."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Isliye",
+            "spoken": "Isliye"
+          },
+          {
+            "display": "aaj",
+            "spoken": "aaj"
+          },
+          {
+            "display": "tak",
+            "spoken": "tak"
+          },
+          {
+            "display": "har",
+            "spoken": "har"
+          },
+          {
+            "display": "insaan",
+            "spoken": "insaan"
+          },
+          {
+            "display": "ko",
+            "spoken": "ko"
+          },
+          {
+            "display": "yaad",
+            "spoken": "yaad"
+          },
+          {
+            "display": "hai",
+            "spoken": "hai"
+          },
+          {
+            "display": "ki",
+            "spoken": "ki"
+          },
+          {
+            "display": "agar",
+            "spoken": "agar"
+          },
+          {
+            "display": "wo",
+            "spoken": "wo"
+          },
+          {
+            "display": "amrit",
+            "spoken": "amrit"
+          },
+          {
+            "display": "piyega",
+            "spoken": "piyega"
+          },
+          {
+            "display": "toh",
+            "spoken": "toh"
+          },
+          {
+            "display": "uska",
+            "spoken": "uska"
+          },
+          {
+            "display": "dil",
+            "spoken": "dil"
+          },
+          {
+            "display": "kaise",
+            "spoken": "kaise"
+          },
+          {
+            "display": "tod",
+            "spoken": "tod"
+          },
+          {
+            "display": "diya",
+            "spoken": "diya"
+          },
+          {
+            "display": "gaya",
+            "spoken": "gaya"
+          },
+          {
+            "display": "tha",
+            "spoken": "tha"
+          },
+          {
+            "display": "aur",
+            "spoken": "aur"
+          },
+          {
+            "display": "ab",
+            "spoken": "ab"
+          },
+          {
+            "display": "wo",
+            "spoken": "wo"
+          },
+          {
+            "display": "kabhi",
+            "spoken": "kabhi"
+          },
+          {
+            "display": "wapas",
+            "spoken": "wapas"
+          },
+          {
+            "display": "nahi",
+            "spoken": "nahi"
+          },
+          {
+            "display": "aayega.",
+            "spoken": "aayega."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Agar",
+            "spoken": "Agar"
+          },
+          {
+            "display": "aapko",
+            "spoken": "aapko"
+          },
+          {
+            "display": "lagta",
+            "spoken": "lagta"
+          },
+          {
+            "display": "hai",
+            "spoken": "hai"
+          },
+          {
+            "display": "ki",
+            "spoken": "ki"
+          },
+          {
+            "display": "yeh",
+            "spoken": "yeh"
+          },
+          {
+            "display": "sirf",
+            "spoken": "sirf"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "kahani",
+            "spoken": "kahani"
+          },
+          {
+            "display": "hai",
+            "spoken": "hai"
+          },
+          {
+            "display": "toh",
+            "spoken": "toh"
+          },
+          {
+            "display": "galti",
+            "spoken": "galti"
+          },
+          {
+            "display": "ho",
+            "spoken": "ho"
+          },
+          {
+            "display": "gayi",
+            "spoken": "gayi"
+          },
+          {
+            "display": "kyunki",
+            "spoken": "kyunki"
+          },
+          {
+            "display": "har",
+            "spoken": "har"
+          },
+          {
+            "display": "lafz",
+            "spoken": "lafz"
+          },
+          {
+            "display": "mein",
+            "spoken": "mein"
+          },
+          {
+            "display": "ek",
+            "spoken": "ek"
+          },
+          {
+            "display": "nayi",
+            "spoken": "nayi"
+          },
+          {
+            "display": "duniya",
+            "spoken": "duniya"
+          },
+          {
+            "display": "chupi",
+            "spoken": "chupi"
+          },
+          {
+            "display": "hui",
+            "spoken": "hui"
+          },
+          {
+            "display": "hai",
+            "spoken": "hai"
+          },
+          {
+            "display": "jo",
+            "spoken": "jo"
+          },
+          {
+            "display": "aapko",
+            "spoken": "aapko"
+          },
+          {
+            "display": "hamesha",
+            "spoken": "hamesha"
+          },
+          {
+            "display": "ke",
+            "spoken": "ke"
+          },
+          {
+            "display": "liye",
+            "spoken": "liye"
+          },
+          {
+            "display": "rokne",
+            "spoken": "rokne"
+          },
+          {
+            "display": "wali",
+            "spoken": "wali"
+          },
+          {
+            "display": "hai.",
+            "spoken": "hai."
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "coverHeadline": "KUBER'S GOLDEN TRAP: WHY AMRIT IS DEAD",
+    "youtube": {
+      "title": "Kuber Ka Golden Trap: Kyun Amrit Bhi Khatarnak Hai? #Shorts",
+      "description": "Discover the ancient wisdom of Kubera and why wealth without balance leads to downfall. A mythological strategy for modern life.",
+      "hashtags": [
+        "#Kuber",
+        "#Mythology",
+        "#WealthStrategy",
+        "#NitiVault",
+        "#HinglishShorts",
+        "#FinancialFreedom",
+        "#AncientWisdom",
+        "#LifeLessons"
+      ]
+    },
+    "instagram": {
+      "caption": "Kya aap bhi ameer hokar gareeb mehsoos kar rahe hain? 🤔 Kubera ki kahani se seekhein asli taqat kahan chupi hai. #NitiVault #Mythology #WealthMindset",
+      "hashtags": [
+        "#Kuber",
+        "#Mythology",
+        "#WealthStrategy",
+        "#NitiVault",
+        "#HinglishShorts",
+        "#FinancialFreedom",
+        "#AncientWisdom",
+        "#LifeLessons",
+        "#Motivation",
+        "#SuccessTips",
+        "#IndianMyths",
+        "#Storytelling",
+        "#Wisdom",
+        "#Growth",
+        "#Mindset"
+      ],
+      "title": "Kuber Ka Golden Trap: Kyun Amrit Bhi Khatarnak Hai?",
+      "description": "Kuber Ka Golden Trap: Kyun Amrit Bhi Khatarnak Hai?"
+    },
+    "facebook": {
+      "title": "Kuber Ka Golden Trap: Kyun Amrit Bhi Khatarnak Hai?",
+      "description": "Discover the ancient wisdom of Kubera and why wealth without balance leads to downfall. Tag someone who needs this lesson!",
+      "hashtags": [
+        "#Kuber",
+        "#Mythology",
+        "#WealthStrategy"
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "Survivorship Bias: Why Studying Winners Blindfolds You. Panel 1: Returning WWII bomber plane covered in bullet impact marks across wings and tail; Panel 2: Protective steel armor plate snapping over vulnerable engine nacelle and cockpit; Panel 3: Two-branch flowchart showing wings hit landing safely vs engine hit crashing into sea; Panel 4: Iceberg diagram showing 20% visible peak vs 80% submerged silent graveyard of failures.",
+  "sceneDurationMs": 40248,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Returning Bomber with Bullet Holes",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive premise: engineers analyzing bullet holes on returning bomber wings and tails",
+      "subtitle": "In World War Two, engineers analyzed returning bomber planes riddled with bullet holes across their wings and tails, preparing to add armor where the damage was thickest.",
+      "type": "structure",
+      "region": {
+        "x": 80,
+        "y": 60,
+        "width": 920,
+        "height": 470
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 200,
+        "durationMs": 9494,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 80],
+        "end": [540, 510],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Armor Placement on Vulnerable Engines and Cockpit",
+      "sequence": 2,
+      "narrativeRole": "Statistician Abraham Wald insight: armor belongs where the bullet holes are absent",
+      "subtitle": "Statistician Abraham Wald stopped them. The bullet holes only showed where a plane could be shot and still survive. The missing armor belonged on the engines and cockpit.",
+      "type": "structure",
+      "region": {
+        "x": 80,
+        "y": 510,
+        "width": 920,
+        "height": 460
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 9844,
+        "durationMs": 9393,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 520],
+        "end": [540, 950],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Two-Branch Flowchart: Return vs Ocean Crash",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: missing data held the truth of lost planes",
+      "subtitle": "Because planes shot in the engines crashed and never made it back. The missing data held the real truth: when you only study survivors, you mistake survival scars for the secret to success.",
+      "type": "structure",
+      "region": {
+        "x": 80,
+        "y": 980,
+        "width": 920,
+        "height": 470
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 19387,
+        "durationMs": 10836,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 990],
+        "end": [540, 1430],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Submerged Iceberg: Graveyard of Failures",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: study the invisible graveyard beneath the surface + comment question CTA",
+      "subtitle": "Don't copy the habits of lucky billionaires. Study the silent graveyard of failures beneath the surface. Have you spotted survivorship bias around you? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 80,
+        "y": 1460,
+        "width": 920,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 30373,
+        "durationMs": 9375,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 1470],
+        "end": [540, 1880],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

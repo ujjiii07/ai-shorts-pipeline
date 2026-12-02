@@ -1,0 +1,2584 @@
+{
+  "uploads": [
+    {
+      "publishedAt": "2026-11-12T14:08:13",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-cold-case-lindbergh-wood-forensics",
+      "mp4Sha256": "d556e163e5aba3ab9e8254e7addd977ab8d75a4b0c82f335639e84789883af45",
+      "remoteId": "pk307maLnEA"
+    },
+    {
+      "publishedAt": "2026-11-12T14:09:49",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-cold-case-lindbergh-wood-forensics",
+      "mp4Sha256": "d556e163e5aba3ab9e8254e7addd977ab8d75a4b0c82f335639e84789883af45",
+      "remoteId": "17997163628848355"
+    },
+    {
+      "publishedAt": "2026-11-12T14:10:10",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-cold-case-lindbergh-wood-forensics",
+      "mp4Sha256": "d556e163e5aba3ab9e8254e7addd977ab8d75a4b0c82f335639e84789883af45",
+      "remoteId": "1637469407822479"
+    },
+    {
+      "publishedAt": "2026-11-12T14:10:25",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-economist-decoy",
+      "mp4Sha256": "6d0bb037f3c8eccd933e7773db36d62bfc03936c6ea3b4ebca4370bd21f0781f",
+      "remoteId": "Lq84xHPKmJ8"
+    },
+    {
+      "publishedAt": "2026-11-12T14:12:24",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-economist-decoy",
+      "mp4Sha256": "6d0bb037f3c8eccd933e7773db36d62bfc03936c6ea3b4ebca4370bd21f0781f",
+      "remoteId": "18402317668205941"
+    },
+    {
+      "publishedAt": "2026-11-12T14:12:43",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-economist-decoy",
+      "mp4Sha256": "6d0bb037f3c8eccd933e7773db36d62bfc03936c6ea3b4ebca4370bd21f0781f",
+      "remoteId": "29532843293012932"
+    },
+    {
+      "publishedAt": "2026-11-12T14:12:57",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-arjuna-krishna-choice",
+      "mp4Sha256": "53c89cbca971190a11bfa7e47485524bb99c55eaa053b5be133a0df9131db104",
+      "remoteId": "-37SLQwCwgY"
+    },
+    {
+      "publishedAt": "2026-11-12T14:14:08",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-arjuna-krishna-choice",
+      "mp4Sha256": "53c89cbca971190a11bfa7e47485524bb99c55eaa053b5be133a0df9131db104",
+      "remoteId": "18183048838443355"
+    },
+    {
+      "publishedAt": "2026-11-12T14:14:30",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-arjuna-krishna-choice",
+      "mp4Sha256": "53c89cbca971190a11bfa7e47485524bb99c55eaa053b5be133a0df9131db104",
+      "remoteId": "1606275983982582"
+    },
+    {
+      "publishedAt": "2026-11-12T20:10:26",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-juliane-koepcke-survival",
+      "mp4Sha256": "6bdb158c52307676379eb2fa1d1ac28c6e76841433bc8d0f6d422ff921e20e7c",
+      "remoteId": "DPNa5Tdq7Y8"
+    },
+    {
+      "publishedAt": "2026-11-12T20:11:49",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-juliane-koepcke-survival",
+      "mp4Sha256": "6bdb158c52307676379eb2fa1d1ac28c6e76841433bc8d0f6d422ff921e20e7c",
+      "remoteId": "18390949852228079"
+    },
+    {
+      "publishedAt": "2026-11-12T20:12:15",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-juliane-koepcke-survival",
+      "mp4Sha256": "6bdb158c52307676379eb2fa1d1ac28c6e76841433bc8d0f6d422ff921e20e7c",
+      "remoteId": "1161695799676890"
+    },
+    {
+      "publishedAt": "2026-11-12T20:12:24",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-contract-trap",
+      "mp4Sha256": "41f6e17e95a9ba34bddf78d019ff4ff72fdec1ad0bc0ec48101166ece2909d86",
+      "remoteId": "JjPVsmZ6-nM"
+    },
+    {
+      "publishedAt": "2026-11-12T20:13:49",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-contract-trap",
+      "mp4Sha256": "41f6e17e95a9ba34bddf78d019ff4ff72fdec1ad0bc0ec48101166ece2909d86",
+      "remoteId": "18037630667905743"
+    },
+    {
+      "publishedAt": "2026-11-12T20:14:05",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-contract-trap",
+      "mp4Sha256": "41f6e17e95a9ba34bddf78d019ff4ff72fdec1ad0bc0ec48101166ece2909d86",
+      "remoteId": "920908517774008"
+    },
+    {
+      "publishedAt": "2026-11-12T20:14:17",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-hot-khichdi",
+      "mp4Sha256": "83ac4d608c0b0ba8174ab97e9da7bccce717bb6ca7c7ca7d6fb2277609307909",
+      "remoteId": "No3W_PrzzKI"
+    },
+    {
+      "publishedAt": "2026-11-12T20:15:29",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-hot-khichdi",
+      "mp4Sha256": "83ac4d608c0b0ba8174ab97e9da7bccce717bb6ca7c7ca7d6fb2277609307909",
+      "remoteId": "18099467912438087"
+    },
+    {
+      "publishedAt": "2026-11-12T20:15:48",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-12",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-hot-khichdi",
+      "mp4Sha256": "83ac4d608c0b0ba8174ab97e9da7bccce717bb6ca7c7ca7d6fb2277609307909",
+      "remoteId": "4673952096168565"
+    },
+    {
+      "publishedAt": "2026-11-13T12:03:16",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-cold-case-hyatt-regency-collapse",
+      "mp4Sha256": "19e1b58c57dc79c9092d788efaf97c6619c834c2e40c4f09b4d950a7cefe706b",
+      "remoteId": "mnr0otmmy6k"
+    },
+    {
+      "publishedAt": "2026-11-13T12:05:07",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-cold-case-hyatt-regency-collapse",
+      "mp4Sha256": "19e1b58c57dc79c9092d788efaf97c6619c834c2e40c4f09b4d950a7cefe706b",
+      "remoteId": "18120828791009487"
+    },
+    {
+      "publishedAt": "2026-11-13T12:05:21",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-cold-case-hyatt-regency-collapse",
+      "mp4Sha256": "19e1b58c57dc79c9092d788efaf97c6619c834c2e40c4f09b4d950a7cefe706b",
+      "remoteId": "1871382570677945"
+    },
+    {
+      "publishedAt": "2026-11-13T12:05:34",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-barings-bank-88888",
+      "mp4Sha256": "57b5bf28738436039bdc81e607a4d0357008e865045fb6b5d4c8d4f8d8960397",
+      "remoteId": "fM9ZMq8lamM"
+    },
+    {
+      "publishedAt": "2026-11-13T12:06:33",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-barings-bank-88888",
+      "mp4Sha256": "57b5bf28738436039bdc81e607a4d0357008e865045fb6b5d4c8d4f8d8960397",
+      "remoteId": "18471744439142538"
+    },
+    {
+      "publishedAt": "2026-11-13T12:06:47",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-barings-bank-88888",
+      "mp4Sha256": "57b5bf28738436039bdc81e607a4d0357008e865045fb6b5d4c8d4f8d8960397",
+      "remoteId": "1118331144140129"
+    },
+    {
+      "publishedAt": "2026-11-13T12:07:00",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-door-in-the-face",
+      "mp4Sha256": "ff6ea10ee8db331cd695af7a014f3c754bc82c45f3c6237d3446dc9c2630d943",
+      "remoteId": "Bn3S-2cEiT4"
+    },
+    {
+      "publishedAt": "2026-11-13T12:09:00",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-door-in-the-face",
+      "mp4Sha256": "ff6ea10ee8db331cd695af7a014f3c754bc82c45f3c6237d3446dc9c2630d943",
+      "remoteId": "18016220135761477"
+    },
+    {
+      "publishedAt": "2026-11-13T12:09:18",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-door-in-the-face",
+      "mp4Sha256": "ff6ea10ee8db331cd695af7a014f3c754bc82c45f3c6237d3446dc9c2630d943",
+      "remoteId": "2404210520350577"
+    },
+    {
+      "publishedAt": "2026-11-13T20:03:43",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-ghost-army-deception",
+      "mp4Sha256": "3123ec4de9b03c613383265f52a8c440f299ed0941d38d143cffcc6fa3ff3fe3",
+      "remoteId": "s5fAcEUYD3E"
+    },
+    {
+      "publishedAt": "2026-11-13T20:05:39",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-ghost-army-deception",
+      "mp4Sha256": "3123ec4de9b03c613383265f52a8c440f299ed0941d38d143cffcc6fa3ff3fe3",
+      "remoteId": "18126450643928293"
+    },
+    {
+      "publishedAt": "2026-11-13T20:05:59",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-ghost-army-deception",
+      "mp4Sha256": "3123ec4de9b03c613383265f52a8c440f299ed0941d38d143cffcc6fa3ff3fe3",
+      "remoteId": "4822003068124593"
+    },
+    {
+      "publishedAt": "2026-11-13T20:06:13",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-price-anchoring-trap",
+      "mp4Sha256": "8e63906a025452ffc123393b8c5cbd29deafd1316ec14ebcb109be50ea796429",
+      "remoteId": "v9gJN_gYCog"
+    },
+    {
+      "publishedAt": "2026-11-13T20:07:21",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-price-anchoring-trap",
+      "mp4Sha256": "8e63906a025452ffc123393b8c5cbd29deafd1316ec14ebcb109be50ea796429",
+      "remoteId": "18022459178944028"
+    },
+    {
+      "publishedAt": "2026-11-13T20:07:37",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-price-anchoring-trap",
+      "mp4Sha256": "8e63906a025452ffc123393b8c5cbd29deafd1316ec14ebcb109be50ea796429",
+      "remoteId": "2616258408888522"
+    },
+    {
+      "publishedAt": "2026-11-13T20:07:49",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-dunning-kruger",
+      "mp4Sha256": "81be85b023d6ec58afe627a875d43b27e4c20ca60253825671aed7f462f9c525",
+      "remoteId": "-8hxwjz8h3M"
+    },
+    {
+      "publishedAt": "2026-11-13T20:08:57",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-dunning-kruger",
+      "mp4Sha256": "81be85b023d6ec58afe627a875d43b27e4c20ca60253825671aed7f462f9c525",
+      "remoteId": "18133044949760293"
+    },
+    {
+      "publishedAt": "2026-11-13T20:09:14",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-13",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-dunning-kruger",
+      "mp4Sha256": "81be85b023d6ec58afe627a875d43b27e4c20ca60253825671aed7f462f9c525",
+      "remoteId": "1985665129486596"
+    },
+    {
+      "publishedAt": "2026-11-14T12:21:54",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-cold-case-calvin-goddard-ballistics",
+      "mp4Sha256": "74597556cd04c376177810f6a7504bf5118d3f26b364755c91450eeb16fe0464",
+      "remoteId": "VeCwL6_OzQA"
+    },
+    {
+      "publishedAt": "2026-11-14T12:23:14",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-cold-case-calvin-goddard-ballistics",
+      "mp4Sha256": "74597556cd04c376177810f6a7504bf5118d3f26b364755c91450eeb16fe0464",
+      "remoteId": "18156604972531526"
+    },
+    {
+      "publishedAt": "2026-11-14T12:23:30",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-cold-case-calvin-goddard-ballistics",
+      "mp4Sha256": "74597556cd04c376177810f6a7504bf5118d3f26b364755c91450eeb16fe0464",
+      "remoteId": "982130934970133"
+    },
+    {
+      "publishedAt": "2026-11-14T12:23:40",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-diderot-effect",
+      "mp4Sha256": "c96e9e3e3fa3ce20cc35e5ee0e787c9ca215c9ed4c7a4b8f7713f77c98deea77",
+      "remoteId": "FPGcmqDuZEs"
+    },
+    {
+      "publishedAt": "2026-11-14T12:24:44",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-diderot-effect",
+      "mp4Sha256": "c96e9e3e3fa3ce20cc35e5ee0e787c9ca215c9ed4c7a4b8f7713f77c98deea77",
+      "remoteId": "17995209387052138"
+    },
+    {
+      "publishedAt": "2026-11-14T12:24:58",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-diderot-effect",
+      "mp4Sha256": "c96e9e3e3fa3ce20cc35e5ee0e787c9ca215c9ed4c7a4b8f7713f77c98deea77",
+      "remoteId": "1601908104566259"
+    },
+    {
+      "publishedAt": "2026-11-14T12:25:10",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-vibhishana-rajyabhisheka",
+      "mp4Sha256": "41be6b9a9208f5554b8b69f55c5fb9a7aeea0c533d464281a014400dff84225a",
+      "remoteId": "AmEA_u-VPE4"
+    },
+    {
+      "publishedAt": "2026-11-14T12:26:16",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-vibhishana-rajyabhisheka",
+      "mp4Sha256": "41be6b9a9208f5554b8b69f55c5fb9a7aeea0c533d464281a014400dff84225a",
+      "remoteId": "18646025383027352"
+    },
+    {
+      "publishedAt": "2026-11-14T12:26:32",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-vibhishana-rajyabhisheka",
+      "mp4Sha256": "41be6b9a9208f5554b8b69f55c5fb9a7aeea0c533d464281a014400dff84225a",
+      "remoteId": "1336152985236503"
+    },
+    {
+      "publishedAt": "2026-11-14T19:58:26",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-harrison-okene-ocean",
+      "mp4Sha256": "a3e1d78ab64ea34b58b8c58dd164b79c5a729d6d066bc06789dd35defd212126",
+      "remoteId": "Sbk7PzK88ZY"
+    },
+    {
+      "publishedAt": "2026-11-14T19:59:50",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-harrison-okene-ocean",
+      "mp4Sha256": "a3e1d78ab64ea34b58b8c58dd164b79c5a729d6d066bc06789dd35defd212126",
+      "remoteId": "18000362517034432"
+    },
+    {
+      "publishedAt": "2026-11-14T20:00:07",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-harrison-okene-ocean",
+      "mp4Sha256": "a3e1d78ab64ea34b58b8c58dd164b79c5a729d6d066bc06789dd35defd212126",
+      "remoteId": "1428057392643606"
+    },
+    {
+      "publishedAt": "2026-11-14T20:00:21",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-endowment-effect",
+      "mp4Sha256": "3db0d8e7d3951b2cd7256094a33be1e9bcaf86fa4d5a1774cb407f75759862f4",
+      "remoteId": "6efspU3BhVY"
+    },
+    {
+      "publishedAt": "2026-11-14T20:01:30",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-endowment-effect",
+      "mp4Sha256": "3db0d8e7d3951b2cd7256094a33be1e9bcaf86fa4d5a1774cb407f75759862f4",
+      "remoteId": "18131629559478693"
+    },
+    {
+      "publishedAt": "2026-11-14T20:01:48",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-endowment-effect",
+      "mp4Sha256": "3db0d8e7d3951b2cd7256094a33be1e9bcaf86fa4d5a1774cb407f75759862f4",
+      "remoteId": "1610648617531743"
+    },
+    {
+      "publishedAt": "2026-11-14T20:02:03",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-kusha-grass",
+      "mp4Sha256": "e1bb3cfe7eb085b50c90724252324b118b3f43d78a505015f2b4a6f58a1e5824",
+      "remoteId": "QJm_gZejRZE"
+    },
+    {
+      "publishedAt": "2026-11-14T20:03:25",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-kusha-grass",
+      "mp4Sha256": "e1bb3cfe7eb085b50c90724252324b118b3f43d78a505015f2b4a6f58a1e5824",
+      "remoteId": "17978762796140120"
+    },
+    {
+      "publishedAt": "2026-11-14T20:03:45",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-14",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-kusha-grass",
+      "mp4Sha256": "e1bb3cfe7eb085b50c90724252324b118b3f43d78a505015f2b4a6f58a1e5824",
+      "remoteId": "3137998573202676"
+    },
+    {
+      "publishedAt": "2026-11-15T12:03:51",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-cch-lake-peigneur-disaster",
+      "mp4Sha256": "4614a6a25a9b17f4eb3d16821216acced64309ef885b6bf40318e772c5d65754",
+      "remoteId": "h1oEqoDS-3E"
+    },
+    {
+      "publishedAt": "2026-11-15T12:05:38",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-cch-lake-peigneur-disaster",
+      "mp4Sha256": "4614a6a25a9b17f4eb3d16821216acced64309ef885b6bf40318e772c5d65754",
+      "remoteId": "18650676364017395"
+    },
+    {
+      "publishedAt": "2026-11-15T12:06:02",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-cch-lake-peigneur-disaster",
+      "mp4Sha256": "4614a6a25a9b17f4eb3d16821216acced64309ef885b6bf40318e772c5d65754",
+      "remoteId": "1438584327870149"
+    },
+    {
+      "publishedAt": "2026-11-15T12:06:16",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-hl-jc-penney-pricing-collapse",
+      "mp4Sha256": "85566774ebb1dac6b78a17629ef35c0baffcda2e65ef7e2247a7fbf2a8dce61a",
+      "remoteId": "NNCYFeoVtQc"
+    },
+    {
+      "publishedAt": "2026-11-15T12:07:45",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-hl-jc-penney-pricing-collapse",
+      "mp4Sha256": "85566774ebb1dac6b78a17629ef35c0baffcda2e65ef7e2247a7fbf2a8dce61a",
+      "remoteId": "18031892858691715"
+    },
+    {
+      "publishedAt": "2026-11-15T12:08:01",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-hl-jc-penney-pricing-collapse",
+      "mp4Sha256": "85566774ebb1dac6b78a17629ef35c0baffcda2e65ef7e2247a7fbf2a8dce61a",
+      "remoteId": "1358027066301136"
+    },
+    {
+      "publishedAt": "2026-11-15T12:08:15",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-foot-in-the-door",
+      "mp4Sha256": "e24a959d480ced5e09592c78e60115fdc77a6c4871cf856d8190dbf17c393916",
+      "remoteId": "JMCvnlkCUDU"
+    },
+    {
+      "publishedAt": "2026-11-15T12:09:31",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-foot-in-the-door",
+      "mp4Sha256": "e24a959d480ced5e09592c78e60115fdc77a6c4871cf856d8190dbf17c393916",
+      "remoteId": "18122549387059720"
+    },
+    {
+      "publishedAt": "2026-11-15T12:09:51",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-foot-in-the-door",
+      "mp4Sha256": "e24a959d480ced5e09592c78e60115fdc77a6c4871cf856d8190dbf17c393916",
+      "remoteId": "1691919169247816"
+    },
+    {
+      "publishedAt": "2026-11-15T19:32:00",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-vince-coleman-halifax",
+      "mp4Sha256": "abf45e93324e9e163b9f4664efebd076454a1c17c6ed74fa68896d461348dc3c",
+      "remoteId": "ucCHBOs9bhk"
+    },
+    {
+      "publishedAt": "2026-11-15T19:33:09",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-vince-coleman-halifax",
+      "mp4Sha256": "abf45e93324e9e163b9f4664efebd076454a1c17c6ed74fa68896d461348dc3c",
+      "remoteId": "18509670832097085"
+    },
+    {
+      "publishedAt": "2026-11-15T19:33:26",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-vince-coleman-halifax",
+      "mp4Sha256": "abf45e93324e9e163b9f4664efebd076454a1c17c6ed74fa68896d461348dc3c",
+      "remoteId": "1173703025088635"
+    },
+    {
+      "publishedAt": "2026-11-15T19:33:39",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-why-prices-end-in-99-cents",
+      "mp4Sha256": "0bd173715ad61202bb9014b3df7e6af3dc1d76a00648aa506c6b1c4996526ebb",
+      "remoteId": "uE-ouh9J028"
+    },
+    {
+      "publishedAt": "2026-11-15T19:35:21",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-why-prices-end-in-99-cents",
+      "mp4Sha256": "0bd173715ad61202bb9014b3df7e6af3dc1d76a00648aa506c6b1c4996526ebb",
+      "remoteId": "18134470366753527"
+    },
+    {
+      "publishedAt": "2026-11-15T19:35:37",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-why-prices-end-in-99-cents",
+      "mp4Sha256": "0bd173715ad61202bb9014b3df7e6af3dc1d76a00648aa506c6b1c4996526ebb",
+      "remoteId": "1669491421394702"
+    },
+    {
+      "publishedAt": "2026-11-15T19:35:50",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-survivorship-bias",
+      "mp4Sha256": "d0e97664104f3470c23eb5187722abe173b1ebe75cb220a2943a8d9d17e02734",
+      "remoteId": "PMyCuZaKhuQ"
+    },
+    {
+      "publishedAt": "2026-11-15T19:37:49",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-survivorship-bias",
+      "mp4Sha256": "d0e97664104f3470c23eb5187722abe173b1ebe75cb220a2943a8d9d17e02734",
+      "remoteId": "1194417006583309"
+    },
+    {
+      "publishedAt": "2026-11-15T19:48:02",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-15",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-survivorship-bias",
+      "mp4Sha256": "d0e97664104f3470c23eb5187722abe173b1ebe75cb220a2943a8d9d17e02734",
+      "remoteId": "17919375663530224"
+    },
+    {
+      "publishedAt": "2026-11-16T12:01:55",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-cold-case-locard-exchange",
+      "mp4Sha256": "20faacfa295af88b3542025c1653dc5ae314a7d2f0a4671ee89602c2194e3a45",
+      "remoteId": "_WU-IfyQt7Y"
+    },
+    {
+      "publishedAt": "2026-11-16T12:04:55",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-cold-case-locard-exchange",
+      "mp4Sha256": "20faacfa295af88b3542025c1653dc5ae314a7d2f0a4671ee89602c2194e3a45",
+      "remoteId": "18150661411603982"
+    },
+    {
+      "publishedAt": "2026-11-16T12:05:16",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-cold-case-locard-exchange",
+      "mp4Sha256": "20faacfa295af88b3542025c1653dc5ae314a7d2f0a4671ee89602c2194e3a45",
+      "remoteId": "1417088430178767"
+    },
+    {
+      "publishedAt": "2026-11-16T12:05:29",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-pain-of-paying",
+      "mp4Sha256": "a36946826867078062e21b6faee540ecdeb6ff8c0fef9b49322b4ad71fc7b2a7",
+      "remoteId": "AzwsfqPU3VY"
+    },
+    {
+      "publishedAt": "2026-11-16T12:08:19",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-pain-of-paying",
+      "mp4Sha256": "a36946826867078062e21b6faee540ecdeb6ff8c0fef9b49322b4ad71fc7b2a7",
+      "remoteId": "18096766901495822"
+    },
+    {
+      "publishedAt": "2026-11-16T12:08:33",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-pain-of-paying",
+      "mp4Sha256": "a36946826867078062e21b6faee540ecdeb6ff8c0fef9b49322b4ad71fc7b2a7",
+      "remoteId": "1655088292633632"
+    },
+    {
+      "publishedAt": "2026-11-16T12:08:53",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-krishna-ghatotkacha",
+      "mp4Sha256": "d93c5bc58db24d0b1e8bc6a4ce338ae82d822f331965e7f2b63f3737fef82e84",
+      "remoteId": "9n95bTYGpfI"
+    },
+    {
+      "publishedAt": "2026-11-16T12:13:28",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-krishna-ghatotkacha",
+      "mp4Sha256": "d93c5bc58db24d0b1e8bc6a4ce338ae82d822f331965e7f2b63f3737fef82e84",
+      "remoteId": "17888808294690592"
+    },
+    {
+      "publishedAt": "2026-11-16T12:13:45",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-krishna-ghatotkacha",
+      "mp4Sha256": "d93c5bc58db24d0b1e8bc6a4ce338ae82d822f331965e7f2b63f3737fef82e84",
+      "remoteId": "2462860857881958"
+    },
+    {
+      "publishedAt": "2026-11-16T19:45:36",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-anna-bagenholm-frozen",
+      "mp4Sha256": "96f1e2750f6302f2a2d598a48d3a501d88de69285e851110f4991f2b97c76893",
+      "remoteId": "Tmgxrn0F8mo"
+    },
+    {
+      "publishedAt": "2026-11-16T19:51:18",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-anna-bagenholm-frozen",
+      "mp4Sha256": "96f1e2750f6302f2a2d598a48d3a501d88de69285e851110f4991f2b97c76893",
+      "remoteId": "18120971759056444"
+    },
+    {
+      "publishedAt": "2026-11-16T19:51:39",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-anna-bagenholm-frozen",
+      "mp4Sha256": "96f1e2750f6302f2a2d598a48d3a501d88de69285e851110f4991f2b97c76893",
+      "remoteId": "1847281083134452"
+    },
+    {
+      "publishedAt": "2026-11-16T19:51:53",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-decoy-effect",
+      "mp4Sha256": "d86e8d2a78150349cd23f160a92bc9d1ebde24caa172b3e129ca3b20f2912dbf",
+      "remoteId": "3yLm7jAdnhQ"
+    },
+    {
+      "publishedAt": "2026-11-16T19:56:37",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-decoy-effect",
+      "mp4Sha256": "d86e8d2a78150349cd23f160a92bc9d1ebde24caa172b3e129ca3b20f2912dbf",
+      "remoteId": "18392607535233834"
+    },
+    {
+      "publishedAt": "2026-11-16T19:56:57",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-decoy-effect",
+      "mp4Sha256": "d86e8d2a78150349cd23f160a92bc9d1ebde24caa172b3e129ca3b20f2912dbf",
+      "remoteId": "1203455785674544"
+    },
+    {
+      "publishedAt": "2026-11-16T19:57:09",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-vyas-strategy",
+      "mp4Sha256": "85b9ee93393fb09192da9629e0dec69c72601c12d87f07aece435bbea1dde584",
+      "remoteId": "gGGlQQ5KQXg"
+    },
+    {
+      "publishedAt": "2026-11-16T20:01:39",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-vyas-strategy",
+      "mp4Sha256": "85b9ee93393fb09192da9629e0dec69c72601c12d87f07aece435bbea1dde584",
+      "remoteId": "18201389653388068"
+    },
+    {
+      "publishedAt": "2026-11-16T20:01:55",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-16",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-vyas-strategy",
+      "mp4Sha256": "85b9ee93393fb09192da9629e0dec69c72601c12d87f07aece435bbea1dde584",
+      "remoteId": "1678228533653472"
+    },
+    {
+      "publishedAt": "2026-11-17T12:02:33",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-cch-citicorp-skyscraper-flaw",
+      "mp4Sha256": "7c32bdc69fa7d58eae8ee6fb712731f248abfe63581533a88412f303185f2a0b",
+      "remoteId": "QxJlaBr-tDI"
+    },
+    {
+      "publishedAt": "2026-11-17T12:06:34",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-cch-citicorp-skyscraper-flaw",
+      "mp4Sha256": "7c32bdc69fa7d58eae8ee6fb712731f248abfe63581533a88412f303185f2a0b",
+      "remoteId": "18215981620364010"
+    },
+    {
+      "publishedAt": "2026-11-17T12:06:54",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-cch-citicorp-skyscraper-flaw",
+      "mp4Sha256": "7c32bdc69fa7d58eae8ee6fb712731f248abfe63581533a88412f303185f2a0b",
+      "remoteId": "1486558630205990"
+    },
+    {
+      "publishedAt": "2026-11-17T12:07:06",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-hl-hoover-free-flights-fiasco",
+      "mp4Sha256": "45292cca6e2e88819dbef8c16d5fadc401557d311e5321f87545cd92ff257241",
+      "remoteId": "fko6C5TRK-U"
+    },
+    {
+      "publishedAt": "2026-11-17T12:08:16",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-hl-hoover-free-flights-fiasco",
+      "mp4Sha256": "45292cca6e2e88819dbef8c16d5fadc401557d311e5321f87545cd92ff257241",
+      "remoteId": "18121114118100686"
+    },
+    {
+      "publishedAt": "2026-11-17T12:08:36",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-hl-hoover-free-flights-fiasco",
+      "mp4Sha256": "45292cca6e2e88819dbef8c16d5fadc401557d311e5321f87545cd92ff257241",
+      "remoteId": "1102076565983993"
+    },
+    {
+      "publishedAt": "2026-11-17T12:08:48",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-benjamin-franklin-effect",
+      "mp4Sha256": "9d4b6f2af768670bf5fc8377a7841dc77293c2b5661fa0bbb22b2d6a947279d5",
+      "remoteId": "yKaIPt9v584"
+    },
+    {
+      "publishedAt": "2026-11-17T12:09:54",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-benjamin-franklin-effect",
+      "mp4Sha256": "9d4b6f2af768670bf5fc8377a7841dc77293c2b5661fa0bbb22b2d6a947279d5",
+      "remoteId": "18142846726626939"
+    },
+    {
+      "publishedAt": "2026-11-17T12:10:20",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-17",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-benjamin-franklin-effect",
+      "mp4Sha256": "9d4b6f2af768670bf5fc8377a7841dc77293c2b5661fa0bbb22b2d6a947279d5",
+      "remoteId": "1146682794731569"
+    },
+    {
+      "publishedAt": "2026-11-18T12:18:26",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-danube-fossil-pollen",
+      "mp4Sha256": "e62692b71706de5a1fd005f4f3fb1c29317f370e5c1aa5b5b60535cb3fd1f921",
+      "remoteId": "12B-93Ki-RY"
+    },
+    {
+      "publishedAt": "2026-11-18T12:19:41",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-danube-fossil-pollen",
+      "mp4Sha256": "e62692b71706de5a1fd005f4f3fb1c29317f370e5c1aa5b5b60535cb3fd1f921",
+      "remoteId": "18128153185929055"
+    },
+    {
+      "publishedAt": "2026-11-18T12:20:01",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-danube-fossil-pollen",
+      "mp4Sha256": "e62692b71706de5a1fd005f4f3fb1c29317f370e5c1aa5b5b60535cb3fd1f921",
+      "remoteId": "1858381618516124"
+    },
+    {
+      "publishedAt": "2026-11-18T12:20:14",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-paradox-of-choice-jam",
+      "mp4Sha256": "dd01807bc1e2649b1c84e400530424b4df0e3f770a63d7e5ea45ec79fb8296dc",
+      "remoteId": "rFpvklUF0GU"
+    },
+    {
+      "publishedAt": "2026-11-18T12:21:29",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-paradox-of-choice-jam",
+      "mp4Sha256": "dd01807bc1e2649b1c84e400530424b4df0e3f770a63d7e5ea45ec79fb8296dc",
+      "remoteId": "17899715922419484"
+    },
+    {
+      "publishedAt": "2026-11-18T12:21:53",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-paradox-of-choice-jam",
+      "mp4Sha256": "dd01807bc1e2649b1c84e400530424b4df0e3f770a63d7e5ea45ec79fb8296dc",
+      "remoteId": "1379565435247568"
+    },
+    {
+      "publishedAt": "2026-11-18T12:22:08",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-jayadratha-suryast-bhram",
+      "mp4Sha256": "9b408843d9ac500a2e49abad63a82e4865e29958fec46f7d0150ecaa874f833f",
+      "remoteId": "zvm6KeDFdio"
+    },
+    {
+      "publishedAt": "2026-11-18T12:23:26",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-jayadratha-suryast-bhram",
+      "mp4Sha256": "9b408843d9ac500a2e49abad63a82e4865e29958fec46f7d0150ecaa874f833f",
+      "remoteId": "18030511253697308"
+    },
+    {
+      "publishedAt": "2026-11-18T12:23:47",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-jayadratha-suryast-bhram",
+      "mp4Sha256": "9b408843d9ac500a2e49abad63a82e4865e29958fec46f7d0150ecaa874f833f",
+      "remoteId": "2638012243289134"
+    },
+    {
+      "publishedAt": "2026-11-18T19:31:45",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mauro-prosperi-sahara",
+      "mp4Sha256": "7bba79714b1e7f3bd4a6b5f0b6a7dcf84c7593390c8a6c965de79d4eee913d1d",
+      "remoteId": "FJoeYv-UvWg"
+    },
+    {
+      "publishedAt": "2026-11-18T19:32:55",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mauro-prosperi-sahara",
+      "mp4Sha256": "7bba79714b1e7f3bd4a6b5f0b6a7dcf84c7593390c8a6c965de79d4eee913d1d",
+      "remoteId": "18039806738900789"
+    },
+    {
+      "publishedAt": "2026-11-18T19:33:15",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mauro-prosperi-sahara",
+      "mp4Sha256": "7bba79714b1e7f3bd4a6b5f0b6a7dcf84c7593390c8a6c965de79d4eee913d1d",
+      "remoteId": "990818473588841"
+    },
+    {
+      "publishedAt": "2026-11-18T19:33:31",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-third-pound-burger-math-bias",
+      "mp4Sha256": "3f9fe1ab60ec097d8db4f7875d37ccad8009aa8c883dd9ed09edb198c6a6b75d",
+      "remoteId": "hMUJqidc-nU"
+    },
+    {
+      "publishedAt": "2026-11-18T19:34:46",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-third-pound-burger-math-bias",
+      "mp4Sha256": "3f9fe1ab60ec097d8db4f7875d37ccad8009aa8c883dd9ed09edb198c6a6b75d",
+      "remoteId": "17977385226169526"
+    },
+    {
+      "publishedAt": "2026-11-18T19:35:07",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-third-pound-burger-math-bias",
+      "mp4Sha256": "3f9fe1ab60ec097d8db4f7875d37ccad8009aa8c883dd9ed09edb198c6a6b75d",
+      "remoteId": "2223090305259759"
+    },
+    {
+      "publishedAt": "2026-11-18T19:35:18",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-khichdi-strategy",
+      "mp4Sha256": "ce49274c0f6b8d7a8b4f36a744d2818ec9770e2dbe7d1cd189fda5ef8b8d5c86",
+      "remoteId": "GtegAAY--kM"
+    },
+    {
+      "publishedAt": "2026-11-18T19:37:40",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-khichdi-strategy",
+      "mp4Sha256": "ce49274c0f6b8d7a8b4f36a744d2818ec9770e2dbe7d1cd189fda5ef8b8d5c86",
+      "remoteId": "18193352428412799"
+    },
+    {
+      "publishedAt": "2026-11-18T19:37:59",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-18",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-khichdi-strategy",
+      "mp4Sha256": "ce49274c0f6b8d7a8b4f36a744d2818ec9770e2dbe7d1cd189fda5ef8b8d5c86",
+      "remoteId": "1503392021658090"
+    },
+    {
+      "publishedAt": "2026-11-19T12:02:47",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-square-windows",
+      "mp4Sha256": "3a7771d0460fd69f41bad0cfaea9fe8b86b0bdd091c31ac5a647ef8b81a1c6c0",
+      "remoteId": "5SPwln8Fw9Y"
+    },
+    {
+      "publishedAt": "2026-11-19T12:03:52",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-square-windows",
+      "mp4Sha256": "3a7771d0460fd69f41bad0cfaea9fe8b86b0bdd091c31ac5a647ef8b81a1c6c0",
+      "remoteId": "17901453165396228"
+    },
+    {
+      "publishedAt": "2026-11-19T12:04:08",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-square-windows",
+      "mp4Sha256": "3a7771d0460fd69f41bad0cfaea9fe8b86b0bdd091c31ac5a647ef8b81a1c6c0",
+      "remoteId": "1671114331034016"
+    },
+    {
+      "publishedAt": "2026-11-19T12:04:21",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-ratner-collapse",
+      "mp4Sha256": "44412f310188590b7c74d8bc6a2cd5185018884681d1a420754e90a56208a059",
+      "remoteId": "wF6KApv0dHc"
+    },
+    {
+      "publishedAt": "2026-11-19T12:06:25",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-ratner-collapse",
+      "mp4Sha256": "44412f310188590b7c74d8bc6a2cd5185018884681d1a420754e90a56208a059",
+      "remoteId": "18034144793684078"
+    },
+    {
+      "publishedAt": "2026-11-19T12:06:41",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-ratner-collapse",
+      "mp4Sha256": "44412f310188590b7c74d8bc6a2cd5185018884681d1a420754e90a56208a059",
+      "remoteId": "1540230841273591"
+    },
+    {
+      "publishedAt": "2026-11-19T12:06:54",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-pratfall-effect",
+      "mp4Sha256": "2e1d88ae148af2df863f86b897de84db62ea3fa4f3a08ddfc4454af03df246f2",
+      "remoteId": "JpN8CZyLSo8"
+    },
+    {
+      "publishedAt": "2026-11-19T12:08:01",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-pratfall-effect",
+      "mp4Sha256": "2e1d88ae148af2df863f86b897de84db62ea3fa4f3a08ddfc4454af03df246f2",
+      "remoteId": "17955120126310293"
+    },
+    {
+      "publishedAt": "2026-11-19T12:08:18",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-pratfall-effect",
+      "mp4Sha256": "2e1d88ae148af2df863f86b897de84db62ea3fa4f3a08ddfc4454af03df246f2",
+      "remoteId": "1673852407746960"
+    },
+    {
+      "publishedAt": "2026-11-19T19:32:27",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mona-lisa-heist",
+      "mp4Sha256": "b29c7c9019367628ff1039b38d59abd575c1e04ed6d66408c69e325da1f8f34e",
+      "remoteId": "6bupJG7bYcg"
+    },
+    {
+      "publishedAt": "2026-11-19T19:33:37",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mona-lisa-heist",
+      "mp4Sha256": "b29c7c9019367628ff1039b38d59abd575c1e04ed6d66408c69e325da1f8f34e",
+      "remoteId": "18399055696200136"
+    },
+    {
+      "publishedAt": "2026-11-19T19:34:02",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-mona-lisa-heist",
+      "mp4Sha256": "b29c7c9019367628ff1039b38d59abd575c1e04ed6d66408c69e325da1f8f34e",
+      "remoteId": "4805472793014647"
+    },
+    {
+      "publishedAt": "2026-11-19T19:34:15",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-ghost-membership-trap",
+      "mp4Sha256": "2781ad687936583b5557e76bfe071a2e10b092d8d63f1fe71ab857b176c43a9b",
+      "remoteId": "YsoEvbsV20w"
+    },
+    {
+      "publishedAt": "2026-11-19T19:35:51",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-ghost-membership-trap",
+      "mp4Sha256": "2781ad687936583b5557e76bfe071a2e10b092d8d63f1fe71ab857b176c43a9b",
+      "remoteId": "18578463676072844"
+    },
+    {
+      "publishedAt": "2026-11-19T19:36:06",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-gym-ghost-membership-trap",
+      "mp4Sha256": "2781ad687936583b5557e76bfe071a2e10b092d8d63f1fe71ab857b176c43a9b",
+      "remoteId": "1156977346883006"
+    },
+    {
+      "publishedAt": "2026-11-19T19:36:19",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-cobra-bounty-trap",
+      "mp4Sha256": "af3e3966facd75d2f9132d808c373bc25de2d2ed5a2f495dfa8510d67c923a9e",
+      "remoteId": "cJZ9kTRvQYQ"
+    },
+    {
+      "publishedAt": "2026-11-19T19:37:24",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-cobra-bounty-trap",
+      "mp4Sha256": "af3e3966facd75d2f9132d808c373bc25de2d2ed5a2f495dfa8510d67c923a9e",
+      "remoteId": "18172419274473232"
+    },
+    {
+      "publishedAt": "2026-11-19T19:37:39",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-19",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-cobra-bounty-trap",
+      "mp4Sha256": "af3e3966facd75d2f9132d808c373bc25de2d2ed5a2f495dfa8510d67c923a9e",
+      "remoteId": "1664115958504396"
+    },
+    {
+      "publishedAt": "2026-11-20T12:16:10",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "cch-snowball-cat-hair-forensics",
+      "mp4Sha256": "174c47c76f519759d6b7cb18be159d1d66d53d65ca45fdd93b36a749ddf987cf",
+      "remoteId": "yqPC6aL6-y4"
+    },
+    {
+      "publishedAt": "2026-11-20T12:17:26",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "cch-snowball-cat-hair-forensics",
+      "mp4Sha256": "174c47c76f519759d6b7cb18be159d1d66d53d65ca45fdd93b36a749ddf987cf",
+      "remoteId": "18022297794268188"
+    },
+    {
+      "publishedAt": "2026-11-20T12:17:42",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "cch-snowball-cat-hair-forensics",
+      "mp4Sha256": "174c47c76f519759d6b7cb18be159d1d66d53d65ca45fdd93b36a749ddf987cf",
+      "remoteId": "1838619017174625"
+    },
+    {
+      "publishedAt": "2026-11-20T12:17:54",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "hl-dollar-auction-escalation-trap",
+      "mp4Sha256": "ac5304910b2c64621fdd943622d4f6686f1ce9a5fe4e2604ba6ae66e2a57e15b",
+      "remoteId": "8y02CqHfzzU"
+    },
+    {
+      "publishedAt": "2026-11-20T12:20:21",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "hl-dollar-auction-escalation-trap",
+      "mp4Sha256": "ac5304910b2c64621fdd943622d4f6686f1ce9a5fe4e2604ba6ae66e2a57e15b",
+      "remoteId": "17932082040181234"
+    },
+    {
+      "publishedAt": "2026-11-20T12:20:37",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "hl-dollar-auction-escalation-trap",
+      "mp4Sha256": "ac5304910b2c64621fdd943622d4f6686f1ce9a5fe4e2604ba6ae66e2a57e15b",
+      "remoteId": "1072788305786536"
+    },
+    {
+      "publishedAt": "2026-11-20T12:20:54",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "nv-angad-ravana-court-strategy",
+      "mp4Sha256": "b827a2f1bc70dabb2e3d5ee30998911d752fdaa6d1a7c0c29023f0cd628b941d",
+      "remoteId": "Us5BeEhQqFI"
+    },
+    {
+      "publishedAt": "2026-11-20T12:22:10",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "nv-angad-ravana-court-strategy",
+      "mp4Sha256": "b827a2f1bc70dabb2e3d5ee30998911d752fdaa6d1a7c0c29023f0cd628b941d",
+      "remoteId": "18345096961273834"
+    },
+    {
+      "publishedAt": "2026-11-20T12:22:32",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "morning",
+      "episodeId": "nv-angad-ravana-court-strategy",
+      "mp4Sha256": "b827a2f1bc70dabb2e3d5ee30998911d752fdaa6d1a7c0c29023f0cd628b941d",
+      "remoteId": "39966185279696504"
+    },
+    {
+      "publishedAt": "2026-11-20T19:32:04",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-joe-simpson-crevasse",
+      "mp4Sha256": "b727119d1b05c90b896c622bb2f1d2ec38b7dad9847e30ced24b0f28780b5053",
+      "remoteId": "LZ8MUX5gmU0"
+    },
+    {
+      "publishedAt": "2026-11-20T19:33:44",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-joe-simpson-crevasse",
+      "mp4Sha256": "b727119d1b05c90b896c622bb2f1d2ec38b7dad9847e30ced24b0f28780b5053",
+      "remoteId": "18143406310621726"
+    },
+    {
+      "publishedAt": "2026-11-20T19:34:01",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-joe-simpson-crevasse",
+      "mp4Sha256": "b727119d1b05c90b896c622bb2f1d2ec38b7dad9847e30ced24b0f28780b5053",
+      "remoteId": "1427541889367871"
+    },
+    {
+      "publishedAt": "2026-11-20T19:34:15",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-zero-price-trap",
+      "mp4Sha256": "087342da847e5fa50e43d328b940009f48f5ac43d3ba97069a392e9b125df410",
+      "remoteId": "A9ZR05WNdh4"
+    },
+    {
+      "publishedAt": "2026-11-20T19:39:24",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-zero-price-trap",
+      "mp4Sha256": "087342da847e5fa50e43d328b940009f48f5ac43d3ba97069a392e9b125df410",
+      "remoteId": "18004243164011094"
+    },
+    {
+      "publishedAt": "2026-11-20T19:39:42",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-zero-price-trap",
+      "mp4Sha256": "087342da847e5fa50e43d328b940009f48f5ac43d3ba97069a392e9b125df410",
+      "remoteId": "1490553486596918"
+    },
+    {
+      "publishedAt": "2026-11-20T19:39:56",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-sidhe-ped",
+      "mp4Sha256": "56d1258c8039956e6ea460e15db1e5f8068d3aa3dcdfff766e822418085a65c5",
+      "remoteId": "tuPCHh3PYsg"
+    },
+    {
+      "publishedAt": "2026-11-20T19:42:40",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-sidhe-ped",
+      "mp4Sha256": "56d1258c8039956e6ea460e15db1e5f8068d3aa3dcdfff766e822418085a65c5",
+      "remoteId": "18030771017696971"
+    },
+    {
+      "publishedAt": "2026-11-20T19:42:57",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-20",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-sidhe-ped",
+      "mp4Sha256": "56d1258c8039956e6ea460e15db1e5f8068d3aa3dcdfff766e822418085a65c5",
+      "remoteId": "1798184921451080"
+    },
+    {
+      "publishedAt": "2026-11-21T12:01:54",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-cch-flight-5390-wrong-bolts",
+      "mp4Sha256": "7ba7c21a258902fdd7aab3c65b8574522cb55cf2a14481bd32ae2de28ec9267d",
+      "remoteId": "9WGaXDnkGR0"
+    },
+    {
+      "publishedAt": "2026-11-21T12:02:43",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-cch-flight-5390-wrong-bolts",
+      "mp4Sha256": "7ba7c21a258902fdd7aab3c65b8574522cb55cf2a14481bd32ae2de28ec9267d",
+      "remoteId": "18133816135704020"
+    },
+    {
+      "publishedAt": "2026-11-21T12:03:17",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-cch-flight-5390-wrong-bolts",
+      "mp4Sha256": "7ba7c21a258902fdd7aab3c65b8574522cb55cf2a14481bd32ae2de28ec9267d",
+      "remoteId": "1628377359020021"
+    },
+    {
+      "publishedAt": "2026-11-21T12:03:27",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-hl-blockbuster-netflix-late-fee-trap",
+      "mp4Sha256": "9db62d1ebc6ed28bb1d584d981de63c8b787143e3f162310780c3b921f10250f",
+      "remoteId": "V6MrhHkIWBc"
+    },
+    {
+      "publishedAt": "2026-11-21T12:04:28",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-hl-blockbuster-netflix-late-fee-trap",
+      "mp4Sha256": "9db62d1ebc6ed28bb1d584d981de63c8b787143e3f162310780c3b921f10250f",
+      "remoteId": "18134909092855084"
+    },
+    {
+      "publishedAt": "2026-11-21T12:04:41",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-hl-blockbuster-netflix-late-fee-trap",
+      "mp4Sha256": "9db62d1ebc6ed28bb1d584d981de63c8b787143e3f162310780c3b921f10250f",
+      "remoteId": "2208469220088069"
+    },
+    {
+      "publishedAt": "2026-11-21T12:04:51",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-reciprocity-trap",
+      "mp4Sha256": "930a4b826de7131f17b45e1234944e96ca29cceaeebdfd00f4e5c4dcbb3372ed",
+      "remoteId": "aLIGp6I9QOk"
+    },
+    {
+      "publishedAt": "2026-11-21T12:06:01",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-reciprocity-trap",
+      "mp4Sha256": "930a4b826de7131f17b45e1234944e96ca29cceaeebdfd00f4e5c4dcbb3372ed",
+      "remoteId": "18099621755688941"
+    },
+    {
+      "publishedAt": "2026-11-21T12:06:13",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-reciprocity-trap",
+      "mp4Sha256": "930a4b826de7131f17b45e1234944e96ca29cceaeebdfd00f4e5c4dcbb3372ed",
+      "remoteId": "2657078428128398"
+    },
+    {
+      "publishedAt": "2026-11-21T19:32:36",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-cch-antikythera-mechanism",
+      "mp4Sha256": "d9e246369f4137d69d2b799e8957e1c9a5234967d7c20c0feb4217485b1db911",
+      "remoteId": "xPwDoo2izIA"
+    },
+    {
+      "publishedAt": "2026-11-21T19:37:22",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-cch-antikythera-mechanism",
+      "mp4Sha256": "d9e246369f4137d69d2b799e8957e1c9a5234967d7c20c0feb4217485b1db911",
+      "remoteId": "18113854064239265"
+    },
+    {
+      "publishedAt": "2026-11-21T19:37:39",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-cch-antikythera-mechanism",
+      "mp4Sha256": "d9e246369f4137d69d2b799e8957e1c9a5234967d7c20c0feb4217485b1db911",
+      "remoteId": "1442717864686545"
+    },
+    {
+      "publishedAt": "2026-11-21T19:37:49",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-hl-palessi-twenty-dollar-shoes",
+      "mp4Sha256": "67fc710aaaaffd625734b528bd6a369c42d8c8f2f3556b06d21fde723c425704",
+      "remoteId": "dBZEx0Vxvdg"
+    },
+    {
+      "publishedAt": "2026-11-21T19:40:28",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-hl-palessi-twenty-dollar-shoes",
+      "mp4Sha256": "67fc710aaaaffd625734b528bd6a369c42d8c8f2f3556b06d21fde723c425704",
+      "remoteId": "18092370365419142"
+    },
+    {
+      "publishedAt": "2026-11-21T19:40:41",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-hl-palessi-twenty-dollar-shoes",
+      "mp4Sha256": "67fc710aaaaffd625734b528bd6a369c42d8c8f2f3556b06d21fde723c425704",
+      "remoteId": "1617291649609594"
+    },
+    {
+      "publishedAt": "2026-11-21T19:40:51",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-inattentional-blindness",
+      "mp4Sha256": "e2e7b463bd7a116ee1d1da06f58fe7fce0fcaf7cb84f56eb8324d32739414446",
+      "remoteId": "LuEickHi60c"
+    },
+    {
+      "publishedAt": "2026-11-21T19:41:54",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-inattentional-blindness",
+      "mp4Sha256": "e2e7b463bd7a116ee1d1da06f58fe7fce0fcaf7cb84f56eb8324d32739414446",
+      "remoteId": "18397583755167619"
+    },
+    {
+      "publishedAt": "2026-11-21T19:42:07",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-21",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-inattentional-blindness",
+      "mp4Sha256": "e2e7b463bd7a116ee1d1da06f58fe7fce0fcaf7cb84f56eb8324d32739414446",
+      "remoteId": "40265450486403649"
+    },
+    {
+      "publishedAt": "2026-11-22T12:03:06",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-porcelain-teeth-harvard-murder",
+      "mp4Sha256": "ef7458dd27f9d4308d258e3aebeeb0138cb120dee38d6290204318fac641a45b",
+      "remoteId": "FS8Y6tsIJH4"
+    },
+    {
+      "publishedAt": "2026-11-22T12:04:13",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-porcelain-teeth-harvard-murder",
+      "mp4Sha256": "ef7458dd27f9d4308d258e3aebeeb0138cb120dee38d6290204318fac641a45b",
+      "remoteId": "18158348824517969"
+    },
+    {
+      "publishedAt": "2026-11-22T12:04:28",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-porcelain-teeth-harvard-murder",
+      "mp4Sha256": "ef7458dd27f9d4308d258e3aebeeb0138cb120dee38d6290204318fac641a45b",
+      "remoteId": "3725413584286187"
+    },
+    {
+      "publishedAt": "2026-11-22T12:04:43",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-why-doubling-price-saved-whiskey",
+      "mp4Sha256": "e9814428afec2182d971bbd1b4bbb7a3f0b1d3482a176ec43b379add2cb1a6af",
+      "remoteId": "TOtW5m18Dwc"
+    },
+    {
+      "publishedAt": "2026-11-22T12:05:46",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-why-doubling-price-saved-whiskey",
+      "mp4Sha256": "e9814428afec2182d971bbd1b4bbb7a3f0b1d3482a176ec43b379add2cb1a6af",
+      "remoteId": "18175225192485349"
+    },
+    {
+      "publishedAt": "2026-11-22T12:06:03",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-why-doubling-price-saved-whiskey",
+      "mp4Sha256": "e9814428afec2182d971bbd1b4bbb7a3f0b1d3482a176ec43b379add2cb1a6af",
+      "remoteId": "1598878585376729"
+    },
+    {
+      "publishedAt": "2026-11-22T12:06:17",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-krishna-jarasandha-tinka",
+      "mp4Sha256": "2c1e0854374d8cbd3d491c8ebd4d5132ad85d5dfd93a93a8ce5b04f491777023",
+      "remoteId": "zZblAWBuLOo"
+    },
+    {
+      "publishedAt": "2026-11-22T12:07:06",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-krishna-jarasandha-tinka",
+      "mp4Sha256": "2c1e0854374d8cbd3d491c8ebd4d5132ad85d5dfd93a93a8ce5b04f491777023",
+      "remoteId": "18005747949009061"
+    },
+    {
+      "publishedAt": "2026-11-22T12:07:21",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "morning",
+      "episodeId": "am-krishna-jarasandha-tinka",
+      "mp4Sha256": "2c1e0854374d8cbd3d491c8ebd4d5132ad85d5dfd93a93a8ce5b04f491777023",
+      "remoteId": "1873181564101697"
+    },
+    {
+      "publishedAt": "2026-11-22T19:32:24",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-ada-blackjack",
+      "mp4Sha256": "e982302354d73049282a0cb88f4c3fc07f94ec7db9584e2fcf295d45cadd408b",
+      "remoteId": "6QIFJ98qeO8"
+    },
+    {
+      "publishedAt": "2026-11-22T19:33:26",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-ada-blackjack",
+      "mp4Sha256": "e982302354d73049282a0cb88f4c3fc07f94ec7db9584e2fcf295d45cadd408b",
+      "remoteId": "18119702123583342"
+    },
+    {
+      "publishedAt": "2026-11-22T19:33:39",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-ada-blackjack",
+      "mp4Sha256": "e982302354d73049282a0cb88f4c3fc07f94ec7db9584e2fcf295d45cadd408b",
+      "remoteId": "1958512498452953"
+    },
+    {
+      "publishedAt": "2026-11-22T19:33:52",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-betty-crocker-egg",
+      "mp4Sha256": "9dbba3c83e11a2a728175d8f9f3030d61c5ff0a534cf664d9883ef8a2f344b99",
+      "remoteId": "M7ViKfpvQCw"
+    },
+    {
+      "publishedAt": "2026-11-22T19:34:55",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-betty-crocker-egg",
+      "mp4Sha256": "9dbba3c83e11a2a728175d8f9f3030d61c5ff0a534cf664d9883ef8a2f344b99",
+      "remoteId": "18112959620243617"
+    },
+    {
+      "publishedAt": "2026-11-22T19:35:09",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-betty-crocker-egg",
+      "mp4Sha256": "9dbba3c83e11a2a728175d8f9f3030d61c5ff0a534cf664d9883ef8a2f344b99",
+      "remoteId": "1955785848729207"
+    },
+    {
+      "publishedAt": "2026-11-22T19:35:25",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-saanp-phan",
+      "mp4Sha256": "0d9b6b8870f1661dae0bc45da9110d416d278ed0765a4b9f02826538083082e3",
+      "remoteId": "qDb0hk-yaL0"
+    },
+    {
+      "publishedAt": "2026-11-22T19:36:35",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-saanp-phan",
+      "mp4Sha256": "0d9b6b8870f1661dae0bc45da9110d416d278ed0765a4b9f02826538083082e3",
+      "remoteId": "18129640553473930"
+    },
+    {
+      "publishedAt": "2026-11-22T19:37:02",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-22",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-saanp-phan",
+      "mp4Sha256": "0d9b6b8870f1661dae0bc45da9110d416d278ed0765a4b9f02826538083082e3",
+      "remoteId": "1157458093648219"
+    },
+    {
+      "publishedAt": "2026-11-23T12:02:48",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-cold-case-citicorp-secret-retrofit",
+      "mp4Sha256": "71cb0242156501088de76d648ba80cb4dec8d8d1540c25a2eba977a369c3d452",
+      "remoteId": "oBPr_DYGXvE"
+    },
+    {
+      "publishedAt": "2026-11-23T12:03:47",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-cold-case-citicorp-secret-retrofit",
+      "mp4Sha256": "71cb0242156501088de76d648ba80cb4dec8d8d1540c25a2eba977a369c3d452",
+      "remoteId": "17989426398104050"
+    },
+    {
+      "publishedAt": "2026-11-23T12:04:08",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-cold-case-citicorp-secret-retrofit",
+      "mp4Sha256": "71cb0242156501088de76d648ba80cb4dec8d8d1540c25a2eba977a369c3d452",
+      "remoteId": "1384326820289614"
+    },
+    {
+      "publishedAt": "2026-11-23T12:04:21",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-knight-capital-glitch",
+      "mp4Sha256": "bb2aaf836c74e57a6c426e14955cb967ddb400ba4866ea1886052184c0ab28bb",
+      "remoteId": "UDz0kBSaPGA"
+    },
+    {
+      "publishedAt": "2026-11-23T12:05:23",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-knight-capital-glitch",
+      "mp4Sha256": "bb2aaf836c74e57a6c426e14955cb967ddb400ba4866ea1886052184c0ab28bb",
+      "remoteId": "18157547989489363"
+    },
+    {
+      "publishedAt": "2026-11-23T12:05:38",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-knight-capital-glitch",
+      "mp4Sha256": "bb2aaf836c74e57a6c426e14955cb967ddb400ba4866ea1886052184c0ab28bb",
+      "remoteId": "4660397447537004"
+    },
+    {
+      "publishedAt": "2026-11-23T12:05:50",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-worchel-scarcity-trap",
+      "mp4Sha256": "4c4ef78bd6a10d294f71ac91dc91a1e9cd397421dcfcb7765065856bd72e747a",
+      "remoteId": "SsKx-JwLibI"
+    },
+    {
+      "publishedAt": "2026-11-23T12:07:03",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-worchel-scarcity-trap",
+      "mp4Sha256": "4c4ef78bd6a10d294f71ac91dc91a1e9cd397421dcfcb7765065856bd72e747a",
+      "remoteId": "18141439039647184"
+    },
+    {
+      "publishedAt": "2026-11-23T12:07:23",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-worchel-scarcity-trap",
+      "mp4Sha256": "4c4ef78bd6a10d294f71ac91dc91a1e9cd397421dcfcb7765065856bd72e747a",
+      "remoteId": "2964925343872311"
+    },
+    {
+      "publishedAt": "2026-11-23T19:32:40",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-cch-agent-garbo-deception",
+      "mp4Sha256": "081f0891ea4a7df7ae110f31c858b769880b4357af9cc830e4c55802698a5fd4",
+      "remoteId": "V9Z6jX7ciCs"
+    },
+    {
+      "publishedAt": "2026-11-23T19:33:49",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-cch-agent-garbo-deception",
+      "mp4Sha256": "081f0891ea4a7df7ae110f31c858b769880b4357af9cc830e4c55802698a5fd4",
+      "remoteId": "18099524606439045"
+    },
+    {
+      "publishedAt": "2026-11-23T19:34:06",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-cch-agent-garbo-deception",
+      "mp4Sha256": "081f0891ea4a7df7ae110f31c858b769880b4357af9cc830e4c55802698a5fd4",
+      "remoteId": "1816019069632424"
+    },
+    {
+      "publishedAt": "2026-11-23T19:34:17",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-coke-vending-trap",
+      "mp4Sha256": "096bd34986904d3e9d7ee3c33dab34767ff251d664608161b6b2b9038156c394",
+      "remoteId": "2TJeXx0Gl84"
+    },
+    {
+      "publishedAt": "2026-11-23T19:38:08",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-coke-vending-trap",
+      "mp4Sha256": "096bd34986904d3e9d7ee3c33dab34767ff251d664608161b6b2b9038156c394",
+      "remoteId": "18083878820427791"
+    },
+    {
+      "publishedAt": "2026-11-23T19:38:22",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-coke-vending-trap",
+      "mp4Sha256": "096bd34986904d3e9d7ee3c33dab34767ff251d664608161b6b2b9038156c394",
+      "remoteId": "1708189751319363"
+    },
+    {
+      "publishedAt": "2026-11-23T19:38:33",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-spotlight-effect",
+      "mp4Sha256": "35e81eb3557f35c5787c80664cd7f1880a83ed0b53e9b96937dc3612088067f0",
+      "remoteId": "VR-Z3lyKLw4"
+    },
+    {
+      "publishedAt": "2026-11-23T19:39:34",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-spotlight-effect",
+      "mp4Sha256": "35e81eb3557f35c5787c80664cd7f1880a83ed0b53e9b96937dc3612088067f0",
+      "remoteId": "18142225285727811"
+    },
+    {
+      "publishedAt": "2026-11-23T19:39:48",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-23",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-spotlight-effect",
+      "mp4Sha256": "35e81eb3557f35c5787c80664cd7f1880a83ed0b53e9b96937dc3612088067f0",
+      "remoteId": "3196226707240377"
+    },
+    {
+      "publishedAt": "2026-11-24T12:03:30",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-cch-edward-heinrich-overalls-train-robbery",
+      "mp4Sha256": "ee24548568178140bef4ede6fd7dd618b85add3baf1bd498fd7e2d4074c7f9ed",
+      "remoteId": "2BHWQ6v0SX4"
+    },
+    {
+      "publishedAt": "2026-11-24T12:04:36",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-cch-edward-heinrich-overalls-train-robbery",
+      "mp4Sha256": "ee24548568178140bef4ede6fd7dd618b85add3baf1bd498fd7e2d4074c7f9ed",
+      "remoteId": "18120716279044566"
+    },
+    {
+      "publishedAt": "2026-11-24T12:04:51",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-cch-edward-heinrich-overalls-train-robbery",
+      "mp4Sha256": "ee24548568178140bef4ede6fd7dd618b85add3baf1bd498fd7e2d4074c7f9ed",
+      "remoteId": "1701946691300643"
+    },
+    {
+      "publishedAt": "2026-11-24T12:05:04",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-hl-williams-sonoma-breadmaker-decoy",
+      "mp4Sha256": "0b39718ae0bbdeae154402b61903bfea0937c86bac7860bbef79f20cba7476b9",
+      "remoteId": "sNVIqLqyCRo"
+    },
+    {
+      "publishedAt": "2026-11-24T12:05:53",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-hl-williams-sonoma-breadmaker-decoy",
+      "mp4Sha256": "0b39718ae0bbdeae154402b61903bfea0937c86bac7860bbef79f20cba7476b9",
+      "remoteId": "18103889900643915"
+    },
+    {
+      "publishedAt": "2026-11-24T12:06:08",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-hl-williams-sonoma-breadmaker-decoy",
+      "mp4Sha256": "0b39718ae0bbdeae154402b61903bfea0937c86bac7860bbef79f20cba7476b9",
+      "remoteId": "1423956706570860"
+    },
+    {
+      "publishedAt": "2026-11-24T12:06:26",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-shalya-karna-charioteer",
+      "mp4Sha256": "c021c7563a3dd567098908c238e735a05f1619e796ac7656eb013c68f8b90c5f",
+      "remoteId": "Yovrbgk02Zs"
+    },
+    {
+      "publishedAt": "2026-11-24T12:07:39",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-shalya-karna-charioteer",
+      "mp4Sha256": "c021c7563a3dd567098908c238e735a05f1619e796ac7656eb013c68f8b90c5f",
+      "remoteId": "17946097185387273"
+    },
+    {
+      "publishedAt": "2026-11-24T12:07:57",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-shalya-karna-charioteer",
+      "mp4Sha256": "c021c7563a3dd567098908c238e735a05f1619e796ac7656eb013c68f8b90c5f",
+      "remoteId": "1015454767594688"
+    },
+    {
+      "publishedAt": "2026-11-24T19:32:29",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-poon-lim-raft-survival",
+      "mp4Sha256": "bf9546a7050764592b6914ce2138b052c02c690dfab74dbcacf5990bfae8cbe0",
+      "remoteId": "MtxCKbQZVuw"
+    },
+    {
+      "publishedAt": "2026-11-24T19:33:36",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-poon-lim-raft-survival",
+      "mp4Sha256": "bf9546a7050764592b6914ce2138b052c02c690dfab74dbcacf5990bfae8cbe0",
+      "remoteId": "18019864043748529"
+    },
+    {
+      "publishedAt": "2026-11-24T19:33:51",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-cold-case-history-poon-lim-raft-survival",
+      "mp4Sha256": "bf9546a7050764592b6914ce2138b052c02c690dfab74dbcacf5990bfae8cbe0",
+      "remoteId": "1694264695540395"
+    },
+    {
+      "publishedAt": "2026-11-24T19:34:04",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-ikea-exit-hot-dog-trap",
+      "mp4Sha256": "4f1b9109076c50b463e7e89ea66b26888c7592e76c13769f23000053f8c2132f",
+      "remoteId": "Ubt7NCyNJe8"
+    },
+    {
+      "publishedAt": "2026-11-24T19:35:45",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-ikea-exit-hot-dog-trap",
+      "mp4Sha256": "4f1b9109076c50b463e7e89ea66b26888c7592e76c13769f23000053f8c2132f",
+      "remoteId": "17904963642674442"
+    },
+    {
+      "publishedAt": "2026-11-24T19:36:02",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-ikea-exit-hot-dog-trap",
+      "mp4Sha256": "4f1b9109076c50b463e7e89ea66b26888c7592e76c13769f23000053f8c2132f",
+      "remoteId": "1595799599014545"
+    },
+    {
+      "publishedAt": "2026-11-24T19:36:17",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-amatya-rakshasa",
+      "mp4Sha256": "29d88a9af7507f2f7b1a5f51083918c12989f3f011c02eaca3ca7da953e3d805",
+      "remoteId": "X9x_PX_BVL4"
+    },
+    {
+      "publishedAt": "2026-11-24T19:37:24",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-amatya-rakshasa",
+      "mp4Sha256": "29d88a9af7507f2f7b1a5f51083918c12989f3f011c02eaca3ca7da953e3d805",
+      "remoteId": "18115135520183308"
+    },
+    {
+      "publishedAt": "2026-11-24T19:37:41",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-24",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-chanakya-amatya-rakshasa",
+      "mp4Sha256": "29d88a9af7507f2f7b1a5f51083918c12989f3f011c02eaca3ca7da953e3d805",
+      "remoteId": "1653268463167691"
+    },
+    {
+      "publishedAt": "2026-11-25T12:01:52",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-gimli-glider",
+      "mp4Sha256": "e587f54d77bcee756a4a5fb04f942dbaa32f74eadaefe5113f9f9dfb85aa4558",
+      "remoteId": "cXViJaqD5gE"
+    },
+    {
+      "publishedAt": "2026-11-25T12:02:39",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-gimli-glider",
+      "mp4Sha256": "e587f54d77bcee756a4a5fb04f942dbaa32f74eadaefe5113f9f9dfb85aa4558",
+      "remoteId": "18182294029432997"
+    },
+    {
+      "publishedAt": "2026-11-25T12:03:00",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-cold-case-history-gimli-glider",
+      "mp4Sha256": "e587f54d77bcee756a4a5fb04f942dbaa32f74eadaefe5113f9f9dfb85aa4558",
+      "remoteId": "1127847439856263"
+    },
+    {
+      "publishedAt": "2026-11-25T12:03:13",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-hoover-flights",
+      "mp4Sha256": "508658a78c60e47a0089346c31814dee68cca0abff2eb88f4247bd09f8712998",
+      "remoteId": "NY6qXkTHUGY"
+    },
+    {
+      "publishedAt": "2026-11-25T12:04:14",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-hoover-flights",
+      "mp4Sha256": "508658a78c60e47a0089346c31814dee68cca0abff2eb88f4247bd09f8712998",
+      "remoteId": "18101057519654753"
+    },
+    {
+      "publishedAt": "2026-11-25T12:04:30",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-hoover-flights",
+      "mp4Sha256": "508658a78c60e47a0089346c31814dee68cca0abff2eb88f4247bd09f8712998",
+      "remoteId": "1488542550039688"
+    },
+    {
+      "publishedAt": "2026-11-25T12:04:42",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ben-franklin-effect",
+      "mp4Sha256": "2b4d6935673a67fd98f316bdce03966a82383b6faf94dc7579999f77cb4828a1",
+      "remoteId": "_Q8nQfyJpeM"
+    },
+    {
+      "publishedAt": "2026-11-25T12:05:41",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ben-franklin-effect",
+      "mp4Sha256": "2b4d6935673a67fd98f316bdce03966a82383b6faf94dc7579999f77cb4828a1",
+      "remoteId": "18257201413309503"
+    },
+    {
+      "publishedAt": "2026-11-25T12:05:56",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-25",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ben-franklin-effect",
+      "mp4Sha256": "2b4d6935673a67fd98f316bdce03966a82383b6faf94dc7579999f77cb4828a1",
+      "remoteId": "1543547311130592"
+    },
+    {
+      "publishedAt": "2026-11-26T20:06:00",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "am-cold-case-tami-oldham-adrift",
+      "mp4Sha256": "b8976a003acdc27ebdf94113d9e4e6866ac8c85ee5c67353e98d9313f0dc2a91",
+      "remoteId": "JpvQ9xXj-iU"
+    },
+    {
+      "publishedAt": "2026-11-26T20:07:09",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "am-cold-case-tami-oldham-adrift",
+      "mp4Sha256": "b8976a003acdc27ebdf94113d9e4e6866ac8c85ee5c67353e98d9313f0dc2a91",
+      "remoteId": "17935206120164351"
+    },
+    {
+      "publishedAt": "2026-11-26T20:07:32",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "am-cold-case-tami-oldham-adrift",
+      "mp4Sha256": "b8976a003acdc27ebdf94113d9e4e6866ac8c85ee5c67353e98d9313f0dc2a91",
+      "remoteId": "1483445477054359"
+    },
+    {
+      "publishedAt": "2026-11-26T20:07:46",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-slow-music-sales",
+      "mp4Sha256": "de7a63fd50077788f384569eb0fb8927fb1077c2cbc2eddcf25ee9c34060407d",
+      "remoteId": "slGUdcjcd1E"
+    },
+    {
+      "publishedAt": "2026-11-26T20:12:32",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-slow-music-sales",
+      "mp4Sha256": "de7a63fd50077788f384569eb0fb8927fb1077c2cbc2eddcf25ee9c34060407d",
+      "remoteId": "18234368044330614"
+    },
+    {
+      "publishedAt": "2026-11-26T20:12:52",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-hidden-ledger-slow-music-sales",
+      "mp4Sha256": "de7a63fd50077788f384569eb0fb8927fb1077c2cbc2eddcf25ee9c34060407d",
+      "remoteId": "1142043768200833"
+    },
+    {
+      "publishedAt": "2026-11-26T20:13:16",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-seleucus-500-elephants",
+      "mp4Sha256": "0ba38c990c97bb6340eef26e740ba188afe36f81ae6b784e727713c511a83290",
+      "remoteId": "dNBHGYKdh3o"
+    },
+    {
+      "publishedAt": "2026-11-26T20:14:39",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-seleucus-500-elephants",
+      "mp4Sha256": "0ba38c990c97bb6340eef26e740ba188afe36f81ae6b784e727713c511a83290",
+      "remoteId": "18040872917890956"
+    },
+    {
+      "publishedAt": "2026-11-26T20:15:06",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-11-26",
+      "slot": "evening",
+      "episodeId": "pm-niti-vault-seleucus-500-elephants",
+      "mp4Sha256": "0ba38c990c97bb6340eef26e740ba188afe36f81ae6b784e727713c511a83290",
+      "remoteId": "2222295971686214"
+    },
+    {
+      "publishedAt": "2026-12-01T12:35:25",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-cold-case-eiffel-tower-con",
+      "mp4Sha256": "7fd9f5f9c320bba52cc3af1c46be58813b71a3684f8439c7ea57bc2c98935aef",
+      "remoteId": "qKPOP26o2k0"
+    },
+    {
+      "publishedAt": "2026-12-01T12:36:30",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-cold-case-eiffel-tower-con",
+      "mp4Sha256": "7fd9f5f9c320bba52cc3af1c46be58813b71a3684f8439c7ea57bc2c98935aef",
+      "remoteId": "18138382339680958"
+    },
+    {
+      "publishedAt": "2026-12-01T12:36:46",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-cold-case-eiffel-tower-con",
+      "mp4Sha256": "7fd9f5f9c320bba52cc3af1c46be58813b71a3684f8439c7ea57bc2c98935aef",
+      "remoteId": "2641860172948447"
+    },
+    {
+      "publishedAt": "2026-12-01T12:36:57",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-jam-paradox-choice",
+      "mp4Sha256": "6b3ffb9a8e08b774be4ee8c26fb3961f395c6de1f0d604704e96254c20a8f3e8",
+      "remoteId": "mh83KNlSgoA"
+    },
+    {
+      "publishedAt": "2026-12-01T12:37:59",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-jam-paradox-choice",
+      "mp4Sha256": "6b3ffb9a8e08b774be4ee8c26fb3961f395c6de1f0d604704e96254c20a8f3e8",
+      "remoteId": "18025596803935986"
+    },
+    {
+      "publishedAt": "2026-12-01T12:38:15",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-hidden-ledger-jam-paradox-choice",
+      "mp4Sha256": "6b3ffb9a8e08b774be4ee8c26fb3961f395c6de1f0d604704e96254c20a8f3e8",
+      "remoteId": "1093693046981932"
+    },
+    {
+      "publishedAt": "2026-12-01T12:38:24",
+      "channelId": "niti-vault",
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ikea-effect-bias",
+      "mp4Sha256": "37a1252ec515901843e8f5f1e91ef3a0320487527b6d1768203bbbc789b812d0",
+      "remoteId": "Ryol622Tups"
+    },
+    {
+      "publishedAt": "2026-12-01T12:39:23",
+      "channelId": "niti-vault",
+      "platform": "instagram",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ikea-effect-bias",
+      "mp4Sha256": "37a1252ec515901843e8f5f1e91ef3a0320487527b6d1768203bbbc789b812d0",
+      "remoteId": "18112887236239260"
+    },
+    {
+      "publishedAt": "2026-12-01T12:39:37",
+      "channelId": "niti-vault",
+      "platform": "facebook",
+      "date": "2026-12-01",
+      "slot": "morning",
+      "episodeId": "am-niti-vault-ikea-effect-bias",
+      "mp4Sha256": "37a1252ec515901843e8f5f1e91ef3a0320487527b6d1768203bbbc789b812d0",
+      "remoteId": "1811716240117335"
+    },
+    {
+      "publishedAt": "2026-12-02T03:56:04",
+      "channelId": "cold-case-history",
+      "platform": "youtube",
+      "date": "2026-12-02",
+      "slot": "morning",
+      "episodeId": "am-the-phantom-wallet-that-never-existed",
+      "mp4Sha256": "65e2d1dd51959c81b908b558ec53c65ec3d3c6a3b71030a1f340f1ee36b85d9e",
+      "remoteId": "UO2hBdfkpTw"
+    },
+    {
+      "publishedAt": "2026-12-02T03:58:13",
+      "channelId": "cold-case-history",
+      "platform": "instagram",
+      "date": "2026-12-02",
+      "slot": "morning",
+      "episodeId": "am-the-phantom-wallet-that-never-existed",
+      "mp4Sha256": "65e2d1dd51959c81b908b558ec53c65ec3d3c6a3b71030a1f340f1ee36b85d9e",
+      "remoteId": "18088475438331538"
+    },
+    {
+      "publishedAt": "2026-12-02T03:59:11",
+      "channelId": "cold-case-history",
+      "platform": "facebook",
+      "date": "2026-12-02",
+      "slot": "morning",
+      "episodeId": "am-the-phantom-wallet-that-never-existed",
+      "mp4Sha256": "65e2d1dd51959c81b908b558ec53c65ec3d3c6a3b71030a1f340f1ee36b85d9e",
+      "remoteId": "1157349547035519"
+    },
+    {
+      "publishedAt": "2026-12-02T17:40:13",
+      "channelId": "hidden-ledger",
+      "platform": "youtube",
+      "date": "2026-12-02",
+      "slot": "evening",
+      "episodeId": "pm-why-your-raise-vanishes-before-you-check-the-ban",
+      "mp4Sha256": "964a688e0af49ba0b4a4aeb3e5877e67b7bbea507c82f41b019ba64b45cd81af",
+      "remoteId": "2SUtQ9pB4iI"
+    },
+    {
+      "publishedAt": "2026-12-02T17:42:05",
+      "channelId": "hidden-ledger",
+      "platform": "instagram",
+      "date": "2026-12-02",
+      "slot": "evening",
+      "episodeId": "pm-why-your-raise-vanishes-before-you-check-the-ban",
+      "mp4Sha256": "964a688e0af49ba0b4a4aeb3e5877e67b7bbea507c82f41b019ba64b45cd81af",
+      "remoteId": "18113955925927035"
+    },
+    {
+      "publishedAt": "2026-12-02T17:42:46",
+      "channelId": "hidden-ledger",
+      "platform": "facebook",
+      "date": "2026-12-02",
+      "slot": "evening",
+      "episodeId": "pm-why-your-raise-vanishes-before-you-check-the-ban",
+      "mp4Sha256": "964a688e0af49ba0b4a4aeb3e5877e67b7bbea507c82f41b019ba64b45cd81af",
+      "remoteId": "1186269221025815"
+    }
+  ]
+}

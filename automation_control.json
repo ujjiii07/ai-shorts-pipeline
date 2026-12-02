@@ -1,0 +1,41 @@
+{
+  "enabled": true,
+  "model": "qwen3.5:9b",
+  "subtasks": {
+    "curiosity-en": {
+      "enabled": true,
+      "pipeline": "legacy_remotion",
+      "description": "ThrillQuestX Shorts (English)"
+    },
+    "curiosity-hi": {
+      "enabled": true,
+      "pipeline": "legacy_remotion",
+      "description": "ThrillQuestx Hindi (Hinglish)"
+    },
+    "mythology-hi": {
+      "enabled": true,
+      "pipeline": "legacy_remotion",
+      "description": "Trinetra Tales / YodhaSpirit (Hinglish)"
+    },
+    "cold-case-history": {
+      "enabled": true,
+      "pipeline": "mpt",
+      "description": "Cold Case History (English, option-a/ad)"
+    },
+    "hidden-ledger": {
+      "enabled": true,
+      "pipeline": "mpt",
+      "description": "Hidden Ledger (English, option-ad)"
+    },
+    "niti-vault": {
+      "enabled": true,
+      "pipeline": "mpt",
+      "description": "Niti Vault (Hinglish/EN, option-a)"
+    },
+    "gamezone-brief": {
+      "enabled": true,
+      "pipeline": "gamezone_clipping",
+      "description": "GameZone Brief (clipping_orchestrator.py)"
+    }
+  }
+}

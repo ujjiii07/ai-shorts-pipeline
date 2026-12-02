@@ -1,0 +1,461 @@
+{
+  "episodeId": "sample-vedic-surya-arghya",
+  "track": "mythology",
+  "category": "Vedas",
+  "topicTitle": "Why Ancient Vedic Tradition Offered Water to the Rising Sun in Copper",
+  "bgmMood": "mythology-devotional",
+  "coverBeatIndex": 0,
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat-01-hook",
+      "environment": "myth_forest",
+      "skyMood": "golden_divine",
+      "camera": "wide_establishing",
+      "headlineBadge": "VEDIC RAHASYA",
+      "characters": [
+        {
+          "id": "sage",
+          "role": "sage",
+          "mood": "serene",
+          "prop": "none",
+          "x": -0.82,
+          "y": 0,
+          "z": 1.85,
+          "facing": 1,
+          "scale": 0.58,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "copper_kalash",
+          "x": 0.44,
+          "y": 0,
+          "z": -1.75,
+          "scale": 0.96,
+          "rotYDeg": -14,
+          "action": "pulse"
+        }
+      ],
+      "sfx": [
+        { "file": "whoosh.wav", "offsetProgress": 0.02, "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "beat-02-vedas",
+      "environment": "myth_palace",
+      "skyMood": "golden_divine",
+      "camera": "two_shot_dialogue",
+      "headlineBadge": "RIGVEDA AUR ATHARVAVEDA",
+      "characters": [
+        {
+          "id": "shishya",
+          "role": "warrior_prince",
+          "mood": "worried",
+          "prop": "scroll",
+          "x": -0.76,
+          "y": 0,
+          "z": 0.25,
+          "facing": 1,
+          "scale": 0.54,
+          "speaking": false,
+          "motion": "idle"
+        },
+        {
+          "id": "rishi",
+          "role": "sage",
+          "mood": "serene",
+          "prop": "none",
+          "x": 0.76,
+          "y": 0,
+          "z": 0.25,
+          "facing": -1,
+          "scale": 0.54,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "vedic_manuscript",
+          "x": 0,
+          "y": 0,
+          "z": -2.15,
+          "scale": 1.0,
+          "rotYDeg": 0,
+          "action": "pulse"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.12, "volume": 0.36 }
+      ]
+    },
+    {
+      "id": "beat-03-prism-science",
+      "environment": "myth_forest",
+      "skyMood": "golden_divine",
+      "camera": "track_push_in",
+      "headlineBadge": "JAL PRISM SCIENCE",
+      "characters": [
+        {
+          "id": "sage",
+          "role": "sage",
+          "mood": "excited",
+          "prop": "none",
+          "x": -0.78,
+          "y": 0,
+          "z": -0.75,
+          "facing": 1,
+          "scale": 0.56,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "copper_kalash",
+          "x": 0.42,
+          "y": 0,
+          "z": -1.95,
+          "scale": 0.96,
+          "rotYDeg": -10,
+          "action": "tilt_test"
+        }
+      ],
+      "sfx": [
+        { "file": "whoosh.wav", "offsetProgress": 0.08, "volume": 0.36 }
+      ]
+    },
+    {
+      "id": "beat-04-circadian",
+      "environment": "ocean_coast",
+      "skyMood": "golden_divine",
+      "camera": "wide_establishing",
+      "headlineBadge": "BODY CLOCK RESET",
+      "characters": [
+        {
+          "id": "scientist",
+          "role": "scientist",
+          "mood": "excited",
+          "prop": "tablet",
+          "x": -0.82,
+          "y": 0,
+          "z": 1.85,
+          "facing": 1,
+          "scale": 0.58,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "earth_globe",
+          "x": 0.48,
+          "y": -0.38,
+          "z": -2.0,
+          "scale": 0.72,
+          "action": "spin"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.14, "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "beat-05-tamra-jal",
+      "environment": "myth_palace",
+      "skyMood": "golden_divine",
+      "camera": "wide_establishing",
+      "headlineBadge": "TAMRA JAL SCIENCE",
+      "characters": [
+        {
+          "id": "rishi",
+          "role": "sage",
+          "mood": "serene",
+          "prop": "scroll",
+          "x": -0.8,
+          "y": 0,
+          "z": 1.65,
+          "facing": 1,
+          "scale": 0.58,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "copper_kalash",
+          "x": 0.44,
+          "y": 0,
+          "z": -1.85,
+          "scale": 0.96,
+          "rotYDeg": -10,
+          "action": "static"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.16, "volume": 0.38 }
+      ]
+    },
+    {
+      "id": "beat-06-takeaway",
+      "environment": "myth_forest",
+      "skyMood": "golden_divine",
+      "camera": "wide_establishing",
+      "headlineBadge": "VEDIC DINCHARYA",
+      "characters": [
+        {
+          "id": "rishi",
+          "role": "sage",
+          "mood": "serene",
+          "prop": "none",
+          "x": -0.82,
+          "y": 0,
+          "z": 1.8,
+          "facing": 1,
+          "scale": 0.58,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "yagna_fire_altar",
+          "x": 0.44,
+          "y": 0,
+          "z": -1.85,
+          "scale": 0.82,
+          "rotYDeg": -12,
+          "action": "pulse"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.08, "volume": 0.38 }
+      ]
+    }
+  ],
+  "variants": {
+    "hinglish": {
+      "coverHeadline": "SURAJ KO TAMBE SE JAL KYUN CHADHATE THE?",
+      "coverHighlightWords": ["TAMBE", "KYUN"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Kya", "spoken": "क्या" },
+            { "display": "aapko", "spoken": "आपको" },
+            { "display": "pata", "spoken": "पता" },
+            { "display": "hai,", "spoken": "है,", "pageBreakAfter": true },
+            { "display": "purane", "spoken": "पुराने" },
+            { "display": "zamane", "spoken": "ज़माने" },
+            { "display": "mein", "spoken": "में", "pageBreakAfter": true },
+            { "display": "log", "spoken": "लोग" },
+            { "display": "subah", "spoken": "सुबह" },
+            { "display": "uthte", "spoken": "उठते", "pageBreakAfter": true },
+            { "display": "hi", "spoken": "ही" },
+            { "display": "tambe", "spoken": "तांबे" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "lotey", "spoken": "लोटे" },
+            { "display": "se", "spoken": "से" },
+            { "display": "Suraj", "spoken": "सूर्य", "pageBreakAfter": true },
+            { "display": "ko", "spoken": "को" },
+            { "display": "jal", "spoken": "जल" },
+            { "display": "kyun", "spoken": "क्यों", "pageBreakAfter": true },
+            { "display": "chadhate", "spoken": "चढ़ाते" },
+            { "display": "the?", "spoken": "थे?", "pageBreakAfter": true },
+            { "display": "Kya", "spoken": "क्या" },
+            { "display": "yeh", "spoken": "यह" },
+            { "display": "sirf", "spoken": "सिर्फ़", "pageBreakAfter": true },
+            { "display": "ek", "spoken": "एक" },
+            { "display": "pooja", "spoken": "पूजा" },
+            { "display": "thi", "spoken": "थी", "pageBreakAfter": true },
+            { "display": "ya", "spoken": "या" },
+            { "display": "koi", "spoken": "कोई" },
+            { "display": "gehra", "spoken": "गहरा", "pageBreakAfter": true },
+            { "display": "vigyan?", "spoken": "विज्ञान?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Darasal", "spoken": "दरअसल" },
+            { "display": "Rigveda", "spoken": "ऋग्वेद" },
+            { "display": "mein", "spoken": "में", "pageBreakAfter": true },
+            { "display": "Surya", "spoken": "सूर्य" },
+            { "display": "ko", "spoken": "को" },
+            { "display": "sabhi", "spoken": "सभी", "pageBreakAfter": true },
+            { "display": "praniyon", "spoken": "प्राणियों" },
+            { "display": "ki", "spoken": "की" },
+            { "display": "aatma", "spoken": "आत्मा", "pageBreakAfter": true },
+            { "display": "mana", "spoken": "माना" },
+            { "display": "gaya", "spoken": "गया" },
+            { "display": "hai,", "spoken": "है,", "pageBreakAfter": true },
+            { "display": "aur", "spoken": "और" },
+            { "display": "Atharvaveda", "spoken": "अथर्ववेद" },
+            { "display": "mein", "spoken": "में", "pageBreakAfter": true },
+            { "display": "subah", "spoken": "सुबह" },
+            { "display": "ki", "spoken": "की" },
+            { "display": "kiranon", "spoken": "किरणों", "pageBreakAfter": true },
+            { "display": "ko", "spoken": "को" },
+            { "display": "sharir", "spoken": "शरीर" },
+            { "display": "ki", "spoken": "की", "pageBreakAfter": true },
+            { "display": "sabse", "spoken": "सबसे" },
+            { "display": "shrestha", "spoken": "श्रेष्ठ" },
+            { "display": "natural", "spoken": "नैचुरल", "pageBreakAfter": true },
+            { "display": "aushadhi", "spoken": "औषधि" },
+            { "display": "bataya", "spoken": "बताया" },
+            { "display": "gaya", "spoken": "गया" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Jab", "spoken": "जब" },
+            { "display": "behte", "spoken": "बहते" },
+            { "display": "paani", "spoken": "पानी", "pageBreakAfter": true },
+            { "display": "ki", "spoken": "की" },
+            { "display": "patli", "spoken": "पतली" },
+            { "display": "dhaar", "spoken": "धार", "pageBreakAfter": true },
+            { "display": "se", "spoken": "से" },
+            { "display": "subah", "spoken": "सुबह" },
+            { "display": "ki", "spoken": "की", "pageBreakAfter": true },
+            { "display": "roshni", "spoken": "रोशनी" },
+            { "display": "guzarti", "spoken": "गुज़रती" },
+            { "display": "hai,", "spoken": "है,", "pageBreakAfter": true },
+            { "display": "toh", "spoken": "तो" },
+            { "display": "dhaar", "spoken": "धार" },
+            { "display": "ek", "spoken": "एक", "pageBreakAfter": true },
+            { "display": "natural", "spoken": "नैचुरल" },
+            { "display": "prism", "spoken": "प्रिज़्म" },
+            { "display": "ban", "spoken": "बन", "pageBreakAfter": true },
+            { "display": "kar", "spoken": "कर" },
+            { "display": "teekhi", "spoken": "तीखी" },
+            { "display": "kiranon", "spoken": "किरणों", "pageBreakAfter": true },
+            { "display": "ko", "spoken": "को" },
+            { "display": "aankhon", "spoken": "आंखों" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "liye", "spoken": "लिए" },
+            { "display": "bilkul", "spoken": "बिल्कुल" },
+            { "display": "narm", "spoken": "नर्म", "pageBreakAfter": true },
+            { "display": "bana", "spoken": "बना" },
+            { "display": "deti", "spoken": "देती" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Modern", "spoken": "मॉडर्न" },
+            { "display": "medical", "spoken": "मेडिकल" },
+            { "display": "science", "spoken": "साइंस", "pageBreakAfter": true },
+            { "display": "maanti", "spoken": "मानती" },
+            { "display": "hai", "spoken": "है" },
+            { "display": "ki", "spoken": "कि", "pageBreakAfter": true },
+            { "display": "subah", "spoken": "सुबह" },
+            { "display": "ki", "spoken": "की" },
+            { "display": "pehli", "spoken": "पहली", "pageBreakAfter": true },
+            { "display": "kiran", "spoken": "किरण" },
+            { "display": "aankhon", "spoken": "आंखों" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "zariye", "spoken": "ज़रिए" },
+            { "display": "brain", "spoken": "ब्रेन" },
+            { "display": "ki", "spoken": "की", "pageBreakAfter": true },
+            { "display": "body", "spoken": "बॉडी" },
+            { "display": "clock", "spoken": "क्लॉक" },
+            { "display": "reset", "spoken": "रीसेट", "pageBreakAfter": true },
+            { "display": "karke", "spoken": "करके" },
+            { "display": "neend,", "spoken": "नींद," },
+            { "display": "urja", "spoken": "ऊर्जा", "pageBreakAfter": true },
+            { "display": "aur", "spoken": "और" },
+            { "display": "din", "spoken": "दिन" },
+            { "display": "bhar", "spoken": "भर", "pageBreakAfter": true },
+            { "display": "ka", "spoken": "का" },
+            { "display": "mood", "spoken": "मूड" },
+            { "display": "sudharti", "spoken": "सुधारती" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Saath", "spoken": "साथ" },
+            { "display": "hi", "spoken": "ही" },
+            { "display": "raat", "spoken": "रात", "pageBreakAfter": true },
+            { "display": "bhar", "spoken": "भर" },
+            { "display": "tambe", "spoken": "तांबे" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "lotey", "spoken": "लोटे" },
+            { "display": "mein", "spoken": "में" },
+            { "display": "rakha", "spoken": "रखा", "pageBreakAfter": true },
+            { "display": "paani", "spoken": "पानी" },
+            { "display": "peene", "spoken": "पीने" },
+            { "display": "se", "spoken": "से", "pageBreakAfter": true },
+            { "display": "copper", "spoken": "कॉपर" },
+            { "display": "ions", "spoken": "आयन्स" },
+            { "display": "paani", "spoken": "पानी", "pageBreakAfter": true },
+            { "display": "ke", "spoken": "के" },
+            { "display": "bacteria", "spoken": "बैक्टीरिया" },
+            { "display": "mita", "spoken": "मिटा", "pageBreakAfter": true },
+            { "display": "dete", "spoken": "देते" },
+            { "display": "hain,", "spoken": "हैं," },
+            { "display": "jisse", "spoken": "जिससे", "pageBreakAfter": true },
+            { "display": "hamara", "spoken": "हमारा" },
+            { "display": "paachan", "spoken": "पाचन" },
+            { "display": "aur", "spoken": "और", "pageBreakAfter": true },
+            { "display": "immunity", "spoken": "इम्युनिटी" },
+            { "display": "mazboot", "spoken": "मज़बूत" },
+            { "display": "hoti", "spoken": "होती" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Yani", "spoken": "यानी" },
+            { "display": "hamare", "spoken": "हमारे" },
+            { "display": "rishiyon", "spoken": "ऋषियों", "pageBreakAfter": true },
+            { "display": "ne", "spoken": "ने" },
+            { "display": "sehat,", "spoken": "सेहत," },
+            { "display": "dhoop", "spoken": "धूप", "pageBreakAfter": true },
+            { "display": "aur", "spoken": "और" },
+            { "display": "vigyan", "spoken": "विज्ञान" },
+            { "display": "ko", "spoken": "को", "pageBreakAfter": true },
+            { "display": "hamari", "spoken": "हमारी" },
+            { "display": "roz", "spoken": "रोज़" },
+            { "display": "ki", "spoken": "की", "pageBreakAfter": true },
+            { "display": "dincharya", "spoken": "दिनचर्या" },
+            { "display": "bana", "spoken": "बना" },
+            { "display": "diya.", "spoken": "दिया।", "pageBreakAfter": true },
+            { "display": "Kal", "spoken": "कल" },
+            { "display": "subah", "spoken": "सुबह" },
+            { "display": "phone", "spoken": "फ़ोन", "pageBreakAfter": true },
+            { "display": "chhod", "spoken": "छोड़" },
+            { "display": "kar", "spoken": "कर" },
+            { "display": "aap", "spoken": "आप", "pageBreakAfter": true },
+            { "display": "kitni", "spoken": "कितनी" },
+            { "display": "der", "spoken": "देर" },
+            { "display": "dhoop", "spoken": "धूप", "pageBreakAfter": true },
+            { "display": "mein", "spoken": "में" },
+            { "display": "bitayenge?", "spoken": "बिताएंगे?", "pageBreakAfter": true },
+            { "display": "Comment", "spoken": "कमेंट" },
+            { "display": "kijiye!", "spoken": "कीजिए!" }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "Purane Zamane Mein Suraj Ko Tambe Se Jal Kyun Chadhate The? Vedic Science #Shorts",
+          "description": "Kya Surya Arghya sirf ek puja thi? Rigveda, Atharvaveda, morning circadian science aur Tamra Jal ke peeche ka chhupa vigyan jaaniye!",
+          "hashtags": ["#Shorts", "#Vedas", "#SanatanScience", "#SuryaArghya", "#TrinetraTales"]
+        },
+        "instagram": {
+          "title": "Purane Zamane Mein Suraj Ko Jal Kyun Chadhate The?",
+          "description": "Tambe ke lotey, subah ki pehli kiran aur Vedas ka chhupa hua health secret jo aaj ki modern science bhi maanti hai!",
+          "hashtags": ["#vedas", "#sanatandharma", "#suryaarghya", "#indianwisdom", "#reelsindia"]
+        },
+        "facebook": {
+          "title": "Suraj Ko Tambe Ke Lotey Se Jal Chadhane Ka Asli Vigyan!",
+          "description": "Rigveda aur Atharvaveda ki woh parampara jo hamari body clock aur immunity dono ko boost karti hai.",
+          "hashtags": ["#Vedas", "#SanatanKatha", "#SuryaArghya", "#IndianWisdom"]
+        }
+      }
+    }
+  }
+}

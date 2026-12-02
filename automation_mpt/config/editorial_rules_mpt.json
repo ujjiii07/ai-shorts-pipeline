@@ -1,0 +1,138 @@
+{
+  "version": "1.0.0",
+  "audio": {
+    "bannedSfxSubstrings": ["shankh", "conch"],
+    "allowedSfxFiles": ["whoosh.wav", "ding.wav", "bow-twang.wav", "boom.wav"],
+    "targetIntegratedLufs": -14.0,
+    "sampleRate": 48000,
+    "channels": 2
+  },
+  "hooks": {
+    "requireCuriosityGapHook": true,
+    "bannedHinglishFirstWords": ["ruko", "wait"],
+    "rejectDateFirstOpeners": true,
+    "requireVisualHookBeat1": true,
+    "requireTextOverlayBeat1": true,
+    "textOverlayMaxWords": 8,
+    "bannedOpeningPatterns": [
+      "In this video",
+      "Today we",
+      "Have you ever wondered",
+      "Let me tell you",
+      "So basically"
+    ],
+    "requireMidScriptTeaser": true,
+    "midTeaserBeatRange": [3, 4],
+    "requireEndFollowCta": true
+  },
+  "duration": {
+    "minBeats": 6,
+    "maxBeats": 10,
+    "targetMinSec": 45.0,
+    "targetIdealMaxSec": 60.0,
+    "hardMaxSec": 80.0,
+    "hardMinSec": 40.0,
+    "minWordsProduction": 120,
+    "maxWordsProduction": 230,
+    "estimatedWpsEn": 2.85,
+    "estimatedWpsHinglish": 2.75
+  },
+  "visuals": {
+    "validVisualModes": ["option-a", "option-ad"],
+    "channelImageRouting": {
+      "niti-vault": "gemini-primary-sdxl-fallback",
+      "cold-case-history": "local-sdxl",
+      "hidden-ledger": "local-sdxl"
+    },
+    "imageFallbackHierarchy": [
+      "gemini-primary",
+      "local-sdxl-fallback"
+    ],
+    "requireSceneImagesOnAllBeats": true,
+    "validMotionPresets": [
+      "push_in",
+      "pull_out",
+      "orbit_left",
+      "orbit_right",
+      "pedestal_up",
+      "creep_forward",
+      "slider_track",
+      "zen_orbit"
+    ],
+    "validWidgetKinds": [
+      "stat_bars",
+      "dossier_card",
+      "step_grid_2x2",
+      "quote_highlighter",
+      "running_receipt",
+      "multiplier_columns",
+      "radial_protocol",
+      "split_versus",
+      "timeline_ribbon",
+      "question_cta"
+    ],
+    "forbidPromptTextKeywords": [
+      "subtitle",
+      "caption",
+      "typography",
+      "infographic text",
+      "watermark",
+      "rendered text"
+    ],
+    "ancientMythCategories": ["mythology-strategy", "chanakya-niti"],
+    "modernAnachronismWords": [
+      "laptop",
+      "smartphone",
+      "iphone",
+      "stock chart",
+      "skyscraper",
+      "helicopter",
+      "suit and tie",
+      "neon sign"
+    ]
+  },
+  "critic": {
+    "minScoreToApprove": 8,
+    "maxScoreWithoutIssuesCap": 9,
+    "requireAdversarialRevisionPass": true,
+    "minRound1Improvements": 2,
+    "forbidLightweightCriticModels": true,
+    "requiredDimensions": ["script", "screenplay", "bgm", "pacing"]
+  },
+  "publishing": {
+    "youtubeSelfDeclaredMadeForKids": false,
+    "requireCriticApprovalBeforePublish": true,
+    "requireCleanupAfterPublish": true,
+    "fbReelsHardLimitSec": 90
+  },
+  "engagement": {
+    "autoPostPinnedComment": true,
+    "autoPostFbComment": true,
+    "autoPostIgComment": true,
+    "commentDelaySeconds": 5
+  },
+  "seo": {
+    "youtube": {
+      "titleMaxChars": 100,
+      "requireKeywordInFirst5Words": true,
+      "minHashtags": 5,
+      "maxHashtags": 8
+    },
+    "instagram": {
+      "captionMaxChars": 2200,
+      "minHashtags": 15,
+      "maxHashtags": 20,
+      "requireHashtagTierMix": true
+    },
+    "facebook": {
+      "titleMaxChars": 80,
+      "requireShareCta": true,
+      "maxHashtags": 6
+    }
+  },
+  "tts": {
+    "preferredEnglishEngine": "kokoro",
+    "defaultEnglishVoice": "am_michael",
+    "fallbackEngine": "edge-tts"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "The Flywheel Effect: How Small Wins Compound Exponential Momentum. Step 1: Massive cast iron flywheel locked in place; Step 2: Straining hand pushing against heavy friction resistance; Step 3: Compounding closed-loop rotational momentum; Step 4: Stored kinetic energy powering gears and lightbulbs effortlessly.",
+  "sceneDurationMs": 35880,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Locked Massive Flywheel",
+      "sequence": 1,
+      "narrativeRole": "Breakthrough success premise: massive five-ton cast iron flywheel held by friction brake",
+      "subtitle": "Breakthrough success never comes from a single giant leap. It works like pushing a massive five-ton cast iron flywheel.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 60,
+        "width": 960,
+        "height": 430
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 200,
+        "durationMs": 6657,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 70],
+        "end": [540, 480],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Initial Exhausting Push Against Friction",
+      "sequence": 2,
+      "narrativeRole": "Straining against resistance with barely any visible motion",
+      "subtitle": "At first, you push with all your strength and it barely creeps forward an inch. Every single push feels exhausting with almost zero visible speed.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 500,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 7007,
+        "durationMs": 8324,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 510],
+        "end": [540, 940],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Compounding Closed-Loop Rotational Momentum",
+      "sequence": 3,
+      "narrativeRole": "Rotational inertia takes over as circular feedback accelerates the flywheel",
+      "subtitle": "But as you keep pushing in the exact same direction, rotational inertia begins to compound. Suddenly, the wheel's own massive weight works for you, spinning faster and faster under its own unstoppable momentum.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 960,
+        "width": 960,
+        "height": 460
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 15481,
+        "durationMs": 12410,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 970],
+        "end": [540, 1410],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Effortless Compound Output: Powered Gears & Lights",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: the flywheel drives power gears and lights automatically",
+      "subtitle": "Stop searching for one lucky breakthrough. Push your flywheel every single day. Have you felt this flywheel momentum in your work? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 1430,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 28041,
+        "durationMs": 7339,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 1440],
+        "end": [540, 1870],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

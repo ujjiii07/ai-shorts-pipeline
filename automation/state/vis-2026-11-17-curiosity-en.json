@@ -1,0 +1,74 @@
+{
+  "round": 1,
+  "mp4Sha256": "a7cb7b2fd35ec86a486e228bb5ccbf781435505ee7c3bf36308ef29686f83e87",
+  "propsSha256": "07d7a5400042f923f90806c9512e82e6d01512ad641c246491e16e6e4932af1c",
+  "episodeSha256": "3acea20687a1bb1ff3e243ada96a94ee2bb660f0fedc43e118a49dd4290caf94",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited props.json sfxCues; confirmed only allowed cues (whoosh, ding, boom) are present. Zero conch or shankh audio cues found."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-17/evening/curiosity-en-pm-fosbury-flop-high-jump-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Centered white high-jump crossbar goal frame, illuminated stadium floodlight towers with warm beam cones on green pitch, and coach character with glowing lightbulb prop.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Daylight stadium arena with twin floodlight towers, central white goal crossbar, green pitch markings, and coach character holding glowing lightbulb prop.",
+      "characterFraming": "Coach speaker cleanly framed on left at x=-0.70 with grounded shadow, ample headroom, zero bezel clipping.",
+      "captionLegibility": "Top badge JUMPING UNDER THE BAR and bottom subtitle bar from underneath are crisp with yellow highlight tracking.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-ridicule",
+      "visiblePropsObserved": "Sunset twilight stadium arena with illuminated floodlight towers, white goal crossbar, and coach speaker displaying worried reaction.",
+      "characterFraming": "Speaker character stably anchored on left margin with ample distance from stadium goal, zero clipping.",
+      "captionLegibility": "Top badge THE WORLD LAUGHED and lower subtitle backwards, doctors warned render with clear contrast.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-paradox",
+      "visiblePropsObserved": "Warm sunset stadium horizon with glowing sun orb, white high jump crossbar goal, and gesturing coach explaining center of mass physics.",
+      "characterFraming": "Character positioned comfortably in left safe margin without overlapping center crossbar structure.",
+      "captionLegibility": "Top badge THE PHYSICS PARADOX and subtitle his back, his show sharp white glyphs with active word highlighted.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-gold",
+      "visiblePropsObserved": "Dusk crimson stadium sky with twin illuminated floodlight beams, central white goal frame, and coach celebrating record jump.",
+      "characterFraming": "Character framed with full vertical margin clearance above grass pitch line, zero UI boundary overlap.",
+      "captionLegibility": "Top badge 7 FEET 4 INCHES and bottom subtitle fans watched him display crisp typography and high readability.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-legacy",
+      "visiblePropsObserved": "Golden divine sunset over athletic stadium field with twin floodlight masts, central crossbar goal, and confident coach character.",
+      "characterFraming": "Speaker grounded on left turf margin with excellent spacing from stadium goal and safe bottom margin.",
+      "captionLegibility": "Top badge TRUST THE SCIENCE and call to action caption would you break are razor sharp and fully legible.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Full visual QA inspection confirmed high-contrast 9:16 safe margins, zero character clipping, authentic stadium props, and verified zero banned SFX."
+}

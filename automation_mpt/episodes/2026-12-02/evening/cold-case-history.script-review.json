@@ -1,0 +1,53 @@
+{
+  "approved": true,
+  "approvedAt": "2026-12-02T16:10:55.099784",
+  "approvedManifestSha256": "ce4419353771f66aa737272c6c6479000c47452f8609b541999c0808f5af7fe0",
+  "reviewerModel": "inherit",
+  "roundsCompleted": 6,
+  "scores": {
+    "script": 9,
+    "screenplay": 9,
+    "bgm": 9,
+    "pacing": 9,
+    "visualModeFit": 9
+  },
+  "addressedPriorIssues": [
+    {
+      "beatId": "beat-01",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped all 'no <noun>' triggers and kept a pure positive macro description of a single smooth thin white filament on a clean rectangular glass slide over dark slate under a cool cyan spotlight."
+    },
+    {
+      "beatId": "beat-02",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped 'no license plate/text' negative triggers in favor of a pure positive side-profile shot of an abandoned dark 1990s sedan with an unlit dark body in tall wet weeds along a misty PEI dirt road."
+    },
+    {
+      "beatId": "beat-03",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped 'no fur trim/collar tag/white shirt' negative triggers and kept a pure positive overhead close-up of a weathered black leather jacket sleeve and shoulder on wet brown pine needles with tiny faint white wisps under a flashlight spotlight."
+    },
+    {
+      "beatId": "beat-05",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped 'no badges/pocket/text' negative triggers and kept a pure positive medium documentary portrait of a female geneticist with eyeglasses in a smooth solid black knit turtleneck sweater inside a dark blue-lit 1990s genetics lab."
+    },
+    {
+      "beatId": "beat-07",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped 'no people/distorted faces/wall crests' negative triggers and kept a pure positive close-mid photograph of a spotlighted dark oak courtroom witness stand and wooden jury rail in a solemn empty courtroom with plain dark mahogany paneling."
+    },
+    {
+      "beatId": "beat-08",
+      "dimension": "screenplay",
+      "status": "resolved",
+      "verification": "Stripped 'no desk lamp/paper/text' negative triggers and kept a pure positive composition of a black-and-brass optical microscope with an angled metal ocular eyepiece and clean rectangular glass slide on a bare dark obsidian slate table lit from off-camera."
+    }
+  ],
+  "summary": "Round 6 confirms that all positive-prompt 'no <noun>' triggers on Beats 1, 2, 3, 5, 7, and 8 have been cleanly replaced with pure positive SDXL visual descriptions that match each beat's narration literally while preserving dark lower thirds and editorial compliance. Narration, BGM (output022.mp3), SFX, and option-a visualMode remain unchanged and approved."
+}

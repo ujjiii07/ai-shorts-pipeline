@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "Second-Order Thinking: Why Smart People Make Disastrous Decisions. Panel 1: Wooden reward chest with gold coins next to woven basket with rearing cobras; Panel 2: Falling domino pulling tripwire connected to overhead swinging spiked iron wrecking ball; Panel 3: Two-tier branching decision tree schematic comparing First-Order instant checkmark with Second-Order cascading warning nodes; Panel 4: Dual-pan mechanical balance scale weighing an evaporating sugar cube against a massive monolithic iron anchor plunging into the abyss.",
+  "sceneDurationMs": 48000,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Reward Chest and Cobra Basket",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive truth: quick fixes create worse secondary disasters (Cobra Effect)",
+      "subtitle": "Solving an urgent problem with a quick fix often creates a secondary disaster twice as bad. When colonial authorities paid bounties for dead cobras, citizens bred cobras for profit.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 50,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 200,
+        "durationMs": 10852,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [180, 260],
+        "end": [820, 380],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Falling Domino Tripping Overhead Spiked Wrecking Ball",
+      "sequence": 2,
+      "narrativeRole": "Physical visual metaphor: kicking a domino unaware of the massive swinging wrecking ball overhead",
+      "subtitle": "First-order thinking only sees the immediate win. Picture kicking a green wooden domino for quick satisfaction, completely oblivious that the falling domino pulls a tripwire swinging a giant iron wrecking ball.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 510,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 11202,
+        "durationMs": 12422,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [220, 780],
+        "end": [840, 680],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Two-Tier Branching Schematic: Checkmark vs Cascading Crisis Loops",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: Garrett Hardin systems law - you can never do merely one thing",
+      "subtitle": "Look at the branching schematic. As ecologist Garrett Hardin proved, you can never do merely one thing. Level one brings quick relief, but level two unleashes cascading unintended consequences, hidden debt, and systemic collapse.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 980,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 23774,
+        "durationMs": 13913,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 1030],
+        "end": [880, 1380],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Balance Scale: Evaporating Sugar Cube vs Monolithic Plunging Anchor",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: ask And Then What? + closing engagement CTA",
+      "subtitle": "Master thinkers never stop at the initial outcome. Before every crucial choice, pause and ask the golden question: And then what? Have you used this model? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 1450,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 37837,
+        "durationMs": 9663,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [240, 1610],
+        "end": [860, 1780],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

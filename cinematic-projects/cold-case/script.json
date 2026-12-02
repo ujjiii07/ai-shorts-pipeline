@@ -1,0 +1,34 @@
+{
+ "title": "Cold Case File: The Blackwood Ridge Disappearance",
+ "takes": [
+  {"take": "T01_open", "lines": [
+   {"id": 1, "text": "On November fourteenth, nineteen eighty-four, twenty-two-year-old Marcus Vance vanished without a trace.",
+    "spoken": "On November fourteenth, nineteen eighty-four, twenty-two-year-old Marcus Vance vanished without a trace.",
+    "hero": "evidence file folder marked MISSING", "typed": "COLD CASE · 1984", "gap_after": 0.8},
+   {"id": 2, "text": "Search teams combed sixty square miles of dense forest, finding only an abandoned brass compass.",
+    "spoken": "Search teams combed sixty square miles of dense forest, finding only an abandoned brass compass.",
+    "hero": "incident report with red pin", "typed": "BLACKWOOD RIDGE", "gap_after": 0.8}
+  ]},
+  {"take": "T02_discovery", "lines": [
+   {"id": 3, "text": "Forty years of silence passed, until excavators unearthed a buried steel lockbox three feet beneath the soil.",
+    "spoken": "Forty years of silence passed, until excavators unearthed a buried steel lockbox three feet beneath the soil.",
+    "hero": "card UNNOTICED EVIDENCE", "typed": "NEW EVIDENCE", "gap_after": 0.8}
+  ]},
+  {"take": "T03_audio", "lines": [
+   {"id": 4, "text": "Inside lay a micro-cassette recorder with a handwritten label reading: Do not look behind you.",
+    "spoken": "Inside lay a micro-cassette recorder with a handwritten label reading: Do not look behind you.",
+    "hero": "polaroid photo with evidence tape", "typed": "EXHIBIT B", "gap_after": 0.8}
+  ]},
+  {"take": "T04_forensics", "lines": [
+   {"id": 5, "text": "Forensic audio cleanup isolated fourteen seconds of audio, revealing a second voice whispering in the background.",
+    "spoken": "Forensic audio cleanup isolated fourteen seconds of audio, revealing a second voice whispering in the background.",
+    "hero": "forensic waveform dossier", "typed": "UNIDENTIFIED VOICE", "gap_after": 0.8}
+  ]},
+  {"take": "T05_close", "lines": [
+   {"id": 6, "text": "The file remains officially open. Can you decode what happened? Follow Cold Case.",
+    "spoken": "The file remains officially open. Can you decode what happened? Follow Cold Case.",
+    "hero": "pull-back to the full evidence wall connected by red string", "typed": "UNSOLVED", "gap_after": 1.2}
+  ]}
+ ],
+ "fact_notes": ["Noir forensic investigation evidence board format."]
+}

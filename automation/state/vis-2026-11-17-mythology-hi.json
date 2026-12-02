@@ -1,0 +1,75 @@
+{
+  "round": 1,
+  "mp4Sha256": "2b14ce7d257c8c9e7fd442bc285383c1dfb8e7730d736d39d210b6a362a6cd5f",
+  "propsSha256": "460880e92a9c02cb5275fb8718e83b451feb7fda7b8f4b47c6a66fdc878da765",
+  "episodeSha256": "fdae5573c995519e68c93618d06d8316572ee2e1c9c330037f9a54afc08b5328",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/bow-twang.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited props.json sfxCues; confirmed approved epic battlefield cues (whoosh, ding, bow-twang, boom) are present. Zero shankh or conch audio detected."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-17/evening/mythology-hi-pm-rama-samudra-prarthana-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Radiant golden sunset orb over tranquil ocean waters with three-masted wooden sailing vessel, coastal lighthouse silhouette, and Lord Rama standing in warrior armor.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Coastal seashore at divine dawn with rising golden sun, sailing vessel on blue ocean, coastal lighthouse, and Lord Rama standing in armor.",
+      "characterFraming": "Lord Rama framed reverently on left shoreline with quiver of arrows, gold sash, and clear vertical clearance.",
+      "captionLegibility": "Top badge TEEN DIN KI PRARTHANA and subtitle ke kinare baithkar are crystal clear with yellow highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-maryada",
+      "visiblePropsObserved": "Sunset coastline with warm glowing sun, three-masted wooden ship, coastal lighthouse, and two-shot dialogue between Rama and Lakshmana.",
+      "characterFraming": "Lord Rama on left facing warrior Lakshmana on right holding bow, excellent bilateral balance and zero overlap.",
+      "captionLegibility": "Top badge DHARMA AUR VINAY and dialogue subtitles lekin Prabhu Ram display bold legible letters and yellow highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-ahankar",
+      "visiblePropsObserved": "Stormy ocean coast with dark moody sky, ocean waters, distant ship and lighthouse silhouettes, and determined Lord Rama standing on shore.",
+      "characterFraming": "Lord Rama framed firmly at lower left with grounded stance, well clear of ocean horizon and UI boundaries.",
+      "captionLegibility": "Top badge SAMUNDAR KA AHANKAR and penance narration captions are easily readable against dark navy backdrop.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-krodh",
+      "visiblePropsObserved": "Stormy turbulent ocean coast with tilted sailing ship, dark sky, and Lord Rama raising the divine bow with radiant golden energy wheel.",
+      "characterFraming": "Lord Rama positioned dynamically at left with glowing divine aura prop, zero clipping or overlap with subtitles.",
+      "captionLegibility": "Top badge BHAY BINU HOYI NA PREETI and Tulsidas chaupai subtitle bhay binu hoyi are stark and high contrast.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-dharma-lesson",
+      "visiblePropsObserved": "Peaceful ocean coast at golden divine sunset with calm waters, three-masted wooden ship, coastal lighthouse, and serene Lord Rama.",
+      "characterFraming": "Lord Rama centered gracefully on lower left shoreline with traditional tilak and divine aura, no clipping.",
+      "captionLegibility": "Top badge SHAKTI AUR VINAY and dharma lesson subtitle samajh leti hai render crisply in bottom safe zone.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Exemplary visual rendering of Ramayana ocean prayer sequence across all 5 beats and cover. Epic ocean environments, sacred props, clear 9:16 dialogue staging, and zero banned audio."
+}

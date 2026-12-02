@@ -1,0 +1,339 @@
+{
+  "episodeId": "am-hidden-ledger-diderot-effect",
+  "channelId": "hidden-ledger",
+  "category": "money-psychology",
+  "language": "en",
+  "topicTitle": "Why One Free Upgrade Makes You Spend 5x More",
+  "visualMode": "option-ad",
+  "visualModeRationale": "Blends cinematic historical vignettes (1769 Paris studio) with glass financial charts (receipt cascade and 5.7x ripple comparison) to maximize retention.",
+  "styleBible": "dark cinematic editorial documentary lighting, obsidian and antique gold palette, crisp foreground depth separation, clean dark lower third for captions, no text in scene",
+  "sources": [
+    "Denis Diderot, Regrets on Parting with My Old Dressing Gown (1769)"
+  ],
+  "bgmSpec": {
+    "track": "output000.mp3",
+    "mood": "finance-tension",
+    "gainDb": 0.0
+  },
+  "narration": {
+    "voice": "en-US-AndrewMultilingualNeural",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": [
+          {"display": "Why", "spoken": "Why"},
+          {"display": "does", "spoken": "does"},
+          {"display": "a", "spoken": "a"},
+          {"display": "15%", "spoken": "fifteen percent"},
+          {"display": "pay", "spoken": "pay"},
+          {"display": "raise", "spoken": "raise"},
+          {"display": "still", "spoken": "still"},
+          {"display": "leave", "spoken": "leave"},
+          {"display": "your", "spoken": "your"},
+          {"display": "wallet", "spoken": "wallet"},
+          {"display": "near", "spoken": "near"},
+          {"display": "$0", "spoken": "zero dollars"},
+          {"display": "within", "spoken": "within"},
+          {"display": "three", "spoken": "three"},
+          {"display": "months?", "spoken": "months?"}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Back", "spoken": "Back"},
+          {"display": "in", "spoken": "in"},
+          {"display": "1769,", "spoken": "seventeen sixty nine,"},
+          {"display": "French", "spoken": "French"},
+          {"display": "writer", "spoken": "writer"},
+          {"display": "Denis", "spoken": "Denis"},
+          {"display": "Diderot", "spoken": "Diderot"},
+          {"display": "received", "spoken": "received"},
+          {"display": "one", "spoken": "one"},
+          {"display": "luxurious", "spoken": "luxurious"},
+          {"display": "crimson", "spoken": "crimson"},
+          {"display": "silk", "spoken": "silk"},
+          {"display": "robe", "spoken": "robe"},
+          {"display": "for", "spoken": "for"},
+          {"display": "free.", "spoken": "free."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Inside", "spoken": "Inside"},
+          {"display": "his", "spoken": "his"},
+          {"display": "study,", "spoken": "study,"},
+          {"display": "that", "spoken": "that"},
+          {"display": "new", "spoken": "new"},
+          {"display": "robe", "spoken": "robe"},
+          {"display": "made", "spoken": "made"},
+          {"display": "his", "spoken": "his"},
+          {"display": "worn", "spoken": "worn"},
+          {"display": "oak", "spoken": "oak"},
+          {"display": "chair,", "spoken": "chair,"},
+          {"display": "old", "spoken": "old"},
+          {"display": "rug,", "spoken": "rug,"},
+          {"display": "and", "spoken": "and"},
+          {"display": "faded", "spoken": "faded"},
+          {"display": "walls", "spoken": "walls"},
+          {"display": "look", "spoken": "look"},
+          {"display": "cheap,", "spoken": "cheap,"},
+          {"display": "triggering", "spoken": "triggering"},
+          {"display": "constant", "spoken": "constant"},
+          {"display": "upgrades.", "spoken": "upgrades."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Soon", "spoken": "Soon"},
+          {"display": "he", "spoken": "he"},
+          {"display": "was", "spoken": "was"},
+          {"display": "drowning", "spoken": "drowning"},
+          {"display": "in", "spoken": "in"},
+          {"display": "debt", "spoken": "debt"},
+          {"display": "and", "spoken": "and"},
+          {"display": "wrote", "spoken": "wrote"},
+          {"display": "that", "spoken": "that"},
+          {"display": "he", "spoken": "he"},
+          {"display": "became", "spoken": "became"},
+          {"display": "the", "spoken": "the"},
+          {"display": "slave", "spoken": "slave"},
+          {"display": "of", "spoken": "of"},
+          {"display": "his", "spoken": "his"},
+          {"display": "new", "spoken": "new"},
+          {"display": "robe.", "spoken": "robe."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Psychologists", "spoken": "Psychologists"},
+          {"display": "call", "spoken": "call"},
+          {"display": "this", "spoken": "this"},
+          {"display": "the", "spoken": "the"},
+          {"display": "Diderot", "spoken": "Diderot"},
+          {"display": "Effect:", "spoken": "Effect:"},
+          {"display": "one", "spoken": "one"},
+          {"display": "espresso", "spoken": "espresso"},
+          {"display": "machine", "spoken": "machine"},
+          {"display": "quietly", "spoken": "quietly"},
+          {"display": "demands", "spoken": "demands"},
+          {"display": "a", "spoken": "a"},
+          {"display": "grinder,", "spoken": "grinder,"},
+          {"display": "mugs,", "spoken": "mugs,"},
+          {"display": "and", "spoken": "and"},
+          {"display": "counter", "spoken": "counter"},
+          {"display": "remodel.", "spoken": "remodel."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "What", "spoken": "What"},
+          {"display": "looked", "spoken": "looked"},
+          {"display": "like", "spoken": "like"},
+          {"display": "a", "spoken": "a"},
+          {"display": "single", "spoken": "single"},
+          {"display": "$200", "spoken": "two hundred dollar"},
+          {"display": "impulse", "spoken": "impulse"},
+          {"display": "buy", "spoken": "buy"},
+          {"display": "quietly", "spoken": "quietly"},
+          {"display": "multiplies", "spoken": "multiplies"},
+          {"display": "into", "spoken": "into"},
+          {"display": "$1,140", "spoken": "eleven hundred forty dollars"},
+          {"display": "of", "spoken": "of"},
+          {"display": "forced", "spoken": "forced"},
+          {"display": "matching", "spoken": "matching"},
+          {"display": "lifestyle", "spoken": "lifestyle"},
+          {"display": "upgrades.", "spoken": "upgrades."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "To", "spoken": "To"},
+          {"display": "break", "spoken": "break"},
+          {"display": "this", "spoken": "this"},
+          {"display": "hidden", "spoken": "hidden"},
+          {"display": "psychological", "spoken": "psychological"},
+          {"display": "chain,", "spoken": "chain,"},
+          {"display": "apply", "spoken": "apply"},
+          {"display": "the", "spoken": "the"},
+          {"display": "30-day", "spoken": "thirty day"},
+          {"display": "isolation", "spoken": "isolation"},
+          {"display": "rule:", "spoken": "rule:"},
+          {"display": "allow", "spoken": "allow"},
+          {"display": "zero", "spoken": "zero"},
+          {"display": "companion", "spoken": "companion"},
+          {"display": "purchases", "spoken": "purchases"},
+          {"display": "for", "spoken": "for"},
+          {"display": "one", "spoken": "one"},
+          {"display": "full", "spoken": "full"},
+          {"display": "month.", "spoken": "month."}
+        ]
+      },
+      {
+        "tokens": [
+          {"display": "Next", "spoken": "Next"},
+          {"display": "time", "spoken": "time"},
+          {"display": "you", "spoken": "you"},
+          {"display": "want", "spoken": "want"},
+          {"display": "one", "spoken": "one"},
+          {"display": "upgrade,", "spoken": "upgrade,"},
+          {"display": "ask", "spoken": "ask"},
+          {"display": "yourself", "spoken": "yourself"},
+          {"display": "what", "spoken": "what"},
+          {"display": "else", "spoken": "else"},
+          {"display": "it", "spoken": "it"},
+          {"display": "will", "spoken": "will"},
+          {"display": "quietly", "spoken": "quietly"},
+          {"display": "force", "spoken": "force"},
+          {"display": "you", "spoken": "you"},
+          {"display": "to", "spoken": "to"},
+          {"display": "replace", "spoken": "replace"},
+          {"display": "tomorrow.", "spoken": "tomorrow."}
+        ]
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Atmospheric close-up of a worn leather wallet resting beside an open brass pocket watch on a dark walnut desk, moody amber rim lighting, shallow depth of field",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.04, "volume": 0.34}],
+      "widget": {
+        "kind": "stat_bars",
+        "title": "WALLET AFTER A RAISE",
+        "rows": [
+          {"label": "+15% SALARY RAISE", "ratio": 0.92, "color": "green", "valueLabel": "+15%"},
+          {"label": "WATCH & UPGRADES", "ratio": 0.72, "color": "red", "valueLabel": "-9%"},
+          {"label": "LIFESTYLE CREEP", "ratio": 0.90, "color": "red", "valueLabel": "-6%"}
+        ],
+        "footer": "REMAINING CASH: $0",
+        "footerBadge": "BROKE AGAIN"
+      }
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "18th century Parisian philosopher standing in a candlelit timber study holding a rich crimson velvet silk robe, warm oil painting realism, dark foreground negative space",
+      "sfx": [{"file": "whoosh.wav", "offsetProgress": 0.05, "volume": 0.25}],
+      "widget": {
+        "kind": "dossier_card",
+        "sceneIndex": 1,
+        "subjectName": "DENIS DIDEROT",
+        "subtitle": "French Philosopher",
+        "kicker": "RECEIVED ONE",
+        "highlight": "FREE SCARLET ROBE",
+        "stamp": "PARIS | 1769"
+      }
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Antique wooden writing chair and woven Persian rug inside a dim Parisian study beside glowing crimson silk fabric, dramatic chiaroscuro light beam",
+      "sfx": [{"file": "whoosh.wav", "offsetProgress": 0.05, "volume": 0.25}],
+      "widget": {
+        "kind": "step_grid_2x2",
+        "title": "THE REPLACEMENT SPIRAL",
+        "cards": [
+          {"title": "1. SCARLET ROBE", "badge": "THE SPARK", "color": "green"},
+          {"title": "2. OAK CHAIR", "badge": "UPGRADED", "color": "red"},
+          {"title": "3. PERSIAN RUG", "badge": "UPGRADED", "color": "red"},
+          {"title": "4. FINE ART", "badge": "UPGRADED", "color": "red"}
+        ]
+      }
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Candlelit quill pen and open leather parchment ledger overflowing with unpaid wax-sealed invoices on an antique mahogany table, sombre blue-amber contrast",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.35, "volume": 0.28}],
+      "widget": {
+        "kind": "quote_highlighter",
+        "attribution": "DENIS DIDEROT | 1769",
+        "lines": [
+          "I was the master",
+          "of my old robe...",
+          "but I became the",
+          "SLAVE OF MY NEW ONE."
+        ]
+      }
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Sleek matte black espresso machine and artisan ceramic cup on a dark oak kitchen counter illuminated by moody overhead spotlight, shallow depth of field",
+      "sfx": [{"file": "ding.wav", "offsetProgress": 0.25, "volume": 0.24}],
+      "widget": {
+        "kind": "running_receipt",
+        "header": "THE DIDEROT EFFECT | TODAY",
+        "totalLabel": "ACTUAL SPEND:",
+        "items": [
+          {"label": "Espresso Machine", "price": "$450", "color": "white", "runningTotal": "$450"},
+          {"label": "+ Precision Grinder", "price": "+$180", "color": "red", "runningTotal": "$630"},
+          {"label": "+ Artisan Mugs", "price": "+$85", "color": "red", "runningTotal": "$715"},
+          {"label": "+ Oak Counter", "price": "+$340", "color": "red", "runningTotal": "$1,055"}
+        ]
+      }
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Row of glowing designer retail shopping bags and brass price tags stretching into shadow on dark stone floor, cool teal rim light",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.40, "volume": 0.30}],
+      "widget": {
+        "kind": "multiplier_columns",
+        "title": "THE HIDDEN MULTIPLIER",
+        "left": {"label": "STICKER PRICE", "valueLabel": "$200", "ratio": 0.22},
+        "right": {"label": "TRUE RIPPLE COST", "valueLabel": "$1,140", "ratio": 0.96},
+        "stampText": "5.7x RIPPLE"
+      }
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Calm minimalist oak table holding a single mechanical brass timepiece and closed linen notebook under warm morning sunlight rays, peaceful atmosphere",
+      "sfx": [{"file": "ding.wav", "offsetProgress": 0.12, "volume": 0.26}],
+      "widget": {
+        "kind": "radial_protocol",
+        "valueText": "30",
+        "unitText": "DAYS",
+        "title": "ISOLATION RULE",
+        "rules": [
+          {"text": "1 New Item Allowed", "icon": "check"},
+          {"text": "0 Companion Buys", "icon": "x"},
+          {"text": "Wait 30 Days First", "icon": "warn"}
+        ]
+      }
+    },
+    {
+      "id": "beat-08",
+      "motionPreset": "push_in",
+      "imagePrompt": "Heavy brushed brass vault door gleaming softly in dark architectural stone foyer under dramatic golden top spotlight",
+      "sfx": [{"file": "boom.wav", "offsetProgress": 0.50, "volume": 0.30}],
+      "widget": {
+        "kind": "question_cta",
+        "pill": "ASK BEFORE YOU BUY",
+        "line1": "WHAT ELSE WILL THIS",
+        "line2": "PURCHASE QUIETLY",
+        "line3": "FORCE ME TO BUY?"
+      }
+    }
+  ],
+  "seo": {
+    "coverHeadline": "WHY ONE UPGRADE COSTS 5.7X MORE",
+    "youtube": {
+      "title": "Why One Free Upgrade Quietly Empties Your Wallet (The Diderot Effect)",
+      "description": "In 1769, French philosopher Denis Diderot received a single scarlet robe for free and wound up drowning in debt. Psychologists call it the Diderot Effect: every upgrade quietly makes everything else you own feel cheap. Here is the 30-day isolation rule to stop the spiral.\n\n#HiddenLedger #MoneyPsychology #DiderotEffect #BehavioralEconomics #Shorts",
+      "hashtags": ["#HiddenLedger", "#MoneyPsychology", "#DiderotEffect", "#BehavioralEconomics", "#Shorts"]
+    },
+    "instagram": {
+      "caption": "Why a 15% raise still leaves your wallet near $0: the 1769 Diderot Effect trap. Save the 30-day isolation rule for your next impulse upgrade.\n\n#moneypsychology #dideroteffect #personalfinance #behavioralscience #hiddenledger",
+      "hashtags": ["#moneypsychology", "#dideroteffect", "#personalfinance", "#behavioralscience", "#hiddenledger"]
+    },
+    "facebook": {
+      "title": "The Hidden Cost Multiplier: How One Free Robe Invented Lifestyle Creep",
+      "description": "Why does one small upgrade trigger a 5.7x spending chain reaction? Inside Denis Diderot's 1769 confession and the 30-day rule to break it.\n\n#MoneyPsychology #DiderotEffect #FinancialHabits #HiddenLedger",
+      "hashtags": ["#MoneyPsychology", "#DiderotEffect", "#FinancialHabits", "#HiddenLedger"]
+    }
+  }
+}

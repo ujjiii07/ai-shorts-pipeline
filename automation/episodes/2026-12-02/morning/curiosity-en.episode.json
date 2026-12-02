@@ -1,0 +1,356 @@
+{
+  "episodeId": "am-the-64-cannon-galleon-that-never-fired-a-shot",
+  "track": "curiosity",
+  "category": "sports",
+  "topicTitle": "The 64-Cannon Galleon That Never Fired a Shot",
+  "bgmMood": "curiosity-wonder",
+  "coverBeatIndex": 0,
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat-01-hook",
+      "environment": "harbor_port",
+      "skyMood": "daylight",
+      "camera": "wide_establishing",
+      "headlineBadge": "SANK IN 20 MINUTES?",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "worried",
+          "prop": "telescope",
+          "x": -0.72,
+          "y": 0,
+          "z": 1.85,
+          "facing": 1,
+          "scale": 0.68,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "warship_galleon",
+          "x": -0.24,
+          "y": -0.05,
+          "z": -3.5,
+          "scale": 0.72,
+          "rotYDeg": 66,
+          "action": "sail",
+          "accentColor": "#FACC15"
+        },
+        {
+          "kind": "story_banner",
+          "x": 0.78,
+          "y": 0,
+          "z": 1.85,
+          "scale": 0.42,
+          "rotYDeg": -14,
+          "action": "pulse",
+          "accentColor": "#0284C7",
+          "label": "64 CANNONS",
+          "subLabel": "ZERO SHOTS FIRED"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.03,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "beat-02-setup",
+      "environment": "calm_ocean",
+      "skyMood": "sunset",
+      "camera": "track_push_in",
+      "headlineBadge": "THE UNBROKEN FLEET",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "determined",
+          "prop": "telescope",
+          "x": -0.5,
+          "y": 0.1,
+          "z": 2.0,
+          "facing": 1,
+          "scale": 0.7,
+          "speaking": true,
+          "motion": "gesture"
+        }
+      ],
+      "props": [
+        {
+          "kind": "story_banner",
+          "x": 0.6,
+          "y": 0,
+          "z": 2.5,
+          "scale": 0.4,
+          "rotYDeg": -10,
+          "action": "pulse",
+          "accentColor": "#FACC15",
+          "label": "PIRATE KINGDOM",
+          "subLabel": "FEARLESS RAIDERS"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.02,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "beat-03-twist",
+      "environment": "calm_ocean",
+      "skyMood": "dusk_crimson",
+      "camera": "low_hero",
+      "headlineBadge": "THE SECRET TACTIC",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "surprised",
+          "prop": "telescope",
+          "x": -0.8,
+          "y": 0.2,
+          "z": 1.9,
+          "facing": 1,
+          "scale": 0.65,
+          "speaking": true,
+          "motion": "shock"
+        }
+      ],
+      "props": [
+        {
+          "kind": "story_banner",
+          "x": 0.8,
+          "y": -0.1,
+          "z": 2.2,
+          "scale": 0.45,
+          "rotYDeg": 15,
+          "action": "shake",
+          "accentColor": "#EF4444",
+          "label": "SILENT DEFEAT",
+          "subLabel": "NO BLOOD SHED"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.01,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "beat-04-explanation",
+      "environment": "calm_ocean",
+      "skyMood": "night_cosmos",
+      "camera": "two_shot_dialogue",
+      "headlineBadge": "THE STRATEGY REVEALED",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "analytical",
+          "prop": "telescope",
+          "x": -0.6,
+          "y": 0,
+          "z": 2.1,
+          "facing": 1,
+          "scale": 0.68,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "story_banner",
+          "x": 0.7,
+          "y": 0,
+          "z": 1.8,
+          "scale": 0.42,
+          "rotYDeg": -14,
+          "action": "pulse",
+          "accentColor": "#0284C7",
+          "label": "NAVIGATOR'S TRICK",
+          "subLabel": "LIGHT SPEED RACE"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.02,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "beat-05-climax",
+      "environment": "calm_ocean",
+      "skyMood": "storm",
+      "camera": "dramatic_orbit",
+      "headlineBadge": "THE FINAL MOMENT",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "awe_struck",
+          "prop": "telescope",
+          "x": -0.9,
+          "y": 0.3,
+          "z": 2.5,
+          "facing": 1,
+          "scale": 0.6,
+          "speaking": true,
+          "motion": "gesture"
+        }
+      ],
+      "props": [
+        {
+          "kind": "story_banner",
+          "x": 0.5,
+          "y": -0.2,
+          "z": 3.0,
+          "scale": 0.5,
+          "rotYDeg": 90,
+          "action": "spin",
+          "accentColor": "#FACC15",
+          "label": "VICTORY WITHOUT WAR",
+          "subLabel": "PURE GENIUS"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.04,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "beat-06-outro",
+      "environment": "harbor_port",
+      "skyMood": "daylight",
+      "camera": "close_detail",
+      "headlineBadge": "COMMENT NOW!",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "smiling",
+          "prop": "telescope",
+          "x": -0.5,
+          "y": 0,
+          "z": 1.85,
+          "facing": 1,
+          "scale": 0.72,
+          "speaking": true,
+          "motion": "wave"
+        }
+      ],
+      "props": [
+        {
+          "kind": "story_banner",
+          "x": 0.8,
+          "y": 0,
+          "z": 1.9,
+          "scale": 0.4,
+          "rotYDeg": -12,
+          "action": "pulse",
+          "accentColor": "#0284C7",
+          "label": "SUBSCRIBE FOR MORE",
+          "subLabel": "SPORTS HISTORY"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.01,
+          "volume": 0.45
+        }
+      ]
+    }
+  ],
+  "variants": {
+    "en": {
+      "voice": "am_michael",
+      "coverHeadline": "64 CANNONS ZERO SHOTS",
+      "cues": [
+        {
+          "display": "Did you know a massive warship sank an enemy fleet without firing a single shot?",
+          "spoken": "Did you know a massive warship sank an enemy fleet without firing a single shot?"
+        },
+        {
+          "display": "In the golden age of sailing, a legendary captain faced a terrifying pirate armada threatening his harbor.",
+          "spoken": "In the golden age of sailing, a legendary captain faced a terrifying pirate armada threatening his harbor."
+        },
+        {
+          "display": "Here is the twist: instead of a bloody battle costing hundreds of lives, he chose pure speed and navigation.",
+          "spoken": "Here is the twist: instead of a bloody battle costing hundreds of lives, he chose pure speed and navigation."
+        },
+        {
+          "display": "By knowing exact currents better than anyone, he raced past pirates to deliver vital supplies before they could raid.",
+          "spoken": "By knowing exact currents better than anyone, he raced past pirates to deliver vital supplies before they could raid."
+        },
+        {
+          "display": "Pirates were so confused by his sudden arrival that they fled in panic, realizing their fleet was outmatched.",
+          "spoken": "Pirates were so confused by his sudden arrival that they fled in panic, realizing their fleet was outmatched."
+        },
+        {
+          "display": "This story of strategy proves the greatest victory is avoiding a fight, so comment below if you agree!",
+          "spoken": "This story of strategy proves the greatest victory is avoiding a fight, so comment below if you agree!"
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "64 Cannons Zero Shots #Shorts",
+          "description": "How a warship sank an enemy fleet without firing! The story of the 64-cannon galleon that never fired a shot. Sports history curiosity.",
+          "hashtags": [
+            "#shorts",
+            "#history",
+            "#sports",
+            "#navalwarfare",
+            "#curiosity"
+          ]
+        },
+        "instagram": {
+          "title": "64 Cannons Zero Shots #Shorts",
+          "description": "How a warship sank an enemy fleet without firing! The story of the 64-cannon galleon that never fired a shot. Sports history curiosity.",
+          "hashtags": [
+            "#shorts",
+            "#history",
+            "#sports",
+            "#navalwarfare",
+            "#curiosity",
+            "#viral",
+            "#trending",
+            "#fyp",
+            "#education",
+            "#storytime",
+            "#maritime",
+            "#strategy",
+            "#leadership",
+            "#wisdom",
+            "#fact"
+          ]
+        },
+        "facebook": {
+          "title": "64 Cannons Zero Shots #Shorts Tag someone!",
+          "description": "How a warship sank an enemy fleet without firing! The story of the 64-cannon galleon that never fired a shot. Sports history curiosity.",
+          "hashtags": [
+            "#shorts",
+            "#history",
+            "#sports"
+          ]
+        }
+      },
+      "rate": "+4%",
+      "pitch": "+0Hz"
+    }
+  }
+}

@@ -1,7 +1,36 @@
 node_modules
+**/node_modules/
 dist
+**/dist/
 .DS_Store
 .env
+.env.*
+!.env.example
+*client_secret*.json
+*service_account*.json
+*credentials*.json
 
-# Ignore the output video from Git but not videos you import into src/.
-out
+# Python / venv / caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Generated outputs, logs, scratch, browser profiles, local DBs
+out/
+scratch/
+tmp/
+public/auto-audio/
+automation/logs/
+automation_mpt/state/edge_profile/
+control_centre/data/*.db
+control_centre/data/*.db-*
+control_centre/data/logs/
+*.log
+*.mp4
+*.mov
+*.mkv
+MoneyPrinterTurbo/
+

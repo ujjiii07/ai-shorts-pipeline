@@ -1,0 +1,83 @@
+{
+ "duration": 40.931,
+ "cues": [
+  {
+   "type": "pop",
+   "t": 1.0,
+   "gain": 0.8
+  },
+  {
+   "type": "pencil",
+   "t": 4.134,
+   "gain": 0.6,
+   "dur": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 5.781,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 6.846,
+   "gain": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 7.146,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 11.512,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 12.716,
+   "gain": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 13.016,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 18.094,
+   "gain": 1.0
+  },
+  {
+   "type": "pop",
+   "t": 19.099,
+   "gain": 0.8
+  },
+  {
+   "type": "slide",
+   "t": 19.399,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 23.306,
+   "gain": 1.0
+  },
+  {
+   "type": "pencil",
+   "t": 29.139,
+   "gain": 0.6,
+   "dur": 0.6
+  },
+  {
+   "type": "slide",
+   "t": 31.677,
+   "gain": 0.5
+  },
+  {
+   "type": "stamp",
+   "t": 32.865,
+   "gain": 1.0
+  }
+ ],
+ "room_tone": []
+}

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-16",
+  "channelId": "whatif-verse",
+  "audio": {
+    "defaultVoice": "am_michael",
+    "defaultRate": "+6%",
+    "defaultPitch": "+0Hz",
+    "bannedSfxSubstrings": ["shankh", "conch"],
+    "allowedSfxFiles": ["whoosh.wav", "ding.wav", "glitch.wav", "boom.wav", "pop.wav"],
+    "notes": "Fast, high-energy pace with snappy whooshes and pop/glitch SFX."
+  },
+  "hooks": {
+    "structure": "7_beat_whatif_escalation",
+    "requiredBeats": [
+      "1 cold open, demo 1",
+      "1 cold open, demo 2",
+      "1 cold open, demo 3",
+      "2 the premise (title card)",
+      "3 the fun (the dream)",
+      "4 the turn (the real scientific/empirical cost)",
+      "7 cliffhanger"
+    ],
+    "requireCuriosityGapHook": true,
+    "forbidDryAcademicTrivia": true,
+    "mandateEmpiricalScienceMetric": true,
+    "requireClosingCommentCta": true,
+    "preferredEnglishCommentCta": "What would you choose? Comment below!",
+    "notes": "Must follow the 7-beat escalation curve. Beat 4/5 MUST include at least one real scientific formula or empirical calculation (e.g. tangential velocity 460 m/s, mass-energy equivalence, sidereal rotation period)."
+  },
+  "duration": {
+    "minBeats": 6,
+    "maxBeats": 8,
+    "targetMinSec": 30,
+    "targetIdealMaxSec": 45,
+    "hardMaxSec": 60,
+    "minWordsProduction": 75,
+    "maxWordsProduction": 135,
+    "estimatedWps": 2.7
+  },
+  "visuals": {
+    "engine": "whatif",
+    "allowedSets": [
+      "study",
+      "stairwell",
+      "classroom",
+      "rooftop",
+      "kitchen",
+      "schematic",
+      "bedroom"
+    ],
+    "allowedCast": [
+      "pip",
+      "pipHood",
+      "pipInk",
+      "mo",
+      "suit"
+    ],
+    "requireSchematicBlueprintBeat": true,
+    "verticalSafeZone": {
+      "width": 1080,
+      "height": 1920,
+      "centralBox": [0, 656, 1080, 608],
+      "topSafeZone": [0, 120, 1080, 400],
+      "bottomSafeZone": [0, 1520, 1080, 400]
+    }
+  },
+  "critic": {
+    "minScoreToApprove": 8,
+    "maxScoreWithoutIssuesCap": 9,
+    "requireAdversarialRevisionPass": true,
+    "minRound1Improvements": 2,
+    "forbidLightweightCriticModels": true,
+    "notes": "Script Critic enforces the 7-beat escalation and confirms that real empirical physics/math numbers are present before approval."
+  },
+  "publishing": {
+    "youtubeSelfDeclaredMadeForKids": false,
+    "defaultCategory": "27",
+    "defaultHashtags": [
+      "#WhatIf",
+      "#Physics",
+      "#ScienceAnimation",
+      "#MindBlowing",
+      "#Paradox",
+      "#Shorts"
+    ]
+  }
+}

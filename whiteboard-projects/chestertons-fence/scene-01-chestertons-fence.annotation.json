@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "Chesterton's Fence: Never Destroy What You Don't Understand. Panel 1: Person with sledgehammer about to strike locked padlock barrier; Panel 2: Two travelers on deserted road encountering wooden fence, one stopping the other; Panel 3: Cross-section revealing steep ravine and charging bulls directly beyond the fence; Panel 4: Key unlocking foundation padlock anchoring the post with glowing idea lightbulb.",
+  "sceneDurationMs": 43296,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Sledgehammer Striking Padlock Barrier",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive truth: destroying what seems pointless leads to disaster",
+      "subtitle": "Before you tear down a confusing rule or legacy code, stop. In decision theory, destroying what seems pointless is the fastest path to disaster.",
+      "type": "structure",
+      "region": {
+        "x": 80,
+        "y": 60,
+        "width": 920,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 200,
+        "durationMs": 9025,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [140, 280],
+        "end": [880, 280],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Two Travelers Before Wooden Road Fence",
+      "sequence": 2,
+      "narrativeRole": "Physical visual metaphor: hasty reformer stopped by the philosopher",
+      "subtitle": "Imagine two travelers finding a sturdy wooden fence across a deserted road. The hasty traveler says, 'I see no use for this—let's tear it down!' But the philosopher stops him.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 520,
+        "width": 960,
+        "height": 430
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 9375,
+        "durationMs": 10403,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [120, 740],
+        "end": [940, 740],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Hidden Ravine and Raging Bulls",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: Chesterton's 1929 principle of hidden protective purpose",
+      "subtitle": "Beneath the road lies a hidden ravine where raging bulls graze. The fence was never an obstacle; it was an invisible shield. This is Chesterton's Fence, from nineteen-twenty-nine: if you cannot explain why a barrier was built, you have no right to remove it.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 970,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 19928,
+        "durationMs": 15042,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 980],
+        "end": [540, 1410],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Unlocking Foundation Padlock and Idea Bulb",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: uncover forgotten problem + closing routine question CTA",
+      "subtitle": "Before deleting an annoying constraint, uncover the forgotten problem it originally solved. Have you used this model? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 1450,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 35120,
+        "durationMs": 7676,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [140, 1680],
+        "end": [940, 1680],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

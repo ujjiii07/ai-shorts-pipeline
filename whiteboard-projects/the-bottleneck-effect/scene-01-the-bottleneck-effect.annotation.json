@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "The Bottleneck Effect: Why Pushing Harder Breaks Your System. Panel 1: Laboratory glass flask overflowing from a narrow neck as water pours too quickly; Panel 2: Segmented horizontal pipeline choking fluid down into a single red-accented constriction; Panel 3: Factory assembly conveyor belt backing up a tall stack of boxes behind one slow jammed gear; Panel 4: Widened fluid channel with smooth laminar flow arrows and question mark CTA bubble.",
+  "sceneDurationMs": 49512,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Overflowing Narrow-Neck Flask",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive truth: pushing parts harder causes catastrophic system overflow",
+      "subtitle": "When a system slows down, our instinctive reaction is to push every single part harder. But in systems thinking, pouring more water into a narrow-necked flask only causes catastrophic overflow.",
+      "type": "structure",
+      "region": {
+        "x": 100,
+        "y": 40,
+        "width": 880,
+        "height": 570
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 200,
+        "durationMs": 11465,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 60],
+        "end": [540, 580],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Pipeline Constriction Bottleneck",
+      "sequence": 2,
+      "narrativeRole": "Physical visual metaphor: total throughput capped by narrowest constriction",
+      "subtitle": "Imagine a pipeline made of five wide pipes connected by one tiny straw. No matter how much pressure your massive pump exerts, total throughput is strictly capped by that single narrow constriction.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 620,
+        "width": 960,
+        "height": 330
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 11815,
+        "durationMs": 11304,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [120, 780],
+        "end": [960, 780],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Factory Jammed Gear and Backlog Stack",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: Goldratt's Theory of Constraints and non-bottleneck illusions",
+      "subtitle": "This is the Bottleneck Effect from Goldratt's Theory of Constraints: any optimization not at the bottleneck is merely an illusion. Pushing non-bottlenecks creates zero progress—it only piles up toxic inventory behind the slowest constraint.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 960,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 23269,
+        "durationMs": 13468,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [120, 1180],
+        "end": [940, 1180],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Widened Flow Channel and Question Mark CTA",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: widen the true bottleneck + closing routine question CTA",
+      "subtitle": "Stop pushing faster workers. Identify your system's single tightest bottleneck, protect it, and widen its capacity first. What is the biggest bottleneck in your daily routine? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 1420,
+        "width": 960,
+        "height": 460
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 36887,
+        "durationMs": 12125,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [540, 1440],
+        "end": [540, 1860],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

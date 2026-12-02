@@ -1,0 +1,176 @@
+{
+  "episodeId": "sample-roman-concrete-self-healing",
+  "track": "curiosity",
+  "category": "engineering",
+  "topicTitle": "Why 2000-Year-Old Roman Seawalls Heal Their Own Cracks",
+  "bgmMood": "curiosity-wonder",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat-01-hook",
+      "environment": "ocean_coast",
+      "skyMood": "daylight",
+      "camera": "wide_establishing",
+      "headlineBadge": "2000-YEAR SECRET",
+      "characters": [
+        { "id": "eng", "role": "engineer", "mood": "excited", "prop": "tablet", "x": -0.9, "z": 3.1, "facing": 1, "speaking": true }
+      ],
+      "props": [
+        { "kind": "monument_pillar", "x": 1.4, "z": -1.5, "scale": 1.1, "action": "pulse", "accentColor": "#E2E8F0" }
+      ],
+      "sfx": [{ "file": "whoosh.wav", "offsetProgress": 0.05, "volume": 0.4 }]
+    },
+    {
+      "id": "beat-02-problem",
+      "environment": "workshop_lab",
+      "skyMood": "daylight",
+      "camera": "two_shot_dialogue",
+      "headlineBadge": "MODERN CONCRETE FAILS",
+      "characters": [
+        { "id": "sci", "role": "scientist", "mood": "worried", "prop": "flask", "x": -1.1, "z": 3.0, "facing": 1, "speaking": true },
+        { "id": "eng", "role": "engineer", "mood": "neutral", "x": 1.1, "z": 3.1, "facing": -1, "speaking": false }
+      ],
+      "props": [
+        { "kind": "atom_model", "x": 0, "z": -1.8, "action": "spin", "accentColor": "#38BDF8" }
+      ],
+      "sfx": [{ "file": "ding.wav", "offsetProgress": 0.2, "volume": 0.42 }]
+    },
+    {
+      "id": "beat-03-climax",
+      "environment": "canyon_gorge",
+      "skyMood": "sunset",
+      "camera": "overhead_reveal",
+      "headlineBadge": "HOT-MIXED QUICKLIME",
+      "characters": [
+        { "id": "eng", "role": "engineer", "mood": "excited", "prop": "scroll", "x": 0, "z": 3.2, "facing": 1, "speaking": true }
+      ],
+      "props": [
+        { "kind": "arch_bridge", "x": 0, "z": -3.0, "action": "flex_gap" }
+      ],
+      "sfx": [{ "file": "ding.wav", "offsetProgress": 0.1, "volume": 0.45 }]
+    }
+  ],
+  "variants": {
+    "en": {
+      "coverHeadline": "WHY ROMAN CONCRETE HEALS ITSELF",
+      "coverHighlightWords": ["ROMAN", "HEALS"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Wait—why", "spoken": "Wait—why" },
+            { "display": "do", "spoken": "do" },
+            { "display": "Roman", "spoken": "Roman", "pageBreakAfter": true },
+            { "display": "seawalls", "spoken": "seawalls" },
+            { "display": "outlast", "spoken": "outlast" },
+            { "display": "modern", "spoken": "modern", "pageBreakAfter": true },
+            { "display": "concrete", "spoken": "concrete" },
+            { "display": "by", "spoken": "by" },
+            { "display": "two", "spoken": "two" },
+            { "display": "thousand", "spoken": "thousand" },
+            { "display": "years?", "spoken": "years?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Yet", "spoken": "Yet" },
+            { "display": "Roman", "spoken": "Roman" },
+            { "display": "piers", "spoken": "piers", "pageBreakAfter": true },
+            { "display": "survive", "spoken": "survive" },
+            { "display": "seawater", "spoken": "seawater" },
+            { "display": "forever!", "spoken": "forever!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Tiny", "spoken": "Tiny" },
+            { "display": "lime", "spoken": "lime" },
+            { "display": "chunks", "spoken": "chunks", "pageBreakAfter": true },
+            { "display": "react", "spoken": "react" },
+            { "display": "and", "spoken": "and" },
+            { "display": "seal", "spoken": "seal", "pageBreakAfter": true },
+            { "display": "every", "spoken": "every" },
+            { "display": "crack.", "spoken": "crack." }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "Why 2,000-Year-Old Roman Concrete Heals Its Own Cracks!",
+          "description": "Modern concrete fails fast in saltwater, yet Roman harbors keep getting stronger. Here is the wild chemistry engineers just unlocked.",
+          "hashtags": ["#Shorts", "#Engineering", "#HistoryFacts", "#RomanConcrete", "#Science"]
+        },
+        "instagram": {
+          "title": "Why Roman Concrete Heals Itself",
+          "description": "Why do 2,000-year-old Roman seawalls outlast modern steel-reinforced piers?",
+          "hashtags": ["#engineering", "#history", "#sciencefacts", "#architecture", "#reels"]
+        },
+        "facebook": {
+          "title": "The 2,000-Year Self-Healing Concrete Secret",
+          "description": "Ancient Roman engineers accidentally built self-healing stone.",
+          "hashtags": ["#Engineering", "#AncientHistory", "#ScienceReels", "#DidYouKnow"]
+        }
+      }
+    },
+    "hinglish": {
+      "coverHeadline": "ROMAN CONCRETE KHUD HEAL KAISE HOTA HAI?",
+      "coverHighlightWords": ["ROMAN", "HEAL"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Socho—aaj", "spoken": "सोचो—आज" },
+            { "display": "ka", "spoken": "का" },
+            { "display": "concrete", "spoken": "concrete", "pageBreakAfter": true },
+            { "display": "50", "spoken": "50" },
+            { "display": "saal", "spoken": "साल" },
+            { "display": "mein", "spoken": "में", "pageBreakAfter": true },
+            { "display": "kyun", "spoken": "क्यों" },
+            { "display": "toot", "spoken": "टूट" },
+            { "display": "jaata", "spoken": "जाता" },
+            { "display": "hai?", "spoken": "है?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Par", "spoken": "पर" },
+            { "display": "Roman", "spoken": "Roman" },
+            { "display": "pillars", "spoken": "pillars", "pageBreakAfter": true },
+            { "display": "2000", "spoken": "2000" },
+            { "display": "saal", "spoken": "साल" },
+            { "display": "se", "spoken": "से", "pageBreakAfter": true },
+            { "display": "zinda", "spoken": "ज़िंदा" },
+            { "display": "hain!", "spoken": "हैं!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Kyunki", "spoken": "क्योंकि" },
+            { "display": "lime", "spoken": "lime" },
+            { "display": "cracks", "spoken": "cracks", "pageBreakAfter": true },
+            { "display": "ko", "spoken": "को" },
+            { "display": "khud", "spoken": "खुद" },
+            { "display": "bhar", "spoken": "भर" },
+            { "display": "deta", "spoken": "देता" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "2000 Saal Purana Roman Concrete Khud Heal Kaise Hota Hai?",
+          "description": "Aaj ke bridges jaldi toot jaate hain, par Roman samudri deewarein 2000 saal baad bhi aur mazboot ho rahi hain! Jaaniye iska science.",
+          "hashtags": ["#Shorts", "#EngineeringHindi", "#HistoryHindi", "#ScienceFacts", "#Hinglish"]
+        },
+        "instagram": {
+          "title": "2000-Year Self-Healing Concrete",
+          "description": "Roman engineers ka woh secret formula jo aaj ke scientists bhi decode kar rahe hain!",
+          "hashtags": ["#hinglish", "#sciencehindi", "#engineering", "#historyfacts", "#reelsindia"]
+        },
+        "facebook": {
+          "title": "Roman Engineers Ka 2000 Saal Purana Secret",
+          "description": "Kaise hot-mixed quicklime ne ancient concrete ko self-healing banaya?",
+          "hashtags": ["#ScienceHindi", "#Engineering", "#History", "#Reels"]
+        }
+      }
+    }
+  }
+}

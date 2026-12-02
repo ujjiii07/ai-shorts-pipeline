@@ -1,0 +1,919 @@
+{
+  "episodeId": "am-the-wealth-trap-you-aren-t-seeing",
+  "channelId": "hidden-ledger",
+  "category": "forensic-mysteries",
+  "language": "en",
+  "topicTitle": "THE WEALTH TRAP YOU AREN'T SEEING",
+  "visualMode": "option-ad",
+  "styleBible": "cinematic atmospheric 9:16 documentary style, dark uncluttered lower third",
+  "bgmSpec": {
+    "track": "output019.mp3",
+    "mood": "hidden-ledger",
+    "gainDb": 0.0
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Atmospheric close-up of a worn leather wallet resting beside an open brass pocket watch on a dark walnut desk, moody amber rim lighting, shallow depth of field",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.04,
+          "volume": 0.34
+        }
+      ],
+      "widget": {
+        "kind": "stat_bars",
+        "title": "WALLET AFTER A RAISE",
+        "rows": [
+          {
+            "label": "+15% SALARY RAISE",
+            "ratio": 0.92,
+            "color": "green",
+            "valueLabel": "+15%"
+          },
+          {
+            "label": "WATCH & UPGRADES",
+            "ratio": 0.72,
+            "color": "red",
+            "valueLabel": "-9%"
+          },
+          {
+            "label": "LIFESTYLE CREEP",
+            "ratio": 0.9,
+            "color": "red",
+            "valueLabel": "-6%"
+          }
+        ],
+        "footer": "REMAINING CASH: ZERO",
+        "footerBadge": "BROKE AGAIN"
+      }
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Wide shot of a modern city street at night with neon signs reflecting on wet pavement, a lone figure in a trench coat walks away from the camera, heavy rain falling, cinematic depth of field",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.12,
+          "volume": 0.45
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Extreme close-up of a hand holding a credit card swiping through a digital terminal, sparks flying from the machine, dark background with high contrast lighting emphasizing the transaction",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.15,
+          "volume": 0.3
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Low angle shot looking up at a luxury car parked on a hill, rain dripping from the windshield wipers, dark sky with distant lightning illuminating the vehicle's sleek surface",
+      "sfx": [
+        {
+          "file": "bow-twang.wav",
+          "offsetProgress": 0.18,
+          "volume": 0.25
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Split screen view showing a person working late at a computer on the left and an empty dining room table with cold coffee on the right, dim warm lighting creating a sense of isolation",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.21,
+          "volume": 0.34
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Top-down view of a cluttered desk with stacks of unpaid bills, a broken calculator, and scattered coins in the center, harsh overhead lighting casting deep shadows on the wood grain",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.24,
+          "volume": 0.45
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "Close-up of a single match being struck in total darkness, the flame illuminating a hopeful face looking upward, embers floating in the air, high dynamic range photography",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.27,
+          "volume": 0.3
+        }
+      ],
+      "widget": null
+    }
+  ],
+  "narration": {
+    "voice": "am_michael",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": [
+          {
+            "display": "Why",
+            "spoken": "Why"
+          },
+          {
+            "display": "does",
+            "spoken": "does"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "bank",
+            "spoken": "bank"
+          },
+          {
+            "display": "account",
+            "spoken": "account"
+          },
+          {
+            "display": "feel",
+            "spoken": "feel"
+          },
+          {
+            "display": "like",
+            "spoken": "like"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "black",
+            "spoken": "black"
+          },
+          {
+            "display": "hole",
+            "spoken": "hole"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "never",
+            "spoken": "never"
+          },
+          {
+            "display": "fills",
+            "spoken": "fills"
+          },
+          {
+            "display": "up",
+            "spoken": "up"
+          },
+          {
+            "display": "no",
+            "spoken": "no"
+          },
+          {
+            "display": "matter",
+            "spoken": "matter"
+          },
+          {
+            "display": "how",
+            "spoken": "how"
+          },
+          {
+            "display": "much",
+            "spoken": "much"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "earn",
+            "spoken": "earn"
+          },
+          {
+            "display": "or",
+            "spoken": "or"
+          },
+          {
+            "display": "save",
+            "spoken": "save"
+          },
+          {
+            "display": "every",
+            "spoken": "every"
+          },
+          {
+            "display": "single",
+            "spoken": "single"
+          },
+          {
+            "display": "month?",
+            "spoken": "month?"
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "because",
+            "spoken": "because"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "invisible",
+            "spoken": "invisible"
+          },
+          {
+            "display": "thief",
+            "spoken": "thief"
+          },
+          {
+            "display": "known",
+            "spoken": "known"
+          },
+          {
+            "display": "as",
+            "spoken": "as"
+          },
+          {
+            "display": "lifestyle",
+            "spoken": "lifestyle"
+          },
+          {
+            "display": "creep",
+            "spoken": "creep"
+          },
+          {
+            "display": "is",
+            "spoken": "is"
+          },
+          {
+            "display": "quietly",
+            "spoken": "quietly"
+          },
+          {
+            "display": "stealing",
+            "spoken": "stealing"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "future",
+            "spoken": "future"
+          },
+          {
+            "display": "while",
+            "spoken": "while"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "celebrate",
+            "spoken": "celebrate"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "latest",
+            "spoken": "latest"
+          },
+          {
+            "display": "purchase",
+            "spoken": "purchase"
+          },
+          {
+            "display": "with",
+            "spoken": "with"
+          },
+          {
+            "display": "pride",
+            "spoken": "pride"
+          },
+          {
+            "display": "and",
+            "spoken": "and"
+          },
+          {
+            "display": "joy.",
+            "spoken": "joy."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "might",
+            "spoken": "might"
+          },
+          {
+            "display": "think",
+            "spoken": "think"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "are",
+            "spoken": "are"
+          },
+          {
+            "display": "saving",
+            "spoken": "saving"
+          },
+          {
+            "display": "money",
+            "spoken": "money"
+          },
+          {
+            "display": "but",
+            "spoken": "but"
+          },
+          {
+            "display": "in",
+            "spoken": "in"
+          },
+          {
+            "display": "reality",
+            "spoken": "reality"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "are",
+            "spoken": "are"
+          },
+          {
+            "display": "just",
+            "spoken": "just"
+          },
+          {
+            "display": "upgrading",
+            "spoken": "upgrading"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "things",
+            "spoken": "things"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "drain",
+            "spoken": "drain"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "wallet",
+            "spoken": "wallet"
+          },
+          {
+            "display": "faster",
+            "spoken": "faster"
+          },
+          {
+            "display": "than",
+            "spoken": "than"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "can",
+            "spoken": "can"
+          },
+          {
+            "display": "earn",
+            "spoken": "earn"
+          },
+          {
+            "display": "it",
+            "spoken": "it"
+          },
+          {
+            "display": "back.",
+            "spoken": "back."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "look",
+            "spoken": "look"
+          },
+          {
+            "display": "at",
+            "spoken": "at"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "receipt",
+            "spoken": "receipt"
+          },
+          {
+            "display": "for",
+            "spoken": "for"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "fancy",
+            "spoken": "fancy"
+          },
+          {
+            "display": "coffee",
+            "spoken": "coffee"
+          },
+          {
+            "display": "or",
+            "spoken": "or"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "new",
+            "spoken": "new"
+          },
+          {
+            "display": "gadget",
+            "spoken": "gadget"
+          },
+          {
+            "display": "and",
+            "spoken": "and"
+          },
+          {
+            "display": "realize",
+            "spoken": "realize"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "are",
+            "spoken": "are"
+          },
+          {
+            "display": "trading",
+            "spoken": "trading"
+          },
+          {
+            "display": "today's",
+            "spoken": "today's"
+          },
+          {
+            "display": "comfort",
+            "spoken": "comfort"
+          },
+          {
+            "display": "for",
+            "spoken": "for"
+          },
+          {
+            "display": "tomorrow's",
+            "spoken": "tomorrow's"
+          },
+          {
+            "display": "financial",
+            "spoken": "financial"
+          },
+          {
+            "display": "anxiety",
+            "spoken": "anxiety"
+          },
+          {
+            "display": "without",
+            "spoken": "without"
+          },
+          {
+            "display": "noticing.",
+            "spoken": "noticing."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "math",
+            "spoken": "math"
+          },
+          {
+            "display": "is",
+            "spoken": "is"
+          },
+          {
+            "display": "simple",
+            "spoken": "simple"
+          },
+          {
+            "display": "yet",
+            "spoken": "yet"
+          },
+          {
+            "display": "terrifying",
+            "spoken": "terrifying"
+          },
+          {
+            "display": "because",
+            "spoken": "because"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "expenses",
+            "spoken": "expenses"
+          },
+          {
+            "display": "grow",
+            "spoken": "grow"
+          },
+          {
+            "display": "exactly",
+            "spoken": "exactly"
+          },
+          {
+            "display": "as",
+            "spoken": "as"
+          },
+          {
+            "display": "fast",
+            "spoken": "fast"
+          },
+          {
+            "display": "as",
+            "spoken": "as"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "income",
+            "spoken": "income"
+          },
+          {
+            "display": "so",
+            "spoken": "so"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "stay",
+            "spoken": "stay"
+          },
+          {
+            "display": "exactly",
+            "spoken": "exactly"
+          },
+          {
+            "display": "where",
+            "spoken": "where"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "started",
+            "spoken": "started"
+          },
+          {
+            "display": "financially",
+            "spoken": "financially"
+          },
+          {
+            "display": "stuck.",
+            "spoken": "stuck."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "stop",
+            "spoken": "stop"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "bleeding",
+            "spoken": "bleeding"
+          },
+          {
+            "display": "today",
+            "spoken": "today"
+          },
+          {
+            "display": "by",
+            "spoken": "by"
+          },
+          {
+            "display": "auditing",
+            "spoken": "auditing"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "spending",
+            "spoken": "spending"
+          },
+          {
+            "display": "habits",
+            "spoken": "habits"
+          },
+          {
+            "display": "and",
+            "spoken": "and"
+          },
+          {
+            "display": "remember",
+            "spoken": "remember"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "true",
+            "spoken": "true"
+          },
+          {
+            "display": "wealth",
+            "spoken": "wealth"
+          },
+          {
+            "display": "comes",
+            "spoken": "comes"
+          },
+          {
+            "display": "from",
+            "spoken": "from"
+          },
+          {
+            "display": "discipline",
+            "spoken": "discipline"
+          },
+          {
+            "display": "not",
+            "spoken": "not"
+          },
+          {
+            "display": "from",
+            "spoken": "from"
+          },
+          {
+            "display": "having",
+            "spoken": "having"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "higher",
+            "spoken": "higher"
+          },
+          {
+            "display": "salary",
+            "spoken": "salary"
+          },
+          {
+            "display": "or",
+            "spoken": "or"
+          },
+          {
+            "display": "better",
+            "spoken": "better"
+          },
+          {
+            "display": "job.",
+            "spoken": "job."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "subscribe",
+            "spoken": "subscribe"
+          },
+          {
+            "display": "now",
+            "spoken": "now"
+          },
+          {
+            "display": "to",
+            "spoken": "to"
+          },
+          {
+            "display": "hidden",
+            "spoken": "hidden"
+          },
+          {
+            "display": "ledger",
+            "spoken": "ledger"
+          },
+          {
+            "display": "so",
+            "spoken": "so"
+          },
+          {
+            "display": "we",
+            "spoken": "we"
+          },
+          {
+            "display": "can",
+            "spoken": "can"
+          },
+          {
+            "display": "help",
+            "spoken": "help"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "break",
+            "spoken": "break"
+          },
+          {
+            "display": "free",
+            "spoken": "free"
+          },
+          {
+            "display": "from",
+            "spoken": "from"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "cycle",
+            "spoken": "cycle"
+          },
+          {
+            "display": "of",
+            "spoken": "of"
+          },
+          {
+            "display": "poverty",
+            "spoken": "poverty"
+          },
+          {
+            "display": "disguised",
+            "spoken": "disguised"
+          },
+          {
+            "display": "as",
+            "spoken": "as"
+          },
+          {
+            "display": "prosperity",
+            "spoken": "prosperity"
+          },
+          {
+            "display": "and",
+            "spoken": "and"
+          },
+          {
+            "display": "finally",
+            "spoken": "finally"
+          },
+          {
+            "display": "secure",
+            "spoken": "secure"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "future",
+            "spoken": "future"
+          },
+          {
+            "display": "together.",
+            "spoken": "together."
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "coverHeadline": "THE WEALTH TRAP YOU AREN'T SEEING",
+    "youtube": {
+      "title": "THE WEALTH TRAP YOU AREN'T SEEING #Shorts",
+      "description": "Discover the hidden reasons why your bank account stays empty despite a high salary. Watch this forensic mystery to understand lifestyle creep and how to stop it today.",
+      "hashtags": [
+        "#forensics",
+        "#money",
+        "#wealth",
+        "#lifestyle",
+        "#shorts"
+      ]
+    },
+    "instagram": {
+      "caption": "Is your money disappearing? 🕵️‍♂️ Discover the hidden trap in this episode of Hidden Ledger. #MoneyTips #Finance",
+      "hashtags": [
+        "money",
+        "finance",
+        "wealth",
+        "investing",
+        "budgeting",
+        "savings",
+        "frugalliving",
+        "financialfreedom",
+        "personaldevelopment",
+        "entrepreneurship",
+        "business",
+        "motivation",
+        "success",
+        "mindset",
+        "growth"
+      ],
+      "title": "THE WEALTH TRAP YOU AREN'T SEEING",
+      "description": "THE WEALTH TRAP YOU AREN'T SEEING"
+    },
+    "facebook": {
+      "title": "THE WEALTH TRAP YOU AREN'T SEEING",
+      "description": "Tag someone who needs to see this financial advice now! Stop the money leak today.",
+      "hashtags": [
+        "#money",
+        "#finance"
+      ]
+    }
+  }
+}

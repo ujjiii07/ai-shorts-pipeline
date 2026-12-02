@@ -1,0 +1,208 @@
+{
+  "episodeId": "am-the-broke-millionaire-paradox",
+  "channelId": "niti-vault",
+  "category": "cognitive-biases",
+  "language": "en",
+  "topicTitle": "THE BROKE MILLIONAIRE PARADOX",
+  "visualMode": "option-a",
+  "styleBible": "cinematic atmospheric 9:16 documentary style, dark uncluttered lower third",
+  "bgmSpec": {
+    "track": "output019.mp3",
+    "mood": "niti-vault",
+    "gainDb": 0.0
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Atmospheric close-up of a worn leather wallet resting beside an open brass pocket watch on a dark walnut desk, moody amber rim lighting, shallow depth of field",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.04,
+          "volume": 0.34
+        }
+      ],
+      "widget": {
+        "kind": "stat_bars",
+        "title": "WALLET AFTER A RAISE",
+        "rows": [
+          {
+            "label": "+15% SALARY RAISE",
+            "ratio": 0.92,
+            "color": "green",
+            "valueLabel": "+15%"
+          },
+          {
+            "label": "WATCH & UPGRADES",
+            "ratio": 0.72,
+            "color": "red",
+            "valueLabel": "-9%"
+          },
+          {
+            "label": "LIFESTYLE CREEP",
+            "ratio": 0.9,
+            "color": "red",
+            "valueLabel": "-6%"
+          }
+        ],
+        "footer": "REMAINING CASH: ZERO",
+        "footerBadge": "BROKE AGAIN"
+      }
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Wide shot of a rain-slicked city street at night where a silhouette stands under a flickering neon sign reflecting wet pavement, volumetric fog swirling around ankles",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.12,
+          "volume": 0.45
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Macro view of a single coffee cup steam rising against a blurred background of expensive suits in a high-rise lobby, dark teal color grading with sharp focus on condensation droplets",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.08,
+          "volume": 0.5
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Low angle perspective looking up at a towering skyscraper entrance where shadows stretch long across marble floors, dramatic chiaroscuro lighting highlighting dust motes dancing in air",
+      "sfx": [
+        {
+          "file": "bow-twang.wav",
+          "offsetProgress": 0.15,
+          "volume": 0.38
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Overhead top-down view of a geometric pattern on a wooden floorboards forming a spiral, warm golden hour light filtering through tall windows to create long dramatic shadows",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.2,
+          "volume": 0.42
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "Close up of a hand reaching out to touch a cold metal railing on an observation deck, wind blowing hair slightly, deep blue twilight sky with distant city lights twinkling below",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.06,
+          "volume": 0.35
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Abstract composition of floating geometric shapes in dark space with glowing edges, soft ambient lighting creating a sense of infinite depth and mystery without any recognizable objects or text",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.1,
+          "volume": 0.48
+        }
+      ],
+      "widget": null
+    }
+  ],
+  "narration": {
+    "voice": "am_michael",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      },
+      {
+        "tokens": []
+      }
+    ]
+  },
+  "seo": {
+    "coverHeadline": "THE BROKE MILLIONAIRE PARADOX EXPOSED",
+    "youtube": {
+      "title": "THE BROKE MILLIONAIRE PARADOX EXPOSED #Shorts",
+      "description": "Why do wealthy people go broke? We dive deep into the psychology of spending and the forensic evidence hidden in everyday habits. Watch now to stop leaking your wealth before it is too late.",
+      "hashtags": [
+        "#ForensicMystery",
+        "#WealthHacks",
+        "#MoneyMindset",
+        "#FinancialFreedom",
+        "#NitiVault",
+        "#RichOrPoor",
+        "#SpendingHabits",
+        "#InvestmentTips"
+      ]
+    },
+    "instagram": {
+      "caption": "The math doesn't add up for these millionaires. 👀 Swipe to see the hidden leaks eating their savings. Are you making the same mistakes? Drop a comment below.",
+      "hashtags": [
+        "#MoneyTok",
+        "#FinancialLiteracy",
+        "#WealthBuilding",
+        "#InvestingTips",
+        "#SaveMoney",
+        "#MillionaireMindset",
+        "#ForensicFinance",
+        "#NitiVaultOfficial",
+        "#BudgetTips",
+        "#SmartSpending",
+        "#CashFlow",
+        "#DebtFreeJourney",
+        "#PersonalFinance",
+        "#RichHabits",
+        "#MoneySecrets"
+      ],
+      "title": "THE BROKE MILLIONAIRE PARADOX",
+      "description": "THE BROKE MILLIONAIRE PARADOX"
+    },
+    "facebook": {
+      "title": "Why Rich People Go Broke #Shorts",
+      "description": "Think you are safe with a high salary? Think again. This video exposes the hidden traps that drain even the wealthiest accounts. Tag someone who needs to see this warning sign today.",
+      "hashtags": [
+        "#MoneyMystery",
+        "#WealthWarning",
+        "#FinancialTips"
+      ]
+    }
+  }
+}

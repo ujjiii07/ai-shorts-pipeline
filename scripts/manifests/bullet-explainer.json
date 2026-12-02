@@ -1,0 +1,99 @@
+{
+  "voice": "0.76*am_puck + 0.24*af_heart",
+  "speed": 1.02,
+  "podcastWarmth": true,
+  "sentencePause": 0.22,
+  "clausePause": 0.12,
+  "fps": 30,
+  "maxWordsPerPage": 4,
+  "leadPadMs": 20,
+  "tailPadMs": 50,
+  "outputDir": "public/audio/bullet-vo",
+  "cues": [
+    {
+      "id": "cue-01-hook",
+      "fromFrame": 3,
+      "speed": 1.04,
+      "tokens": [
+        "CAN",
+        "A",
+        "STEEL",
+        { "display": "AXE", "spoken": "axe", "pageBreakAfter": true },
+        "SLICE",
+        "A",
+        "BULLET",
+        "IN",
+        "HALF?"
+      ]
+    },
+    {
+      "id": "cue-02-speed",
+      "fromFrame": 80,
+      "speed": 1.0,
+      "tokens": [
+        "FIRED",
+        "AT",
+        "OVER",
+        { "display": "1,000", "spoken": "one thousand" },
+        { "display": "M/S,", "spoken": "meters per second,", "pageBreakAfter": true },
+        "THIS",
+        "COPPER",
+        "BULLET",
+        "PACKS",
+        "HUGE",
+        "FORCE."
+      ]
+    },
+    {
+      "id": "cue-03-slowmo",
+      "fromFrame": 244,
+      "speed": 0.99,
+      "tokens": [
+        "NOW",
+        "WATCH",
+        { "display": "THIS", "spoken": "this", "pageBreakAfter": true },
+        "IN",
+        "ULTRA",
+        "SLOW",
+        "MOTION."
+      ]
+    },
+    {
+      "id": "cue-04-impact",
+      "fromFrame": 348,
+      "speed": 1.01,
+      "tokens": [
+        { "display": "CRACK!", "spoken": "crack!", "pageBreakAfter": true },
+        "SPLIT",
+        "CLEAN",
+        "DOWN",
+        "THE",
+        "CORE."
+      ]
+    },
+    {
+      "id": "cue-05-science",
+      "fromFrame": 444,
+      "speed": 1.0,
+      "tokens": [
+        "HARDENED",
+        "STEEL",
+        "BEATS",
+        "SOFT",
+        "LEAD."
+      ]
+    },
+    {
+      "id": "cue-06-cta",
+      "fromFrame": 524,
+      "speed": 1.01,
+      "tokens": [
+        "FOLLOW",
+        "FOR",
+        "MORE",
+        { "display": "3D", "spoken": "three d" },
+        "PHYSICS."
+      ]
+    }
+  ]
+}

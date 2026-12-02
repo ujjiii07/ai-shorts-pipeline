@@ -1,0 +1,83 @@
+{
+  "round": 1,
+  "mp4Sha256": "d7b2e754d427e022c24b693db4d88a73e2fa2c97d1f05c652b14bf13ea6aeb98",
+  "propsSha256": "fbfb6871cbd6ca1a3d21a6af41af44396cf08f7ce4f6489f844ac07e130ed184",
+  "episodeSha256": "4001a3231dd6c305f868c00447e40b269d379b40d3fd15b1096a09c0b08b681a",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/bow-twang.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Verified audio sfx cues against observed cues: whoosh.wav, bow-twang.wav, boom.wav, and ding.wav present. Zero conch or shankh audio cues found."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-24/morning/mythology-hi-am-krishna-arjuna-jayadratha-sunset-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Kurukshetra battlefield hills under a brilliant radiant sunset orb, chariot prop on the right flank, and warrior prince Arjuna in golden armor with Gandiva bow grounded on the left.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Kurukshetra battlefield with glowing sunset orb, battle pennant flags, chariot prop on right, and 14th day pledge banner.",
+      "characterFraming": "Warrior prince Arjuna cleanly framed on lower left flank with golden armor, bow, and contact shadow.",
+      "captionLegibility": "Top badge ARJUNA KI PRATIGYA and subtitle doobne se pehle display high contrast and vivid yellow highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-vow",
+      "visiblePropsObserved": "Dusk crimson battlefield backdrop with divine bow stand hero prop and story banner declaring Gandiva oath.",
+      "characterFraming": "Arjuna on left and Krishna on right framed with balanced dialogue symmetry within safe vertical boundaries.",
+      "captionLegibility": "Top badge DEATH BEFORE SUNSET and subtitle agar surya dhalne render with razor-sharp contrast on dark battlefield ground.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-kaurava-wall",
+      "visiblePropsObserved": "Battlefield sky with concentric military formation rings and tactical arrows above sunset orb, Kaurava chariot prop, and banner.",
+      "characterFraming": "Kaurava royal figure positioned securely on lower right flank with full headroom and safe margin clearance.",
+      "captionLegibility": "Top badge SHAKATA VYUHA and subtitle ke peeche aese render with crisp white typography and active yellow highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-pyre-ready",
+      "visiblePropsObserved": "Dark dusk battlefield with glowing Sudarshana Chakra elevated overhead and burning sacred yagna fire altar prop on right.",
+      "characterFraming": "Divine avatar cleanly framed on left lifting the glowing golden chakra prop directly overhead without clipping.",
+      "captionLegibility": "Top badge SUDARSHANA ECLIPSE and subtitle bhej kar andhera show razor-sharp contrast and perfect readability.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-trap-sprung",
+      "visiblePropsObserved": "Golden divine sky with sun emerging from eclipse, divine bow stand hero prop, and Gandiva fires story banner.",
+      "characterFraming": "Arjuna on left and Jayadratha on right facing off across battlefield floor, both grounded with safe margins.",
+      "captionLegibility": "Top badge THE TRAP SPRUNG and subtitle ne chakra hata display high-visibility contrast and sharp kerning.",
+      "defects": []
+    },
+    {
+      "beatIndex": 6,
+      "beatId": "beat-06-wisdom-cta",
+      "visiblePropsObserved": "Golden divine sky with concentric celestial rings around radiant sun orb, battlefield flags, chariot prop, and victory banner.",
+      "characterFraming": "Warrior presenter grounded on lower left boundary with complete headroom clearance below celestial rings.",
+      "captionLegibility": "Top badge DHARMA KI JEET and call-to-action subtitle rann-neeti hi sabse render with pristine legibility.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Adversarial visual QA inspection confirms authentic mythological hero props, flawless character safe margins, legible typography, and zero banned SFX."
+}

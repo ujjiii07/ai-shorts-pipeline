@@ -1,0 +1,125 @@
+{
+  "episodeId": "sample-hanuman-surya-leela",
+  "track": "mythology",
+  "category": "Ramayana",
+  "topicTitle": "Why Surya Dev Taught All Vidyas to Hanuman Ji Mid-Flight",
+  "bgmMood": "mythology-devotional",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat-01-hook",
+      "environment": "myth_forest",
+      "skyMood": "golden_divine",
+      "camera": "low_hero",
+      "headlineBadge": "RAMAYANA KATHA",
+      "characters": [
+        { "id": "hanuman", "role": "vanara_hero", "mood": "determined", "prop": "gada", "x": -0.7, "z": 3.0, "facing": 1, "speaking": true, "motion": "float" }
+      ],
+      "props": [
+        { "kind": "divine_chakra", "x": 1.2, "z": -2.5, "scale": 1.1, "action": "spin" }
+      ],
+      "sfx": [{ "file": "whoosh.wav", "offsetProgress": 0.02, "volume": 0.4 }]
+    },
+    {
+      "id": "beat-02-lesson",
+      "environment": "myth_palace",
+      "skyMood": "golden_divine",
+      "camera": "two_shot_dialogue",
+      "headlineBadge": "SURYA GURU",
+      "characters": [
+        { "id": "surya", "role": "divine_guide", "mood": "serene", "x": -1.1, "z": 3.0, "facing": 1, "speaking": true },
+        { "id": "hanuman", "role": "vanara_hero", "mood": "excited", "prop": "scroll", "x": 1.1, "z": 3.1, "facing": -1, "speaking": false }
+      ],
+      "props": [
+        { "kind": "chariot", "x": 0, "z": -3.2, "action": "static" }
+      ],
+      "sfx": [{ "file": "ding.wav", "offsetProgress": 0.15, "volume": 0.4 }]
+    },
+    {
+      "id": "beat-03-wisdom",
+      "environment": "myth_battlefield",
+      "skyMood": "sunset",
+      "camera": "dramatic_orbit",
+      "headlineBadge": "SACHA SHISHYA",
+      "characters": [
+        { "id": "hanuman", "role": "vanara_hero", "mood": "serene", "prop": "gada", "x": 0, "z": 3.0, "facing": -1, "speaking": true, "motion": "float" }
+      ],
+      "props": [
+        { "kind": "divine_chakra", "x": 0, "z": -3.0, "scale": 1.35, "action": "pulse" }
+      ],
+      "sfx": [{ "file": "ding.wav", "offsetProgress": 0.08, "volume": 0.42 }]
+    }
+  ],
+  "variants": {
+    "hinglish": {
+      "coverHeadline": "HANUMAN JI NE SURYA DEV SE SHIKSHA KAISE LI?",
+      "coverHighlightWords": ["HANUMAN", "SURYA"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Kya", "spoken": "क्या" },
+            { "display": "aapko", "spoken": "आपको" },
+            { "display": "pata", "spoken": "पता" },
+            { "display": "hai,", "spoken": "है,", "pageBreakAfter": true },
+            { "display": "Surya", "spoken": "सूर्य" },
+            { "display": "Dev", "spoken": "देव" },
+            { "display": "ek", "spoken": "एक", "pageBreakAfter": true },
+            { "display": "pal", "spoken": "पल" },
+            { "display": "bhi", "spoken": "भी" },
+            { "display": "rath", "spoken": "रथ", "pageBreakAfter": true },
+            { "display": "kyun", "spoken": "क्यों" },
+            { "display": "nahi", "spoken": "नहीं" },
+            { "display": "rok", "spoken": "रोक" },
+            { "display": "sakte", "spoken": "सकते" },
+            { "display": "the?", "spoken": "थे?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Tab", "spoken": "तब" },
+            { "display": "Hanuman", "spoken": "हनुमान" },
+            { "display": "Ji", "spoken": "जी", "pageBreakAfter": true },
+            { "display": "chalte", "spoken": "चलते" },
+            { "display": "rath", "spoken": "रथ" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "saamne", "spoken": "सामने" },
+            { "display": "ulte", "spoken": "उल्टे" },
+            { "display": "udne", "spoken": "उड़ने" },
+            { "display": "lage.", "spoken": "लगे।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Ek", "spoken": "एक" },
+            { "display": "shishya", "spoken": "शिष्य" },
+            { "display": "ka", "spoken": "का", "pageBreakAfter": true },
+            { "display": "josh", "spoken": "जोश" },
+            { "display": "guru", "spoken": "गुरु" },
+            { "display": "ka", "spoken": "का", "pageBreakAfter": true },
+            { "display": "dil", "spoken": "दिल" },
+            { "display": "jeet", "spoken": "जीत" },
+            { "display": "leta", "spoken": "लेता" },
+            { "display": "hai.", "spoken": "है।" }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "Hanuman Ji Ne Udte Hue Surya Dev Se Vidya Kaise Seekhi? #Shorts",
+          "description": "Ramayana ki ek anokhi ghatna jab Surya Dev ne chalta rath nahi roka, tab Hanuman Ji ne rath ke saamne ulte ud kar saari vidyayein seekh li!",
+          "hashtags": ["#Shorts", "#Ramayana", "#HanumanJi", "#SanatanKatha", "#Mahabharata"]
+        },
+        "instagram": {
+          "title": "Surya Guru & Hanuman Ji",
+          "description": "Jab rath nahi ruka, toh shishya ne aasmaan mein ulte ud kar gyaan haasil kiya!",
+          "hashtags": ["#ramayana", "#hanumanji", "#sanatandharma", "#mythology", "#reelsindia"]
+        },
+        "facebook": {
+          "title": "Hanuman Ji Aur Surya Dev Ki Adbhut Shiksha",
+          "description": "Guru ke samarpit shishya ki Ramayana se ek prernadayak katha.",
+          "hashtags": ["#Ramayana", "#Hanuman", "#SanatanKatha", "#IndianMythology"]
+        }
+      }
+    }
+  }
+}

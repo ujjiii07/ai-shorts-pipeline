@@ -1,0 +1,56 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "manifestSha256": "c42457aec2e7a0bc3a5c706aca025ac674fa4270c4b540363fba92c0233a39a3",
+      "critique": {
+        "decision": "revise",
+        "round": 1,
+        "reviewerModel": "inherit",
+        "reviewedManifestSha256": "c42457aec2e7a0bc3a5c706aca025ac674fa4270c4b540363fba92c0233a39a3",
+        "recommendedVisualMode": "option-a",
+        "scores": {
+          "script": 6,
+          "screenplay": 6,
+          "bgm": 8,
+          "pacing": 7,
+          "visualModeFit": 9
+        },
+        "issuesFound": [
+          {
+            "dimension": "script",
+            "beatId": "beat-01",
+            "problem": "Beat 1's opener ('How did one stray white cat hair become the first animal DNA to convict a killer?') spoils the verdict in the first 5 seconds instead of opening a sharp curiosity gap. Additionally, Beat 3 uses awkward grammar ('a discarded leather jacket clinging with 27 white hairs'—hairs cling to a jacket, not the reverse).",
+            "requiredFix": "Rewrite Beat 1 into a tense curiosity-gap hook that withholds the conviction and frames the impossible forensic puzzle. Fix Beat 3 to natural phrasing ('with 27 white hairs clinging to its lining')."
+          },
+          {
+            "dimension": "screenplay",
+            "beatId": "beat-03",
+            "problem": "Literal narration-to-visual mismatch and fragile SDXL prop: Beat 3 narration describes searchers recovering a discarded leather jacket 'Near her shallow forest grave,' but the imagePrompt jumps indoors to a generic 'Forensic evidence table under an angled tungsten lamp' with a 'stainless steel ruler' (rulers frequently warp and render garbled tiny numbers in local SDXL).",
+            "requiredFix": "Rewrite Beat 3's imagePrompt to match the narration literally: a damp Prince Edward Island pine forest floor at dusk with a discarded black leather jacket resting in pine needles under a detective's flashlight beam, fine white fur strands catching the raking light—removing both the indoor lab table and the stainless steel ruler."
+          },
+          {
+            "dimension": "screenplay",
+            "beatId": "beat-06",
+            "problem": "Literal mismatch and fragile SDXL counting/text props across Beats 2, 6, 7, and 8: Beat 6 asks local SDXL for an exact count ('twenty neatly capped glass sample vials') beside a glowing electrophoresis gel while narration talks about testing '20 random cats across the island'. Furthermore, Beat 2 ('missing rear license plate' risks a blank/garbled plate box), Beat 7 ('wooden gavel' is historically inaccurate for a Canadian criminal court), and Beat 8 ('open case folder' risks garbled faux text).",
+            "requiredFix": "Replace Beat 6's imagePrompt so it visually bridges the island-wide cat sampling without demanding an exact count of 20 vials or legible gel bands. Also update Beat 2 (no plate box outline), Beat 7 (remove wooden gavel from Canadian courtroom), and Beat 8 (replace open case folder with plain dark slate bench so no faux paper text renders)."
+          },
+          {
+            "dimension": "pacing",
+            "beatId": "beat-07",
+            "problem": "At 139 words (48.8s estimated at 2.85 wps), the episode is slightly thin for the 53-57s true-crime sweet spot and rushes past the scientific and legal climax in Beat 7.",
+            "requiredFix": "Add ~15-22 words across Beats 6-7 (bringing total wordCount to ~154-162 and duration to ~54-57s) to land the astronomical rarity of the island profile match and the historic courtroom precedent that sealed Beamish's 1996 murder conviction."
+          },
+          {
+            "dimension": "bgm",
+            "beatId": "beat-06",
+            "problem": "Beat 6 fires 'ding.wav' at offsetProgress 0.22 prematurely during the testing explanation before the genetic match is confirmed in Beat 7, and Beats 2, 3, and 5 repeat 'whoosh.wav' three times.",
+            "requiredFix": "Replace Beat 6's premature 'ding.wav' with 'bow-twang.wav' to sustain suspense through the island sampling, keep Beat 7's decisive 'boom.wav' on the match/verdict revelation, and soften Beat 8's 'ding.wav' (volume <= 0.20)."
+          }
+        ],
+        "addressedPriorIssues": [],
+        "summary": "Draft v1 has strong factual grounding, clean option-a visualMode fit, and an ideal BGM choice (output022.mp3), but requires Round 1 revision to convert Beat 1 into a true curiosity-gap hook, fix Beat 3 phrasing, resolve literal narration-vs-image mismatches and fragile SDXL props, expand Beat 6-7 scientific/courtroom tension into the 53-57s sweet spot, and fix Beat 6's premature ding.wav."
+      }
+    }
+  ]
+}

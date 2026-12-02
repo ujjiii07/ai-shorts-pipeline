@@ -1,0 +1,82 @@
+{
+  "round": 1,
+  "mp4Sha256": "74e66d5684fe509a48c3d73ceb1d165bb5530471f996bf9d185aa8f025a3994f",
+  "propsSha256": "6f9340278805d7a1268b8cbdf7950bb3250abdaac93d7fcc2b04a2bc6912abd6",
+  "episodeSha256": "5d2ab94ae28273d03c99b269ee241d38b72e34d4dded778a4086bec932dafbfc",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Verified audio sfx cues against observed cues: whoosh.wav, ding.wav, and boom.wav present. Zero conch or shankh audio cues found."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-24/morning/curiosity-en-am-tacoma-narrows-flutter-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Canyon gorge silhouette walls framing a dusk crimson sky, background arch bridge structure spanning across railings, and grounded engineer character holding illuminated lightbulb and blueprint scroll.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Canyon gorge landscape under crimson dusk sky with spanning arch bridge hero prop and 42 MPH wind story banner.",
+      "characterFraming": "Engineer cleanly anchored on lower left ledge with drop shadow, ample headroom and safe bottom margin.",
+      "captionLegibility": "Top badge GALLOPING GERTIE and bottom subtitle twist a massive are sharp, high-contrast, and unobstructed.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-flaw",
+      "visiblePropsObserved": "Workshop lab setting with physics chalkboard displaying wave equations, balance scale prop, and cheaper design banner.",
+      "characterFraming": "Two engineer and boss characters flanked symmetrically on lower laboratory dais with clean separation.",
+      "captionLegibility": "Top badge CHEAP SOLID GIRDERS and subtitle with solid steel with yellow word highlight are razor sharp.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-vortex",
+      "visiblePropsObserved": "Stormy canyon gorge background with vibrating arch bridge prop undergoing aeroelastic flutter and vortex shedding banner.",
+      "characterFraming": "Scientist character stably positioned on lower left flank with grounded contact shadow and full margin clearance.",
+      "captionLegibility": "Top badge DEADLY FLUTTER and subtitle alternating swirling vortices display crisp contrast and clear kerning.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-collapse",
+      "visiblePropsObserved": "Dark stormy canyon gorge with heavily flexing arch bridge structure and story banner noting snapping cables.",
+      "characterFraming": "Worried engineer cleanly positioned on right flank facing leftward, completely inside safe vertical boundaries.",
+      "captionLegibility": "Top badge STEEL CABLES SNAP and subtitle steel suspension cables render with high contrast and zero clipping.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-lesson",
+      "visiblePropsObserved": "Sunny daylight city skyline with glowing sun orb, steel truss crane hero prop, and aerodynamic wind tunnel banner.",
+      "characterFraming": "Determined engineer grounded on lower left platform with ample separation from architectural silhouette backdrop.",
+      "captionLegibility": "Top badge OPEN TRUSS REVOLUTION and subtitle Every suspension bridge exhibit flawless legibility.",
+      "defects": []
+    },
+    {
+      "beatIndex": 6,
+      "beatId": "beat-06-cta",
+      "visiblePropsObserved": "Sunset canyon gorge backdrop with brilliant radiant sun orb, spanning arch bridge, and moral takeaway banner.",
+      "characterFraming": "Scientist presenter anchored peacefully on bottom left boundary line with safe clearance below sun orb.",
+      "captionLegibility": "Top badge RESPECT NATURE and closing subtitle your car tires, render with high visibility and yellow active highlight.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Rigorous adversarial visual QA confirms immaculate 9:16 vertical composition, pristine typography, unobstructed character framing, and zero banned SFX."
+}

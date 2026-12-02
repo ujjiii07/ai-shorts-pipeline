@@ -1,0 +1,46 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_open",
+      "caption": "In the Arthashastra, Chanakya revealed the true secret of supreme dominion.",
+      "vo": "In the Arthashastra, Chanakya revealed the true secret of supreme dominion.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 2,
+      "scene": "T01_open",
+      "caption": "The greatest power is the strike no adversary ever foresaw.",
+      "vo": "The greatest power is the strike no adversary ever foresaw.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 3,
+      "scene": "T02_law_one",
+      "caption": "Law one: conceal every intention until completion. Announce the victory, never the tactic.",
+      "vo": "Law one: conceal every intention until completion. Announce the victory, never the tactic.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 4,
+      "scene": "T03_law_two",
+      "caption": "Law two: even a harmless serpent must display wrath. Perceived lethality deters conflict.",
+      "vo": "Law two: even a harmless serpent must display wrath. Perceived lethality deters conflict.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 5,
+      "scene": "T04_law_three",
+      "caption": "Law three: scrutinize every advisor in isolation. True loyalty surfaces only in distress.",
+      "vo": "Law three: scrutinize every advisor in isolation. True loyalty surfaces only in distress.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 6,
+      "scene": "T05_close",
+      "caption": "This is ancient wisdom preserved in the vault. Master yourself before you master nations.",
+      "vo": "This is ancient wisdom preserved in the vault. Master yourself before you master nations.",
+      "gap_after": 1.2
+    }
+  ]
+}

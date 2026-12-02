@@ -1,0 +1,685 @@
+{
+  "episodeId": "am-the-wallet-that-broke-a-man-again",
+  "channelId": "cold-case-history",
+  "category": "forensic-mysteries",
+  "language": "en",
+  "topicTitle": "The Wallet That Broke A Man Again",
+  "visualMode": "option-ad",
+  "styleBible": "cinematic atmospheric 9:16 documentary style, dark uncluttered lower third",
+  "bgmSpec": {
+    "track": "output019.mp3",
+    "mood": "cold-case-history",
+    "gainDb": 0.0
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "motionPreset": "push_in",
+      "imagePrompt": "Atmospheric close-up of a worn leather wallet resting beside an open brass pocket watch on a dark walnut desk, moody amber rim lighting, shallow depth of field",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.04,
+          "volume": 0.34
+        }
+      ],
+      "widget": {
+        "kind": "stat_bars",
+        "title": "WALLET AFTER A RAISE",
+        "rows": [
+          {
+            "label": "+15% SALARY RAISE",
+            "ratio": 0.92,
+            "color": "green",
+            "valueLabel": "+15%"
+          },
+          {
+            "label": "WATCH & UPGRADES",
+            "ratio": 0.72,
+            "color": "red",
+            "valueLabel": "-9%"
+          },
+          {
+            "label": "LIFESTYLE CREEP",
+            "ratio": 0.9,
+            "color": "red",
+            "valueLabel": "-6%"
+          }
+        ],
+        "footer": "REMAINING CASH: ZERO DOLLARS",
+        "footerBadge": "BROKE AGAIN"
+      }
+    },
+    {
+      "id": "beat-02",
+      "motionPreset": "pull_out",
+      "imagePrompt": "Wide shot of a dimly lit interrogation room where a detective stares at a forensic table covered in scattered receipts and faded photographs under harsh fluorescent lights",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.12,
+          "volume": 0.25
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-03",
+      "motionPreset": "orbit_left",
+      "imagePrompt": "Extreme close-up of a single silver coin spinning on a wooden surface while rain streaks the window behind casting long dramatic shadows across the scene",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.18,
+          "volume": 0.2
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-04",
+      "motionPreset": "creep_forward",
+      "imagePrompt": "Low angle view of a shadowy figure walking away from a burning building at night with smoke rising into the cloudy sky and embers floating in the air",
+      "sfx": [
+        {
+          "file": "bow-twang.wav",
+          "offsetProgress": 0.25,
+          "volume": 0.18
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-05",
+      "motionPreset": "slider_track",
+      "imagePrompt": "Side profile of an old man holding a trembling hand over a ledger book filled with handwritten notes and calculations in a dusty archive room",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "offsetProgress": 0.32,
+          "volume": 0.22
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-06",
+      "motionPreset": "zen_orbit",
+      "imagePrompt": "Centered composition of a shattered glass mirror reflecting multiple versions of a suspect standing in a hallway with flickering overhead lights creating eerie patterns",
+      "sfx": [
+        {
+          "file": "boom.wav",
+          "offsetProgress": 0.4,
+          "volume": 0.3
+        }
+      ],
+      "widget": null
+    },
+    {
+      "id": "beat-07",
+      "motionPreset": "pedestal_up",
+      "imagePrompt": "High angle shot of a detective closing a heavy leather case file on a cluttered desk with a magnifying glass resting nearby under soft golden hour light",
+      "sfx": [
+        {
+          "file": "ding.wav",
+          "offsetProgress": 0.46,
+          "volume": 0.2
+        }
+      ],
+      "widget": null
+    }
+  ],
+  "narration": {
+    "voice": "am_michael",
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "cues": [
+      {
+        "tokens": [
+          {
+            "display": "Have",
+            "spoken": "Have"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "ever",
+            "spoken": "ever"
+          },
+          {
+            "display": "wondered",
+            "spoken": "wondered"
+          },
+          {
+            "display": "why",
+            "spoken": "why"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "man",
+            "spoken": "man"
+          },
+          {
+            "display": "who",
+            "spoken": "who"
+          },
+          {
+            "display": "just",
+            "spoken": "just"
+          },
+          {
+            "display": "got",
+            "spoken": "got"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "raise",
+            "spoken": "raise"
+          },
+          {
+            "display": "ends",
+            "spoken": "ends"
+          },
+          {
+            "display": "up",
+            "spoken": "up"
+          },
+          {
+            "display": "poorer",
+            "spoken": "poorer"
+          },
+          {
+            "display": "than",
+            "spoken": "than"
+          },
+          {
+            "display": "before?",
+            "spoken": "before?"
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "The",
+            "spoken": "The"
+          },
+          {
+            "display": "answer",
+            "spoken": "answer"
+          },
+          {
+            "display": "lies",
+            "spoken": "lies"
+          },
+          {
+            "display": "in",
+            "spoken": "in"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "cold",
+            "spoken": "cold"
+          },
+          {
+            "display": "case",
+            "spoken": "case"
+          },
+          {
+            "display": "files",
+            "spoken": "files"
+          },
+          {
+            "display": "of",
+            "spoken": "of"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "wealthy",
+            "spoken": "wealthy"
+          },
+          {
+            "display": "poor",
+            "spoken": "poor"
+          },
+          {
+            "display": "phenomenon",
+            "spoken": "phenomenon"
+          },
+          {
+            "display": "we",
+            "spoken": "we"
+          },
+          {
+            "display": "are",
+            "spoken": "are"
+          },
+          {
+            "display": "about",
+            "spoken": "about"
+          },
+          {
+            "display": "to",
+            "spoken": "to"
+          },
+          {
+            "display": "explore.",
+            "spoken": "explore."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "But",
+            "spoken": "But"
+          },
+          {
+            "display": "here",
+            "spoken": "here"
+          },
+          {
+            "display": "is",
+            "spoken": "is"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "twist",
+            "spoken": "twist"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "will",
+            "spoken": "will"
+          },
+          {
+            "display": "shock",
+            "spoken": "shock"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "when",
+            "spoken": "when"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "evidence",
+            "spoken": "evidence"
+          },
+          {
+            "display": "reveals",
+            "spoken": "reveals"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "hidden",
+            "spoken": "hidden"
+          },
+          {
+            "display": "pattern.",
+            "spoken": "pattern."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "We",
+            "spoken": "We"
+          },
+          {
+            "display": "dug",
+            "spoken": "dug"
+          },
+          {
+            "display": "deep",
+            "spoken": "deep"
+          },
+          {
+            "display": "into",
+            "spoken": "into"
+          },
+          {
+            "display": "decades",
+            "spoken": "decades"
+          },
+          {
+            "display": "of",
+            "spoken": "of"
+          },
+          {
+            "display": "archived",
+            "spoken": "archived"
+          },
+          {
+            "display": "reports",
+            "spoken": "reports"
+          },
+          {
+            "display": "to",
+            "spoken": "to"
+          },
+          {
+            "display": "find",
+            "spoken": "find"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "truth",
+            "spoken": "truth"
+          },
+          {
+            "display": "behind",
+            "spoken": "behind"
+          },
+          {
+            "display": "this",
+            "spoken": "this"
+          },
+          {
+            "display": "financial",
+            "spoken": "financial"
+          },
+          {
+            "display": "mystery.",
+            "spoken": "mystery."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "It",
+            "spoken": "It"
+          },
+          {
+            "display": "turns",
+            "spoken": "turns"
+          },
+          {
+            "display": "out",
+            "spoken": "out"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "small",
+            "spoken": "small"
+          },
+          {
+            "display": "habits",
+            "spoken": "habits"
+          },
+          {
+            "display": "can",
+            "spoken": "can"
+          },
+          {
+            "display": "drain",
+            "spoken": "drain"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "bank",
+            "spoken": "bank"
+          },
+          {
+            "display": "account",
+            "spoken": "account"
+          },
+          {
+            "display": "faster",
+            "spoken": "faster"
+          },
+          {
+            "display": "than",
+            "spoken": "than"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "can",
+            "spoken": "can"
+          },
+          {
+            "display": "imagine.",
+            "spoken": "imagine."
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "Did",
+            "spoken": "Did"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "know",
+            "spoken": "know"
+          },
+          {
+            "display": "that",
+            "spoken": "that"
+          },
+          {
+            "display": "lifestyle",
+            "spoken": "lifestyle"
+          },
+          {
+            "display": "creep",
+            "spoken": "creep"
+          },
+          {
+            "display": "is",
+            "spoken": "is"
+          },
+          {
+            "display": "the",
+            "spoken": "the"
+          },
+          {
+            "display": "silent",
+            "spoken": "silent"
+          },
+          {
+            "display": "killer",
+            "spoken": "killer"
+          },
+          {
+            "display": "of",
+            "spoken": "of"
+          },
+          {
+            "display": "your",
+            "spoken": "your"
+          },
+          {
+            "display": "savings",
+            "spoken": "savings"
+          },
+          {
+            "display": "every",
+            "spoken": "every"
+          },
+          {
+            "display": "single",
+            "spoken": "single"
+          },
+          {
+            "display": "day?",
+            "spoken": "day?"
+          }
+        ]
+      },
+      {
+        "tokens": [
+          {
+            "display": "If",
+            "spoken": "If"
+          },
+          {
+            "display": "this",
+            "spoken": "this"
+          },
+          {
+            "display": "story",
+            "spoken": "story"
+          },
+          {
+            "display": "changed",
+            "spoken": "changed"
+          },
+          {
+            "display": "how",
+            "spoken": "how"
+          },
+          {
+            "display": "you",
+            "spoken": "you"
+          },
+          {
+            "display": "think",
+            "spoken": "think"
+          },
+          {
+            "display": "about",
+            "spoken": "about"
+          },
+          {
+            "display": "money",
+            "spoken": "money"
+          },
+          {
+            "display": "then",
+            "spoken": "then"
+          },
+          {
+            "display": "please",
+            "spoken": "please"
+          },
+          {
+            "display": "share",
+            "spoken": "share"
+          },
+          {
+            "display": "it",
+            "spoken": "it"
+          },
+          {
+            "display": "with",
+            "spoken": "with"
+          },
+          {
+            "display": "a",
+            "spoken": "a"
+          },
+          {
+            "display": "friend",
+            "spoken": "friend"
+          },
+          {
+            "display": "who",
+            "spoken": "who"
+          },
+          {
+            "display": "needs",
+            "spoken": "needs"
+          },
+          {
+            "display": "to",
+            "spoken": "to"
+          },
+          {
+            "display": "hear",
+            "spoken": "hear"
+          },
+          {
+            "display": "it.",
+            "spoken": "it."
+          }
+        ]
+      }
+    ]
+  },
+  "seo": {
+    "coverHeadline": "THE WALLET THAT BROKE HIM AGAIN",
+    "youtube": {
+      "title": "The Wallet That Broke Him Again #Shorts",
+      "description": "Discover the shocking truth about why wealthy people stay broke. A forensic mystery deep dive into financial habits that destroy savings.",
+      "hashtags": [
+        "#ForensicMysteries",
+        "#MoneyHabits",
+        "#ColdCaseHistory",
+        "#FinancialFreedom",
+        "#Shorts"
+      ]
+    },
+    "instagram": {
+      "caption": "Why did he lose everything? The answer is in the details. Watch now to uncover the truth about financial traps.",
+      "hashtags": [
+        "#MoneyMindset",
+        "#FinancialLiteracy",
+        "#BrokeAgain",
+        "#WealthBuilding",
+        "#InvestingTips",
+        "#DebtFreeJourney",
+        "#SmartSpending",
+        "#LifeHacks"
+      ],
+      "title": "The Wallet That Broke A Man Again",
+      "description": "The Wallet That Broke A Man Again"
+    },
+    "facebook": {
+      "title": "The Wallet That Broke Him Again",
+      "description": "Tag someone who needs to know why they stay broke despite earning more money. Watch the full mystery now!",
+      "hashtags": [
+        "#FinancialAdvice",
+        "#MoneyMatters",
+        "#WealthBuilding"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_open",
+      "caption": "On November fourteenth, nineteen eighty-four, twenty-two-year-old Marcus Vance vanished without a trace.",
+      "vo": "On November fourteenth, nineteen eighty-four, twenty-two-year-old Marcus Vance vanished without a trace.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 2,
+      "scene": "T01_open",
+      "caption": "Search teams combed sixty square miles of dense forest, finding only an abandoned brass compass.",
+      "vo": "Search teams combed sixty square miles of dense forest, finding only an abandoned brass compass.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 3,
+      "scene": "T02_discovery",
+      "caption": "Forty years of silence passed, until excavators unearthed a buried steel lockbox three feet beneath the soil.",
+      "vo": "Forty years of silence passed, until excavators unearthed a buried steel lockbox three feet beneath the soil.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 4,
+      "scene": "T03_audio",
+      "caption": "Inside lay a micro-cassette recorder with a handwritten label reading: Do not look behind you.",
+      "vo": "Inside lay a micro-cassette recorder with a handwritten label reading: Do not look behind you.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 5,
+      "scene": "T04_forensics",
+      "caption": "Forensic audio cleanup isolated fourteen seconds of audio, revealing a second voice whispering in the background.",
+      "vo": "Forensic audio cleanup isolated fourteen seconds of audio, revealing a second voice whispering in the background.",
+      "gap_after": 0.8
+    },
+    {
+      "id": 6,
+      "scene": "T05_close",
+      "caption": "The file remains officially open. Can you decode what happened? Follow Cold Case.",
+      "vo": "The file remains officially open. Can you decode what happened? Follow Cold Case.",
+      "gap_after": 1.2
+    }
+  ]
+}

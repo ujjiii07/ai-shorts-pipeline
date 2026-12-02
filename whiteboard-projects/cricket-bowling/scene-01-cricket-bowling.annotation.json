@@ -1,0 +1,41 @@
+{
+  "sceneId": "scene-01",
+  "canvas": { "width": 1672, "height": 941 },
+  "storyBasis": "Cricket Outswing Bowling: Grip & Seam angle, Aerodynamic pressure difference between shiny and rough sides, and the resulting curving late swing trajectory past the stumps.",
+  "sceneDurationMs": 19150,
+  "elements": [
+    {
+      "id": "grip_seam",
+      "label": "Bowler Grip & Seam Angle",
+      "sequence": 1,
+      "narrativeRole": "Introduction to seam orientation",
+      "subtitle": "How do fast bowlers make a cricket ball swing viciously through the air? For an outswinger, the vertical seam is angled slightly toward first slip.",
+      "type": "structure",
+      "region": { "x": 20, "y": 60, "width": 520, "height": 820 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 400, "durationMs": 5600, "maskPaddingPx": 20, "protectedRegions": [] },
+      "handPath": { "start": [280, 80], "end": [280, 820], "easing": "easeInOut" }
+    },
+    {
+      "id": "aerodynamics",
+      "label": "Aerodynamics & Boundary Layer",
+      "sequence": 2,
+      "narrativeRole": "Scientific explanation of differential airflow",
+      "subtitle": "Air trips over the rough side while rushing smoothly past the polished side.",
+      "type": "structure",
+      "region": { "x": 560, "y": 60, "width": 560, "height": 820 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 6200, "durationMs": 6200, "maskPaddingPx": 20, "protectedRegions": [] },
+      "handPath": { "start": [830, 80], "end": [830, 820], "easing": "easeInOut" }
+    },
+    {
+      "id": "trajectory",
+      "label": "Ball Trajectory & Wickets",
+      "sequence": 3,
+      "narrativeRole": "The resultant late outswing path",
+      "subtitle": "This pressure imbalance creates lateral Magnus force, curving the ball late.",
+      "type": "structure",
+      "region": { "x": 1140, "y": 60, "width": 510, "height": 820 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 12600, "durationMs": 6000, "maskPaddingPx": 20, "protectedRegions": [] },
+      "handPath": { "start": [1380, 80], "end": [1380, 820], "easing": "easeInOut" }
+    }
+  ]
+}

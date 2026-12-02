@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "Confirmation Bias: Why Your Brain Hides the Truth. Panel 1: Magnifying glass spotlighting two blue circle clue tokens beside an ignored towering stack of hatched coral-red square blocks; Panel 2: Head profile wearing thick horse blinders locked onto a blue bullseye target while orange/red warning flags wave unseen behind; Panel 3: Slotted sorting grate schematic passing blue circle tokens into a beaker while bouncing coral-red/orange square blocks into a discard basket; Panel 4: Hand gripping a gavel cracking open an arched dome over a level balance scale weighing a blue circle equally against orange/red square tokens.",
+  "sceneDurationMs": 34632,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Magnifying Glass Spotlighting Blue Clues Over Ignored Red Stack",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive truth: brain acts like a crooked defense lawyer cherry-picking confirming clues",
+      "subtitle": "Your brain isn't an objective scientist hunting for truth; it acts like a crooked defense lawyer cherry-picking clues to protect what you already believe.",
+      "type": "structure",
+      "region": {
+        "x": 185,
+        "y": 174,
+        "width": 698,
+        "height": 346
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 200,
+        "durationMs": 7284,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [210, 340],
+        "end": [840, 350],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Head Wearing Horse Blinders Missing Side Warning Flags",
+      "sequence": 2,
+      "narrativeRole": "Physical visual metaphor: one-way horse blinders locked onto a single target while missing warning flags",
+      "subtitle": "Imagine strapping on thick one-way horse blinders: you lock straight onto matching blue clues while giant red warning flags wave completely unseen beside you.",
+      "type": "structure",
+      "region": {
+        "x": 167,
+        "y": 538,
+        "width": 743,
+        "height": 313
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 7634,
+        "durationMs": 8204,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [190, 680],
+        "end": [880, 700],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Slotted Grate Sorting Funnel Passing Only Blue Circles",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: Peter Wason 2-4-6 rule-discovery experiment and one-way confirmation filter",
+      "subtitle": "Psychologist Peter Wason proved this in his 2-4-6 experiment. Instead of testing numbers that could break their guess, people built a one-way funnel only accepting confirming patterns.",
+      "type": "structure",
+      "region": {
+        "x": 257,
+        "y": 855,
+        "width": 574,
+        "height": 347
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 15988,
+        "durationMs": 10030,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [280, 960],
+        "end": [800, 1140],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Gavel Cracking Filter Dome Over Balanced Dual-Evidence Scale",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: act as your own prosecutor and test disconfirming evidence + CTA",
+      "subtitle": "To break the echo chamber, act as your own prosecutor and ask: what single fact would prove me wrong? Have you caught yourself doing this? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 366,
+        "y": 1216,
+        "width": 450,
+        "height": 359
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 26168,
+        "durationMs": 7964,
+        "maskPaddingPx": 12,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [390, 1340],
+        "end": [790, 1480],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

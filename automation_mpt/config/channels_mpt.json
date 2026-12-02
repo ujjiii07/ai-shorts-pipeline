@@ -1,0 +1,147 @@
+{
+  "timezone": "Asia/Kolkata",
+  "channels": {
+    "hidden-ledger": {
+      "channelId": "hidden-ledger",
+      "track": "hidden-ledger",
+      "categories": [
+        "money-psychology",
+        "behavioral-economics",
+        "corporate-collapse",
+        "pricing-traps"
+      ],
+      "languagePolicy": "fixed_en",
+      "defaultLanguage": "en",
+      "displayName": "Hidden Ledger",
+      "youtubeChannelName": "Hidden Ledger",
+      "youtubeHandle": "@hiddenledger",
+      "facebookPageName": "Hidden Ledger",
+      "instagramUsername": "hiddenledger_hq",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+2%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "HIDDEN_LEDGER",
+      "platforms": ["youtube", "instagram", "facebook"],
+      "allowedVisualModes": ["option-ad", "option-a"],
+      "preferredVisualModes": ["option-ad", "option-a"],
+      "imageEngine": "local-sdxl"
+    },
+    "cold-case-history": {
+      "channelId": "cold-case-history",
+      "track": "cold-case-history",
+      "categories": [
+        "forensic-mysteries",
+        "extreme-survival",
+        "engineering-disasters",
+        "untold-history"
+      ],
+      "languagePolicy": "fixed_en",
+      "defaultLanguage": "en",
+      "displayName": "Cold Case History",
+      "youtubeChannelName": "Cold Case History",
+      "youtubeHandle": "@coldcasehistory",
+      "facebookPageName": "Cold Case History",
+      "instagramUsername": "coldcasehistoryhq",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+2%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "COLD_CASE",
+      "platforms": ["youtube", "instagram", "facebook"],
+      "allowedVisualModes": ["option-a", "option-ad"],
+      "preferredVisualModes": ["option-a", "option-ad"],
+      "imageEngine": "local-sdxl"
+    },
+    "niti-vault": {
+      "channelId": "niti-vault",
+      "track": "niti-vault",
+      "categories": [
+        "mythology-strategy",
+        "chanakya-niti",
+        "dark-persuasion",
+        "cognitive-biases"
+      ],
+      "languagePolicy": "fixed_hinglish",
+      "defaultLanguage": "hinglish",
+      "autoLanguageByCategory": {
+        "mythology-strategy": "hinglish",
+        "chanakya-niti": "hinglish",
+        "dark-persuasion": "en",
+        "cognitive-biases": "en"
+      },
+      "variantsByLanguage": {
+        "hinglish": {
+          "voice": "hi-IN-MadhurNeural",
+          "rate": "+7%",
+          "pitch": "-2Hz"
+        },
+        "en": {
+          "voice": "am_michael",
+          "rate": "+2%",
+          "pitch": "+0Hz"
+        }
+      },
+      "displayName": "Niti Vault",
+      "youtubeChannelName": "Niti Vault",
+      "youtubeHandle": "@nitivault",
+      "facebookPageName": "Niti Vault",
+      "instagramUsername": "nitivaulthindi",
+      "defaultVoice": "hi-IN-MadhurNeural",
+      "defaultRate": "+7%",
+      "defaultPitch": "-2Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "NITI_VAULT",
+      "platforms": ["youtube", "instagram", "facebook"],
+      "allowedVisualModes": ["option-a"],
+      "preferredVisualModes": ["option-a"],
+      "imageEngine": "gemini-primary-sdxl-fallback",
+      "imageFallbackHierarchy": ["gemini", "local-sdxl"]
+    },
+    "gamezone-brief": {
+      "channelId": "gamezone-brief",
+      "track": "gamezone-brief",
+      "categories": [
+        "gaming-intel",
+        "cod-dmz",
+        "game-leaks",
+        "streamer-highlights"
+      ],
+      "languagePolicy": "fixed_en",
+      "defaultLanguage": "en",
+      "displayName": "GameZone Brief",
+      "youtubeChannelName": "GamingZone",
+      "youtubeHandle": "@gamezone_brief",
+      "youtubeChannelId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+      "facebookPageName": "Gamezone",
+      "instagramUsername": "gamezone_brief",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+2%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "20",
+      "envPrefix": "GAMEZONE",
+      "platforms": ["youtube", "instagram", "facebook"]
+    }
+  },
+  "pinnedCommentTemplates": {
+    "cold-case-history": [
+      "Which clue shocked you the most? Drop it below 👇",
+      "Could you have solved this case? Comment your theory 🔍",
+      "What cold case should we cover next? 👇"
+    ],
+    "hidden-ledger": [
+      "Have you ever fallen for this pricing trap? Be honest 👇",
+      "Which money trick surprised you the most? 💰",
+      "Tag a friend who needs to see this before they spend 👇"
+    ],
+    "niti-vault": [
+      "Kya aap is strategy ko apni life mein use kar sakte hain? Comment karo 👇",
+      "Isse zyada powerful Niti kaunsi hai? Comment karo 👇",
+      "Tag karo us dost ko jisko yeh sunna chahiye 👇"
+    ],
+    "gamezone-brief": [
+      "W or L update? Drop your take below 🎮",
+      "Who's still grinding this? 👇"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "sceneId": "scene-01",
+  "canvas": { "width": 1080, "height": 1920 },
+  "storyBasis": "The Feynman Technique: How to Learn Anything 10x Faster. Step 1 Teach a child, Step 2 Locate blind spots, Step 3 Craft an analogy for mastery.",
+  "sceneDurationMs": 30912,
+  "elements": [
+    {
+      "id": "intro_feynman",
+      "label": "The Feynman Technique & Core Concept",
+      "sequence": 1,
+      "narrativeRole": "Title, Richard Feynman insight and genius premise",
+      "subtitle": "Want to master any complex subject ten times faster? Physicist Richard Feynman discovered a secret used by top geniuses.",
+      "type": "structure",
+      "region": { "x": 60, "y": 70, "width": 960, "height": 430 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 300, "durationMs": 7000, "maskPaddingPx": 16, "protectedRegions": [] },
+      "handPath": { "start": [540, 80], "end": [540, 480], "easing": "easeInOut" }
+    },
+    {
+      "id": "step_one",
+      "label": "Step 1: Teach It to a 12-Year-Old",
+      "sequence": 2,
+      "narrativeRole": "Explain simply on blank paper without jargon",
+      "subtitle": "Step one: Pick a concept, and explain it on a blank page as if teaching a child, with zero jargon.",
+      "type": "structure",
+      "region": { "x": 60, "y": 510, "width": 960, "height": 440 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 7600, "durationMs": 7200, "maskPaddingPx": 16, "protectedRegions": [] },
+      "handPath": { "start": [540, 520], "end": [540, 930], "easing": "easeInOut" }
+    },
+    {
+      "id": "step_two",
+      "label": "Step 2: Locate Your Blind Spots",
+      "sequence": 3,
+      "narrativeRole": "Identify gaps in understanding and review source",
+      "subtitle": "Step two: The second you struggle to explain simply, you have found your blind spot. Re-read the source.",
+      "type": "structure",
+      "region": { "x": 60, "y": 970, "width": 960, "height": 440 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 15100, "durationMs": 7200, "maskPaddingPx": 16, "protectedRegions": [] },
+      "handPath": { "start": [540, 980], "end": [540, 1390], "easing": "easeInOut" }
+    },
+    {
+      "id": "step_three",
+      "label": "Step 3: Craft a Simple Analogy",
+      "sequence": 4,
+      "narrativeRole": "Synthesize with analogy and achieve complete mastery",
+      "subtitle": "Step three: Craft a simple analogy. If you cannot explain it simply, you do not understand it. Save this reel to test yourself.",
+      "type": "structure",
+      "region": { "x": 60, "y": 1430, "width": 960, "height": 450 },
+      "reveal": { "direction": "top_to_bottom", "startMs": 22600, "durationMs": 7800, "maskPaddingPx": 16, "protectedRegions": [] },
+      "handPath": { "start": [540, 1440], "end": [540, 1860], "easing": "easeInOut" }
+    }
+  ]
+}

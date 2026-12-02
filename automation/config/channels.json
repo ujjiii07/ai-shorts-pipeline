@@ -1,0 +1,169 @@
+{
+  "timezone": "Asia/Kolkata",
+  "curiosityCategories": [
+    "history",
+    "science",
+    "engineering",
+    "technology",
+    "sports"
+  ],
+  "mythologySources": [
+    "Ramayana",
+    "Mahabharata",
+    "Vedas"
+  ],
+  "whatifCategories": [
+    "space_physics",
+    "human_biology",
+    "earth_geophysics",
+    "tech_society",
+    "time_quantum",
+    "extreme_engineering"
+  ],
+  "conceptCategories": [
+    "mental_models",
+    "cognitive_biases",
+    "learning_science",
+    "systems_thinking",
+    "decision_theory",
+    "economics_strategy"
+  ],
+  "channels": {
+    "curiosity-en": {
+      "track": "curiosity",
+      "variant": "en",
+      "language": "en",
+      "displayName": "ThrillQuestX Shorts",
+      "youtubeChannelName": "ThrillQuestX Shorts",
+      "youtubeHandle": "@thrillquestxshorts",
+      "youtubeChannelId": "UCwfnDWH3KQUXbgGAOe9cfcw",
+      "facebookPageName": "CuriositySmasher",
+      "facebookPageId": "765017950025250",
+      "instagramUsername": "curiosity_yours",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+4%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "CURIOSITY_EN",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "facebook"
+      ]
+    },
+    "curiosity-hi": {
+      "track": "curiosity",
+      "variant": "hinglish",
+      "language": "hinglish",
+      "displayName": "ThrillQuestx Hindi",
+      "youtubeChannelName": "ThrillQuestx Hindi",
+      "youtubeHandle": "@ThrillQuestxHindi",
+      "youtubeChannelId": "UCWcrNlmuriSaJPhNRDDgGdQ",
+      "youtubeUrl": "https://www.youtube.com/@ThrillQuestxHindi",
+      "facebookPageName": "Store_16",
+      "facebookPageId": "214403029245930",
+      "instagramUsername": "fueldreams12",
+      "defaultVoice": "hi-IN-MadhurNeural",
+      "defaultRate": "+9%",
+      "defaultPitch": "-2Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "CURIOSITY_HI",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "facebook"
+      ]
+    },
+    "mythology-hi": {
+      "track": "mythology",
+      "variant": "hinglish",
+      "language": "hinglish",
+      "displayName": "Trinetra Tales",
+      "youtubeChannelName": "Trinetra Tales",
+      "youtubeHandle": "@TrinetraTales-x8g",
+      "youtubeChannelId": "UClN6bODqsA5sKKUKJMoIxSA",
+      "youtubeUrl": "https://www.youtube.com/@TrinetraTales-x8g",
+      "facebookPageName": "YodhaSpirit",
+      "facebookPageId": "665082670031151",
+      "instagramUsername": "yodhaspirit",
+      "defaultVoice": "hi-IN-MadhurNeural",
+      "defaultRate": "+6%",
+      "defaultPitch": "-3Hz",
+      "youtubeCategoryId": "24",
+      "envPrefix": "MYTHOLOGY_HI",
+      "platforms": [
+        "youtube",
+        "instagram",
+        "facebook"
+      ]
+    },
+    "whatif-verse": {
+      "track": "whatif",
+      "variant": "en",
+      "language": "en",
+      "displayName": "WhatIf Verse",
+      "youtubeChannelName": "WhatIf Verse",
+      "youtubeHandle": "@whatifverse-z2s",
+      "youtubeChannelId": "UCEKSBDJOI3_QDg2VMbvZn4Q",
+      "facebookPageName": "WhatIf Verse",
+      "instagramUsername": "what_if_verses",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+6%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "WHATIF_VERSE",
+      "platforms": [
+        "youtube"
+      ],
+      "visualEngine": "whatif",
+      "editorialRuleFile": "editorial_rules_whatif.json",
+      "metaStatus": "awaiting_meta_system_user_asset_assignment"
+    },
+    "draw-the-concept": {
+      "track": "concept",
+      "variant": "en",
+      "language": "en",
+      "displayName": "Draw The Concept",
+      "youtubeChannelName": "Draw The Concept",
+      "youtubeHandle": "@drawtheconcept",
+      "youtubeChannelId": "UC_CawlPEk0Zy3RotpA-cmtA",
+      "facebookPageName": "DrawTheConcept",
+      "instagramUsername": "drawtheconcept_hq",
+      "defaultVoice": "am_michael",
+      "defaultRate": "+4%",
+      "defaultPitch": "+0Hz",
+      "youtubeCategoryId": "27",
+      "envPrefix": "DRAW_THE_CONCEPT",
+      "platforms": [
+        "youtube"
+      ],
+      "visualEngine": "whiteboard",
+      "editorialRuleFile": "editorial_rules_whiteboard.json",
+      "metaStatus": "pending_creation"
+    }
+  },
+  "pinnedCommentTemplates": {
+    "curiosity-en": [
+      "Did you already know this? Be honest 👇",
+      "What topic should we explain next? Comment below 🧠",
+      "This blew my mind — did it blow yours? 👇"
+    ],
+    "curiosity-hi": [
+      "Kya aapko yeh pehle se pata tha? Comment karo 👇",
+      "Agla topic kaunsa chahiye? Comment mein batao 🧠"
+    ],
+    "mythology-hi": [
+      "Kya aapko yeh rahasya pata tha? Comment karo 👇",
+      "Aapka favorite mythological moment kaunsa hai? 👇",
+      "Tag karo us dost ko jo Sanatan mein interest rakhta hai 🙏"
+    ],
+    "whatif-verse": [
+      "Would you survive this? Comment below 👇",
+      "What 'What If' scenario should we test next? 🤯"
+    ],
+    "draw-the-concept": [
+      "Have you used this mental model? Comment below 👇",
+      "Which concept should we draw next? ✏️"
+    ]
+  }
+}

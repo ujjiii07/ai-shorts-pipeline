@@ -1,0 +1,78 @@
+{
+  "voice": "0.76*am_puck + 0.24*af_heart",
+  "speed": 0.98,
+  "podcastWarmth": true,
+  "sentencePause": 0.28,
+  "clausePause": 0.14,
+  "fps": 30,
+  "maxWordsPerPage": 3,
+  "leadPadMs": 40,
+  "tailPadMs": 140,
+  "outputDir": "public/audio/story-bridge-vo",
+  "cues": [
+    {
+      "id": "beat-01-hook",
+      "text": "Have you ever noticed soldiers suddenly stop marching right before crossing a bridge? It's actually because of one embarrassing mistake.",
+      "pageBreaksAfterWordIndex": [3, 6, 9, 12, 15, 18]
+    },
+    {
+      "id": "beat-02-setup",
+      "tokens": [
+        "In",
+        { "display": "1831,", "spoken": "eighteen thirty one," },
+        { "display": "74", "spoken": "seventy four", "pageBreakAfter": true },
+        "British",
+        "soldiers",
+        "marched",
+        { "display": "proudly", "spoken": "proudly", "pageBreakAfter": true },
+        "onto",
+        "a",
+        "brand",
+        "new",
+        { "display": "iron", "spoken": "iron", "pageBreakAfter": true },
+        "suspension",
+        "bridge",
+        "in",
+        "Manchester."
+      ]
+    },
+    {
+      "id": "beat-03-rhythm",
+      "text": "Halfway across, the bridge started bouncing slightly under their boots. Someone began whistling a tune, and the soldiers playfully stomped in rhythm.",
+      "pageBreaksAfterWordIndex": [1, 4, 7, 10, 13, 16, 19]
+    },
+    {
+      "id": "beat-04-snap",
+      "tokens": [
+        { "display": "Bad", "spoken": "Bad" },
+        { "display": "idea.", "spoken": "idea.", "pageBreakAfter": true },
+        "A",
+        "giant",
+        "iron",
+        { "display": "bolt", "spoken": "bolt", "pageBreakAfter": true },
+        "snapped",
+        "right",
+        "in",
+        { "display": "half,", "spoken": "half,", "pageBreakAfter": true },
+        "dropping",
+        { "display": "60", "spoken": "sixty" },
+        { "display": "men", "spoken": "men", "pageBreakAfter": true },
+        "straight",
+        "into",
+        "the",
+        "river",
+        "below!"
+      ]
+    },
+    {
+      "id": "beat-05-science",
+      "text": "Thankfully nobody died, and engineers learned a huge lesson. Every bridge has a natural frequency, and matching that beat multiplies tiny steps into giant swings.",
+      "pageBreaksAfterWordIndex": [2, 5, 8, 11, 14, 17, 20, 23]
+    },
+    {
+      "id": "beat-06-loop",
+      "text": "Ever since that swim, armies command troops to break step on bridges, which makes crossing look pretty hilarious.",
+      "pageBreaksAfterWordIndex": [3, 6, 9, 12, 15]
+    }
+  ]
+}

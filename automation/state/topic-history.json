@@ -1,0 +1,578 @@
+{
+  "entries": [
+    {
+      "date": "2026-11-11",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Broughton Suspension Bridge Resonance",
+      "slug": "broughton-bridge-resonance"
+    },
+    {
+      "date": "2026-11-11",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why 1880s Railroads Sawed Gaps Every 39 Feet",
+      "slug": "railroad-expansion-gaps-clickety-clack"
+    },
+    {
+      "date": "2026-11-11",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why Sweden's Greatest Warship Sank in 20 Minutes",
+      "slug": "vasa-warship-maiden-voyage-sinking"
+    },
+    {
+      "date": "2026-11-11",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Ravana Could Not Move Angad's Foot in Lanka",
+      "slug": "angad-foot-challenge-ravana-court"
+    },
+    {
+      "date": "2026-11-12",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why Airplane Windows Have Curved Corners and That Tiny Bleed Hole",
+      "slug": "airplane-windows-curved-corners-pressure"
+    },
+    {
+      "date": "2026-11-12",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Abhimanyu Could Enter But Never Exit the Chakravyuha",
+      "slug": "abhimanyu-chakravyuha-tactics-exit-strategy"
+    },
+    {
+      "date": "2026-11-12",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why Rockets Throw Away 90% of Their Body to Reach Orbit",
+      "slug": "rocket-staging-orbit-physics"
+    },
+    {
+      "date": "2026-11-12",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedic Yajna Used an Inverted Pyramid Altar at Sunrise",
+      "slug": "vedic-agnihotra-yajna-fire-science"
+    },
+    {
+      "date": "2026-11-13",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Roberto Carlos' Free Kick Defied Normal Physics",
+      "slug": "roberto-carlos-free-kick-magnus-effect"
+    },
+    {
+      "date": "2026-11-13",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Mighty Kings Could Not Lift Shiva's Pinaka Dhanush in Mithila",
+      "slug": "rama-shiva-dhanush-pinaka-swayamvar"
+    },
+    {
+      "date": "2026-11-13",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why Ships Kept Crashing Until One Clockmaker Solved Longitude",
+      "slug": "john-harrison-marine-chronometer-longitude"
+    },
+    {
+      "date": "2026-11-13",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Yudhishthira's Chariot Touched the Ground After One Half Truth",
+      "slug": "yudhishthira-chariot-ashwatthama-truth"
+    },
+    {
+      "date": "2026-11-14",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why Everything You Touch is 99.9999999% Empty Space",
+      "slug": "atom-empty-space-solid-matter-physics"
+    },
+    {
+      "date": "2026-11-14",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Commanded Waking Up During Brahma Muhurta",
+      "slug": "vedic-brahma-muhurta-science-morning-routine"
+    },
+    {
+      "date": "2026-11-14",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "How Giant Tower Cranes Climb Themselves into the Sky",
+      "slug": "tower-crane-self-climbing-hydraulic-engineering"
+    },
+    {
+      "date": "2026-11-14",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Indra Sent His Celestial Chariot to Lord Rama in Lanka",
+      "slug": "indra-celestial-chariot-rama-ravana-war"
+    },
+    {
+      "date": "2026-11-15",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Goalkeepers Must Dive Before Penalty Kicks Are Kicked",
+      "slug": "penalty-kick-physics-goalkeeper-reaction-time"
+    },
+    {
+      "date": "2026-11-15",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Lord Krishna Lifted a Chariot Wheel Against Bhishma in Kurukshetra",
+      "slug": "krishna-chariot-wheel-bhishma-vow"
+    },
+    {
+      "date": "2026-11-15",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why Britain's Longest Railway Bridge Collapsed Under a Moving Train",
+      "slug": "tay-bridge-disaster-wind-flaw"
+    },
+    {
+      "date": "2026-11-15",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Forbade Sleeping With Your Head Facing North",
+      "slug": "vedic-direction-sleep-science"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why Metal Instantly Fuses Together in the Vacuum of Space",
+      "slug": "cold-welding-space-vacuum-metal-fusion"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Rama Sent Lakshmana to Learn Wisdom from Dying Ravana",
+      "slug": "rama-lakshmana-dying-ravana-wisdom"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why World War II Liberty Ships Snapped in Half in Freezing Water",
+      "slug": "why-liberty-ships-snapped-in-half"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Karna's Chariot Wheel Sunk into the Earth in Kurukshetra",
+      "slug": "why-karnas-chariot-wheel-sunk-in-kurukshetra"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "whatif",
+      "category": "science",
+      "title": "What if Earth had rings like Saturn?",
+      "slug": "earth-rings"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why Spacecraft Heat Shields Must Melt to Keep Astronauts Alive",
+      "slug": "spacecraft-ablative-heat-shield-reentry"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Commanded Chanting AUM with Specific Vibrations",
+      "slug": "vedic-om-chanting-sound-frequency-science"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Olympic High Jumpers Defy Physics by Jumping Under the Bar",
+      "slug": "fosbury-flop-high-jump-physics"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Rama Prayed to the Ocean for Three Days Before Raising His Bow",
+      "slug": "rama-samudra-vinay-strength-dharma"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why Nikola Tesla Blew Up an Entire Town's Power Grid in 1899",
+      "slug": "nikola-tesla-colorado-springs-power-grid"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Lord Krishna Demanded Barbarika's Head Before Kurukshetra",
+      "slug": "why-krishna-demanded-barbarikas-head-kurukshetra"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why Nuclear Reactors Glow Electric Blue Faster Than Light",
+      "slug": "why-nuclear-reactors-glow-electric-blue"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Commanded Touching the Ground Upon Waking",
+      "slug": "why-ancient-vedas-commanded-touching-earth-waking"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "concept",
+      "category": "learning_science",
+      "title": "The Feynman Technique: Learn Anything 10x Faster",
+      "slug": "feynman-technique"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why Train Wheels Are Shaped Like Cones to Prevent Deadly Derailments",
+      "slug": "why-train-wheels-are-conical-derailments"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Rama Crowned Vibhishana Before the Lanka War Began",
+      "slug": "why-rama-crowned-vibhishana-before-lanka-war"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why Apollo 11's Computer Threw a 1202 Overload Alarm 3 Minutes Before Landing",
+      "slug": "apollo-11-computer-overload-alarm-margaret-hamilton"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Arjuna Chose Unarmed Krishna Over Millions of Warriors",
+      "slug": "why-arjuna-chose-unarmed-krishna-narayani-sena"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "whatif",
+      "category": "space_physics",
+      "title": "What if the Moon Orbited Twice as Close to Earth?",
+      "slug": "what-if-moon-twice-as-close"
+    },
+    {
+      "date": "2026-11-19",
+      "track": "concept",
+      "category": "mental_models",
+      "title": "The Flywheel Effect: How Small Wins Compound Exponential Momentum",
+      "slug": "flywheel-effect"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Science Claimed Running a 4-Minute Mile Was Biologically Fatal",
+      "slug": "four-minute-mile-roger-bannister-barrier"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Commanded Fasting on Ekadashi",
+      "slug": "vedic-ekadashi-fasting-lunar-autophagy-science"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why Runaway Trains Killed Hundreds Until an Underdog Inverted the Brakes",
+      "slug": "westinghouse-air-brake-runaway-train"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Rama Spared an Unarmed Ravana on the First Day of War",
+      "slug": "ramayana-rama-spares-unarmed-ravana"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "whatif",
+      "category": "human_biology",
+      "title": "What if Humans Could Photosynthesize Like Plants?",
+      "slug": "what-if-humans-photosynthesize"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "concept",
+      "category": "cognitive_biases",
+      "title": "Survivorship Bias: Why Studying Winners Blindfolds You",
+      "slug": "survivorship-bias"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why You Can Never Truly Touch Any Object in the Universe",
+      "slug": "atomic-touch-illusion"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Lord Krishna Pressed His Foot on Arjuna's Chariot in Kurukshetra",
+      "slug": "krishna-foot-nagastra"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why Steam Locomotives Exploded Like Gunpowder Until One Tiny Plug Saved Thousands",
+      "slug": "steam-locomotive-boiler-fusible-plug"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Sacred Science of Forehead Tilak and Ajna Chakra in Ancient Vedic Tradition",
+      "slug": "vedic-tilak-ajna-chakra-science"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "whatif",
+      "category": "earth_geophysics",
+      "title": "What if Earth's Core Froze Solid?",
+      "slug": "what-if-earth-core-froze"
+    },
+    {
+      "date": "2026-11-21",
+      "track": "concept",
+      "category": "systems_thinking",
+      "title": "The Bottleneck Effect: Why Pushing Harder Breaks Your System",
+      "slug": "the-bottleneck-effect"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why Rocket Launches Need 300,000 Gallons of Water to Survive Their Own Sound",
+      "slug": "rocket-sound-suppression-water-deluge"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Bharata Placed Lord Rama's Paduka on the Ayodhya Throne for 14 Years",
+      "slug": "why-bharata-placed-ramas-paduka-on-ayodhya-throne"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Cricket's 90 MPH Reverse Swing Broke the Laws of Aerodynamics",
+      "slug": "pm-cricket-reverse-swing-aerodynamics"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Karna Refused Lord Krishna's Offer of the Hastinapur Throne",
+      "slug": "pm-karna-refuses-krishna-throne"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "whatif",
+      "category": "tech_society",
+      "title": "What if GPS Vanished Worldwide Tomorrow?",
+      "slug": "what-if-gps-vanishes"
+    },
+    {
+      "date": "2026-11-22",
+      "track": "concept",
+      "category": "decision_theory",
+      "title": "Chesterton's Fence: Never Destroy What You Don't Understand",
+      "slug": "chestertons-fence"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "curiosity",
+      "category": "history",
+      "title": "Why a Telegraph Operator Sacrificed His Life to Stop a Rushing Train in 1917",
+      "slug": "vince-coleman-halifax-explosion-train"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Why Ancient Vedas Commanded Eating With the Sun: Sacred Jatharagni Science",
+      "slug": "vedic-jatharagni-circadian-eating-science"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "curiosity",
+      "category": "science",
+      "title": "Why a Slipping Screwdriver Triggered the Lethal Blue Flash of the Demon Core",
+      "slug": "demon-core-screwdriver-slip-criticality"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Rama Performed the Final Rites of Jatayu as His Own Father",
+      "slug": "rama-jatayu-antim-sanskar-supreme-devotion"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "whatif",
+      "category": "time_quantum",
+      "title": "What if You Could Pause Time for 10 Seconds?",
+      "slug": "what-if-pause-time"
+    },
+    {
+      "date": "2026-11-23",
+      "track": "concept",
+      "category": "economics_strategy",
+      "title": "The Sunk Cost Fallacy: Why Walking Away Is Your Greatest Asset",
+      "slug": "sunk-cost-fallacy"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why a 42 MPH Breeze Twisted a 2,800-Foot Steel Bridge Like a Ribbon",
+      "slug": "tacoma-narrows-flutter"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Lord Krishna Created an Artificial Sunset to Save Arjuna in Kurukshetra",
+      "slug": "krishna-arjuna-jayadratha-sunset"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why a False Satellite Glitch Almost Triggered World War 3 in 1983",
+      "slug": "pm-1983-false-nuclear-alarm-petrov"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "Sacred Science of Eating in Sukhasana: Ancient Vedic Wisdom Revealed",
+      "slug": "pm-vedic-eating-sukhasana-science"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "whatif",
+      "category": "extreme_engineering",
+      "title": "What if Humanity Built a 36,000-Kilometer Space Elevator?",
+      "slug": "what-if-space-elevator"
+    },
+    {
+      "date": "2026-11-24",
+      "track": "concept",
+      "category": "mental_models",
+      "title": "Second-Order Thinking: Why Smart People Make Disastrous Decisions",
+      "slug": "second-order-thinking"
+    },
+    {
+      "date": "2026-11-25",
+      "track": "curiosity",
+      "category": "sports",
+      "title": "Why Making the 2010 World Cup Football Too Smooth Caused Aerodynamic Chaos",
+      "slug": "am-jabulani-drag-crisis-chaos"
+    },
+    {
+      "date": "2026-11-25",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Lord Hanuman Forgot His Infinite Powers Until Jambavan Awakened Him",
+      "slug": "am-hanuman-forgotten-powers-jambavan"
+    },
+    {
+      "date": "2026-11-25",
+      "track": "curiosity",
+      "category": "history",
+      "title": "How 2,000 Volts of Pure Ego Destroyed the First Transatlantic Cable",
+      "slug": "pm-1858-transatlantic-cable-2000-volts"
+    },
+    {
+      "date": "2026-11-25",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Karna Tore Off His Invincible Golden Armor Even Knowing Indra's Trap",
+      "slug": "pm-karna-kavach-kundal-daanveer"
+    },
+    {
+      "date": "2026-11-26",
+      "track": "curiosity",
+      "category": "science",
+      "title": "How Trying to Measure Earth's Age Exposed a Global Lead Poisoning Secret",
+      "slug": "am-clair-patterson-lead-earth-age"
+    },
+    {
+      "date": "2026-11-26",
+      "track": "mythology",
+      "category": "Vedas",
+      "title": "How Ancient Vedas Preserved 10,000 Verses for 3,000 Years Without Writing a Word",
+      "slug": "am-vedic-ghanapatha-error-correction"
+    },
+    {
+      "date": "2026-11-26",
+      "track": "concept",
+      "category": "cognitive_biases",
+      "title": "Confirmation Bias: Why Your Brain Hides the Truth",
+      "slug": "confirmation-bias"
+    },
+    {
+      "date": "2026-11-26",
+      "track": "whatif",
+      "category": "space_physics",
+      "title": "What if the Sun Turned Into a Black Hole?",
+      "slug": "what-if-sun-black-hole"
+    },
+    {
+      "date": "2026-11-27",
+      "track": "curiosity",
+      "category": "engineering",
+      "title": "Why Elisha Otis Cut His Own Elevator Rope in Front of a Terrified Crowd",
+      "slug": "elisha-otis-safety-elevator-brake"
+    },
+    {
+      "date": "2026-11-27",
+      "track": "mythology",
+      "category": "Ramayana",
+      "title": "Why Kumbhakarna Told Ravana the Brutal Truth Yet Chose to Die for Him",
+      "slug": "kumbhakarna-dharma-loyalty-dilemma-ramayana"
+    },
+    {
+      "date": "2026-11-27",
+      "track": "curiosity",
+      "category": "technology",
+      "title": "Why a 64-Bit Number Blew Up a 370 Million Dollar Rocket in 37 Seconds",
+      "slug": "pm-ariane-5-integer-overflow-crash"
+    },
+    {
+      "date": "2026-11-27",
+      "track": "mythology",
+      "category": "Mahabharata",
+      "title": "Why Yudhishthira Chose Half-Brother Nakula Over Arjuna and Bhima to Live",
+      "slug": "pm-yaksha-prashna-yudhishthira-nakula-dharma"
+    }
+  ]
+}

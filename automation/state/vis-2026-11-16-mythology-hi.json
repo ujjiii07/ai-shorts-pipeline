@@ -1,0 +1,82 @@
+{
+  "round": 1,
+  "mp4Sha256": "f3df03f6b7efe141ba4db98f621c0b7363e25178ef1fb91cda0d30c2d57e3b64",
+  "propsSha256": "20f7defd0755f531bc2ba2d3bb7d68d8ed55c39653e79f94293d72196581567b",
+  "episodeSha256": "ba563024613e4827271f67c03485a0055f012f9aee657772d6e97476e3a7d21a",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/bow-twang.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited all 3 SFX cues in props.json; only approved battlefield cues (bow-twang, ding, whoosh) are present. Zero shankh or conch audio detected."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-16/morning/mythology-hi-am-rama-lakshmana-ravana-wisdom-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Golden glowing dawn sun disc over Lanka battlefield ridges with Lord Rama and Lakshmana in traditional saffron angavastram.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Pulsing divine bow stand at right, battlefield war chariot silhouette, and crimson dusk sun.",
+      "characterFraming": "Warrior prince Lakshmana framed cleanly at bottom center with gold sash and grounded shadow.",
+      "captionLegibility": "Lanka battlefield hook captions are razor sharp with active yellow word tracking.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-shiksha-adesh",
+      "visiblePropsObserved": "Centered divine bow stand against atmospheric crimson sunset and rolling battlefield hills.",
+      "characterFraming": "Serene Lord Rama speaking on right facing respectful Lakshmana on left with clear separation.",
+      "captionLegibility": "Vedic knowledge narration captions are clearly readable with crisp stroke and contrast.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-ahankar-bhool",
+      "visiblePropsObserved": "Golden palace throne prop and radiating concentric celestial aura rings centered on horizon.",
+      "characterFraming": "Contemplative Lakshmana at left gesturing toward demon king Ravana on right with safe margins.",
+      "captionLegibility": "Humility lesson narration displayed cleanly above bottom edge with bold yellow highlights.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-charan-sparsh",
+      "visiblePropsObserved": "Pulsing Vedic manuscript prop in center with arching divine golden arrows in sky.",
+      "characterFraming": "Reverent learner Lakshmana and dying king Ravana framed in respectful shishya dynamic.",
+      "captionLegibility": "Three great lessons narration captions are highly legible and perfectly timed.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-teen-sabak",
+      "visiblePropsObserved": "Pulsing Vedic manuscript prop and Rajdharma Gyan story banner against dusky battlefield sky.",
+      "characterFraming": "Ravana sharing final wisdom to Lakshmana with clear character boundaries and zero clipping.",
+      "captionLegibility": "Strategic rules of life captions rendered with bold font and yellow highlighted keywords.",
+      "defects": []
+    },
+    {
+      "beatIndex": 6,
+      "beatId": "beat-06-maryada-seekh",
+      "visiblePropsObserved": "Golden palace throne at right and pulsing divine bow stand at left under radiant sunset disc.",
+      "characterFraming": "Lord Rama framed elegantly on left and right in divine teacher posture with clear headroom.",
+      "captionLegibility": "Concluding moral takeaway and Comment kijiye! CTA are clearly readable in safe zone.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Outstanding Vedic mythology reel render with majestic battlefield dusk aesthetics, respectful character framing, and verified zero shankh audio."
+}

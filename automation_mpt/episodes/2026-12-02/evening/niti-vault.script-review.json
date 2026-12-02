@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "approvedAt": "2026-12-02T21:06:27.554577+05:30",
+  "approvedManifestSha256": "b7dfdba50ed30ef8e53c6ac130b92c9cc2626a5202eb73db7453730f9636cfe5",
+  "draftV1Sha256": "9396c8b934a014ddf1327bb444efacb16447866d4fba28f75ee395e9ce3f30c6",
+  "reviewerModel": "qwen3.5:9b-local",
+  "roundsCompleted": 2,
+  "scores": {
+    "script": 9,
+    "screenplay": 9,
+    "bgm": 9,
+    "pacing": 9,
+    "visualModeFit": 9
+  },
+  "addressedPriorIssues": [
+    "Sharpened the opening hook to immediately contrast Kuber's wealth with the Amrit poison concept for instant curiosity",
+    "Condensed the middle section to remove redundant mythological backstory and focus strictly on the 'trap' mechanism"
+  ],
+  "summary": "The script effectively blends mythological intrigue with a modern 'trap' narrative, but benefits from a tighter opening and faster delivery of the central paradox."
+}

@@ -1,0 +1,3601 @@
+{
+  "clips": [],
+  "submissions": [
+    {
+      "timestamp": "2026-11-15T00:21:15.000Z",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_dmz_sample_reel.mp4",
+      "instagram": {
+        "mediaId": "18139325620634550",
+        "permalink": "https://www.instagram.com/reel/DfvesUaCKxa/",
+        "shortcode": "DfvesUaCKxa"
+      },
+      "contentRewards": {
+        "submissionId": "b7b1320b-430b-4c05-89bf-6641fd58e2ff",
+        "reviewStatus": "tracking",
+        "rateCents": "150"
+      }
+    },
+    {
+      "timestamp": "2026-11-15T00:32:38.522754+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_dmz_clip_2.mp4",
+      "instagram": {
+        "mediaId": "18106512452365865",
+        "permalink": "https://www.instagram.com/reel/DfvgHFSiGbf/",
+        "shortcode": "DfvgHFSiGbf"
+      },
+      "contentRewards": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a1cefc3b-4533-438f-8e70-a7299550f1cf",
+            "campaignName": "Call of Duty - MW4 DMZ Intel Briefing Clipping",
+            "cpmTerms": {
+              "maxPayoutCents": "120000",
+              "minPayoutCents": "450",
+              "overridden": false,
+              "rateCents": "150",
+              "viewsAtCap": "800000",
+              "viewsToMinimum": "3000",
+              "creatorMaxReached": false,
+              "recurringOpen": true
+            },
+            "createdAt": "2026-11-15T00:33:35.000Z",
+            "flagged": false,
+            "id": "719f4f4b-7dd4-4207-8e11-229c85fcc810",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "a581a2a2-b79c-5f3c-b374-bab179ed49dc",
+            "referenceId": "deb812b0-6b0b-4bd0-a7f6-af92b6a7a71e",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-15T00:33:35.000Z",
+              "durationSeconds": 22,
+              "id": "1c516ab0-7c73-475d-8cfe-7852a06ae3a0",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DfvgHFSiGbf",
+              "postUrl": "https://www.instagram.com/reel/DfvgHFSiGbf/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/905599396_1684442426535638_534738577816296261_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDU4MTQxNTcyNDIxMzk4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=LjBFg4Aexe8Q7kNvwGxoS_J&_nc_oc=AdpBtLxLvAJaJ-vFVq7eh_p7aNGcic3VT8s_xX5bNqvkUeYRjnz4yaIBxu1o1gD0A1s&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=gyOxGrI6MglSnBKBvfSScQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRvf-DLX3OyWBsreKL6YT7HlDjDAqQv3KBRTMHI5Wh21g&oe=6AFED4F3",
+              "title": "#Ad\nCall of Duty: MW4 DMZ Rogue Operators spotted in Bunker X-01! @callofduty\nDMZ gets free access for a limited time. Gear up and squad up.\n\n#callofduty #mw4 #codcommunity #warzone #dmz #gaming #ps5gaming #xboxseriesx #pcgaming",
+              "updatedAt": "2026-11-15T00:33:35.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-15T00:33:35.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "ZDeF9W5940c",
+        "videoUrl": "https://youtube.com/shorts/ZDeF9W5940c"
+      }
+    },
+    {
+      "timestamp": "2026-11-15T13:06:51.808090+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_warzone_s1_clip_1.mp4",
+      "instagram": {
+        "mediaId": "18120002072172513",
+        "permalink": "https://www.instagram.com/reel/Dfw2ca3jheV/",
+        "shortcode": "Dfw2ca3jheV"
+      },
+      "contentRewards": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "db285bc6-9a06-43ff-ae4b-4b5ebf149b8b",
+            "campaignName": "Call of Duty - Warzone Season 1 Clipping",
+            "cpmTerms": {
+              "maxPayoutCents": "100000",
+              "minPayoutCents": "400",
+              "overridden": false,
+              "rateCents": "150",
+              "viewsAtCap": "666667",
+              "viewsToMinimum": "2667",
+              "creatorMaxReached": false,
+              "recurringOpen": true
+            },
+            "createdAt": "2026-11-15T13:07:45.000Z",
+            "flagged": false,
+            "id": "04c49dc6-c8aa-4a7f-9012-61c9e8ee936b",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "a581a2a2-b79c-5f3c-b374-bab179ed49dc",
+            "referenceId": "99104fee-6511-4c88-b274-0c4526fd53a6",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-15T13:07:45.000Z",
+              "durationSeconds": 22,
+              "id": "e68ef13b-a329-427e-9d01-2cccde8c0bf6",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Dfw2ca3jheV",
+              "postUrl": "https://www.instagram.com/reel/Dfw2ca3jheV/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-xxc1-1.cdninstagram.com/v/t51.71878-15/909651584_1146247898363960_475295572126605756_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDk2MTExNDAwMjg4ODU5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=2dNaJc93_qMQ7kNvwEfKBE7&_nc_oc=AdpUS8y2Esee6P8T8RyrpLsY_0Q4Jgv1mlInZbuUbSGQ8QByT5qfvJj1b1KbS3kM8vM1NfkLZNiTDslL7b_c1FkI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=oRs5QgIUmQZ0pZUr5agqJw&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQSqsNZYqRVVIeCyjXvHUMH0BbrtHKRMf-oCYZLnaIgY4A&oe=6AFF95BA",
+              "title": "#Ad\nSeason 1 out now! Deploy to Hajin and Zodiac with all-new combat gear in Warzone. @callofduty\n\n\ud83c\udfb5 Agust D (Suga from BTS) - \u201cHaegeum\u201d\n#callofduty #warzone #codwarzone #gaming #ps5gaming #xbox #pcgaming #gamer",
+              "updatedAt": "2026-11-15T13:07:45.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-15T13:07:45.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "youtube": {
+        "status": "skipped_not_in_campaign"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_warzone_s1_clip_1.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\subtitles_wz_s1_clip_1.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-16T00:03:23.183800+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_dmz_clip_3.mp4",
+      "instagram": {
+        "mediaId": "17894019000454624",
+        "permalink": "https://www.instagram.com/reel/DfyBjbCDBud/",
+        "shortcode": "DfyBjbCDBud"
+      },
+      "contentRewards": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a1cefc3b-4533-438f-8e70-a7299550f1cf",
+            "campaignName": "Call of Duty - MW4 DMZ Intel Briefing Clipping",
+            "cpmTerms": {
+              "maxPayoutCents": "120000",
+              "minPayoutCents": "450",
+              "overridden": false,
+              "rateCents": "150",
+              "viewsAtCap": "800000",
+              "viewsToMinimum": "3000",
+              "creatorMaxReached": false,
+              "recurringOpen": true
+            },
+            "createdAt": "2026-11-16T00:04:09.000Z",
+            "flagged": false,
+            "id": "405373f5-84c8-40c9-b554-71b2ccd2882c",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "a581a2a2-b79c-5f3c-b374-bab179ed49dc",
+            "referenceId": "40d7f500-6167-422a-8958-19f40f41f2f3",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-16T00:04:09.000Z",
+              "durationSeconds": 17,
+              "id": "7c51c3b0-fbd9-48bf-a12d-b2fdaef1549e",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DfyBjbCDBud",
+              "postUrl": "https://www.instagram.com/reel/DfyBjbCDBud/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lax3-1.cdninstagram.com/v/t51.71878-15/907794521_1697648025259497_6731636036235794918_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTI5MTQ0ODcwMzU4OTI3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=NGSfILSFA0sQ7kNvwFoLY7m&_nc_oc=Ado9kh-enigBEtdFDC2awr3sY9DRLXNcpRzTaJNK7RUpJwreq7NeMxZ2olLYYYY_E68&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=xbBDwg3HuPnw7QFEtIGzKQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQReIXVmw53EuZMXQfDsKYDldxH8cntKAhxT8JeQ1c2kJw&oe=6B00304B",
+              "title": "#Ad\nMW4 DMZ Primary Objective: Secure the Vault! @callofduty\nDMZ gets free access for a limited time. How much are you willing to risk?\n\n#callofduty #mw4 #warzone #coddmz #gaming #ps5 #xbox #pcgaming #gamer",
+              "updatedAt": "2026-11-16T00:04:09.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-16T00:04:09.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "youtube": {
+        "status": "skipped_not_in_campaign"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_dmz_clip_3.mp4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-18T13:01:30.600723+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_mw4_intense_combat.mp4",
+      "instagram": {
+        "mediaId": "18154952218531376",
+        "permalink": "https://www.instagram.com/reel/Df4kphAggz3/",
+        "shortcode": "Df4kphAggz3"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1163635812782745",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122095799961559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "VpoIGy60LIo",
+        "videoUrl": "https://youtube.com/shorts/VpoIGy60LIo"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_mw4_intense_combat.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\cod_mw4_intense_combat.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-19T00:06:12.443138+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_01.mp4",
+      "instagram": {
+        "mediaId": "18109371518525635",
+        "permalink": "https://www.instagram.com/reel/Df5wQr7lpje/",
+        "shortcode": "Df5wQr7lpje"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T00:07:03.000Z",
+            "flagged": false,
+            "id": "5499100e-32d9-414d-b9e3-dc5f6534fc56",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "638946d8-e582-43e8-8ed9-4e0e81b5897d",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-19T00:07:03.000Z",
+              "durationSeconds": 28,
+              "id": "85819a69-5e41-4c5a-b0f4-454bd1a33bc0",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df5wQr7lpje",
+              "postUrl": "https://www.instagram.com/reel/Df5wQr7lpje/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lax3-1.cdninstagram.com/v/t51.71878-15/912061043_911884001917736_2809629986582579236_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzQ2NzE5NDIwMTc3NDMwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=kwwC_XCprJQQ7kNvwHRcq24&_nc_oc=AdqF0WmXR8GV1lPjORqgl4rJ8tzJg48WEho0VWRvmW2BQleqdgRO-oPp2Qea26HdpXg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=OwWo7RC665UDz92Q7_58_w&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRT8Qmr92gzVmN9-F_HxpPdDIzmY102jISngzGgqINVNA&oe=6B04244E",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-19T00:07:03.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T00:07:03.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1172711038446114",
+        "postUrl": "https://www.facebook.com/reel/1172711038446114",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096084451559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "kslWanbKfqM",
+        "videoUrl": "https://youtube.com/shorts/kslWanbKfqM"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T00:07:36.000Z",
+            "flagged": false,
+            "id": "f0a637e0-fa4d-4c97-98c3-cd8bf2762294",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "63eb61a3-3936-4fcf-817b-795b3fde65ef",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-19T00:07:36.000Z",
+              "id": "5830008c-7b7f-4c16-899a-4a3b0e95a6c6",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "kslWanbKfqM",
+              "postUrl": "https://www.youtube.com/watch?v=kslWanbKfqM",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://img.youtube.com/vi/kslWanbKfqM/maxresdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-19T00:07:36.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=kslWanbKfqM",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T00:07:36.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_01.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_01.ass",
+          "C:\\Files\\Python automation\\Videos\\scratch\\raw_kai_intro.mp4",
+          "C:\\Files\\Python automation\\Videos\\scratch\\raw_lacy_gta6.mp4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-19T05:02:22.494208+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_gta6_marathon_clip_01.mp4",
+      "instagram": {
+        "mediaId": "18227053459341273",
+        "permalink": "https://www.instagram.com/reel/Df6SJsKkamH/",
+        "shortcode": "Df6SJsKkamH"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-19T05:03:23.000Z",
+            "flagged": false,
+            "id": "9718e4c9-7108-4120-a3f4-5070fb95474d",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "c9330485-521e-47f2-a756-63ab45e58797",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-19T05:03:23.000Z",
+              "durationSeconds": 26,
+              "id": "4a72c81e-e4db-4481-9422-5a09b141e9ac",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df6SJsKkamH",
+              "postUrl": "https://www.instagram.com/reel/Df6SJsKkamH/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-dfw6-2.cdninstagram.com/v/t51.71878-15/917316479_1166412879662372_8581907634702046828_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzYxNjI0Njk5ODE0OTUxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=3OysFxRM9VsQ7kNvwEdGO33&_nc_oc=Adrz3ISOeRP-u739GGq-DTsXPld6KgUlQU8ZcIvyOYpmlBB6_KSyZyRw0otZgI2BcPY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-dfw6-2.cdninstagram.com&_nc_gid=FB3HtQCAeefACQVUbp0tOQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRA0hvojkzg_qr4eXJCl7dsHxRHlDzjc7fh2T1WSeq_Tg&oe=6B045167",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-19T05:03:23.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T05:03:23.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1773989347038568",
+        "postUrl": "https://www.facebook.com/reel/1773989347038568",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096215875559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "Ea5whsihwHM",
+        "videoUrl": "https://youtube.com/shorts/Ea5whsihwHM"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-19T05:03:49.000Z",
+            "flagged": false,
+            "id": "9e1e84f0-81ad-4c4c-90e5-42a3bbb870db",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "9037eaf8-4ebe-46f0-a493-6ec3b2c6ec32",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-19T05:03:49.000Z",
+              "durationSeconds": 27,
+              "id": "c5b70ca1-52cc-4699-8284-670206fae227",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "Ea5whsihwHM",
+              "postUrl": "https://www.youtube.com/watch?v=Ea5whsihwHM",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Ea5whsihwHM/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-19T05:03:49.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=Ea5whsihwHM",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T05:03:49.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_gta6_marathon_clip_01.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_gta6_marathon_clip_01.ass",
+          "C:\\Files\\Python automation\\Videos\\scratch\\raw_clip_5090.mp4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-19T09:05:45.888822+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_02.mp4",
+      "instagram": {
+        "mediaId": "17928688104204028",
+        "permalink": "https://www.instagram.com/reel/Df6uAUlF-ww/",
+        "shortcode": "Df6uAUlF-ww"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T09:06:29.000Z",
+            "flagged": false,
+            "id": "ffc9ad96-7f47-45c6-a6f1-817856c911f4",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "30378ce7-707d-47f4-ad66-2bacc25d7db1",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-19T09:06:29.000Z",
+              "durationSeconds": 25,
+              "id": "08e96d4a-5fa1-440d-b8cb-b290a8586e73",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df6uAUlF-ww",
+              "postUrl": "https://www.instagram.com/reel/Df6uAUlF-ww/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://instagram.fsac1-1.fna.fbcdn.net/v/t51.71878-15/907797693_1430423092134375_1021116221987846480_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzczODc0ODUwMDM3MjUyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=BwlCHCiwQ5gQ7kNvwGDMjmc&_nc_oc=AdoL16grE_hScKLqcfjPukedCXHuXK50UcS1Da-7tGux5hhilmQ6qMtZkFeoFZCGZb1MgIywFoURNqkrY5r2K017&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fsac1-1.fna&_nc_gid=HgClQsifVdW6rU1laBg_-A&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQSlxe1E21cAvYOy2QMIWkADFLKwbxDZQpmCMjnYJn-zOQ&oe=6B0476A8",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-19T09:06:29.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T09:06:29.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1503844354981088",
+        "postUrl": "https://www.facebook.com/reel/1503844354981088",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096335233559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "S_ycrvTZmao",
+        "videoUrl": "https://youtube.com/shorts/S_ycrvTZmao"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T09:06:55.000Z",
+            "flagged": false,
+            "id": "0e9a579d-4792-4208-a54b-8ef6de5fbf7d",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "a8e788a1-bd20-4376-bd83-e15a418f8f37",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-19T09:06:55.000Z",
+              "durationSeconds": 25,
+              "id": "87f7dcd8-79e6-4c84-b061-f696550c418f",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "S_ycrvTZmao",
+              "postUrl": "https://www.youtube.com/watch?v=S_ycrvTZmao",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/S_ycrvTZmao/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-19T09:06:55.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=S_ycrvTZmao",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T09:06:55.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_02.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_reaction_02.ass",
+          "C:\\Files\\Python automation\\Videos\\scratch\\raw_kai_02.mp4"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-19T13:02:38.510117+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_iguana_wildlife_reaction.mp4",
+      "instagram": {
+        "mediaId": "18119043869126656",
+        "permalink": "https://www.instagram.com/reel/Df7JHYpjEoV/",
+        "shortcode": "Df7JHYpjEoV"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T13:03:24.000Z",
+            "flagged": false,
+            "id": "307c4dda-6cfa-42d4-a1a4-bacb19ec866b",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "d9380d41-de29-4d7b-b46d-1eb300a5295d",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-19T13:03:24.000Z",
+              "durationSeconds": 35,
+              "id": "471b55a8-1a5d-46c0-870a-3526b3cafbe7",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df7JHYpjEoV",
+              "postUrl": "https://www.instagram.com/reel/Df7JHYpjEoV/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lax3-1.cdninstagram.com/v/t51.71878-15/914805116_29683837884547024_3620158100532247681_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzg1Nzk4MTE2MjIxMTg2MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=2eXVxoPJBAgQ7kNvwH826sJ&_nc_oc=Ado6q9sMOD0AKTWTwPKp2JO4g5tpig5nOsJMoHvhfZQRu9IWkc79tEA5RnKMaAKZeaY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=gJgIUfeiJN1BGFuxU1XPYQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQSG7CafWYLq0Cd0RsFRqOisPyNDCHAvAJCSRFj0qnaJQw&oe=6B04B57D",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-19T13:03:24.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T13:03:24.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1859927801679695",
+        "postUrl": "https://www.facebook.com/reel/1859927801679695",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096481567559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "Q-5wWJ_vA98",
+        "videoUrl": "https://youtube.com/shorts/Q-5wWJ_vA98"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T13:03:57.000Z",
+            "flagged": false,
+            "id": "1dc83438-c87c-420f-8ff0-4205e7443eb4",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "730be276-1b8f-4d61-aac0-b8d199e5797b",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-19T13:03:57.000Z",
+              "durationSeconds": 0,
+              "id": "4d28cc59-15b4-480c-b744-3c579aa2e376",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "Q-5wWJ_vA98",
+              "postUrl": "https://www.youtube.com/watch?v=Q-5wWJ_vA98",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Q-5wWJ_vA98/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-19T13:03:57.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=Q-5wWJ_vA98",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T13:03:57.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_iguana_wildlife_reaction.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_iguana_wildlife_reaction.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-19T17:02:17.604222+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_instagram_reference_matched.mp4",
+      "instagram": {
+        "mediaId": "18143769514658638",
+        "permalink": "https://www.instagram.com/reel/Df7kivIjt-6/",
+        "shortcode": "Df7kivIjt-6"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T17:03:07.000Z",
+            "flagged": false,
+            "id": "869c7a1f-99de-4c0d-83db-417e9d6fb3b3",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "8cdd2729-0399-4c0e-8dce-4c2154192e97",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-19T17:03:07.000Z",
+              "durationSeconds": 30,
+              "id": "65d13479-a7cf-448c-acb1-cd53cacb7c2e",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df7kivIjt-6",
+              "postUrl": "https://www.instagram.com/reel/Df7kivIjt-6/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/917342344_1813960366552890_4649782882437249100_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzk3ODYwNzk4NjQ2Njc0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=2F3wQilMCLAQ7kNvwFY19MA&_nc_oc=AdqjpSTNBhbgjXU_zNDulj1wZvcA7HqQM08FjdPIK7dGY19NIjbsPhUuOKkR62b801whJecCKglbN5ay7eeGRGrS&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=ek1579CoBw38ID_noSNMHg&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRaiIwqnWmQlqXsmg-NDYqeTXPozPgtujjwSY5lFn93ww&oe=6B04E605",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-19T17:03:07.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T17:03:07.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1466843092302022",
+        "postUrl": "https://www.facebook.com/reel/1466843092302022",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096616675559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "vYkf3-FG3jY",
+        "videoUrl": "https://youtube.com/shorts/vYkf3-FG3jY"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-19T17:03:38.000Z",
+            "flagged": false,
+            "id": "b8b9dba6-3063-4928-9348-0adb5e1d6217",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "18a4f37a-39a7-43d3-b36d-ffba2949d32f",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-19T17:03:38.000Z",
+              "durationSeconds": 0,
+              "id": "00a52f69-f1a6-479c-92b8-4ff0b0453581",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "vYkf3-FG3jY",
+              "postUrl": "https://www.youtube.com/watch?v=vYkf3-FG3jY",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/vYkf3-FG3jY/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-19T17:03:38.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=vYkf3-FG3jY",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-19T17:03:38.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_instagram_reference_matched.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_gta6_instagram_reference_matched.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-20T00:18:38.217650+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795133827.mp4",
+      "creator": "ishowspeed",
+      "instagram": {
+        "mediaId": "18343163899273468",
+        "permalink": "https://www.instagram.com/reel/Df8WeyVESqf/",
+        "shortcode": "Df8WeyVESqf"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1870743527451617",
+        "postUrl": "https://www.facebook.com/reel/1870743527451617",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096844471559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "Pg6RcQ4iqHU",
+        "videoUrl": "https://youtube.com/shorts/Pg6RcQ4iqHU"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795133827.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795133827.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-20T05:18:07.027196+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795151766.mp4",
+      "creator": "Ishowspeed",
+      "instagram": {
+        "mediaId": "18510371629102381",
+        "permalink": "https://www.instagram.com/reel/Df84wNVDePi/",
+        "shortcode": "Df84wNVDePi"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "4529313870651891",
+        "postUrl": "https://www.facebook.com/reel/4529313870651891",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122096970273559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "9QivP_5IHp0",
+        "videoUrl": "https://youtube.com/shorts/9QivP_5IHp0"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795151766.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795151766.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-20T09:09:35.902897+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795165700.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18223278781352428",
+        "permalink": "https://www.instagram.com/reel/Df9TPLLFn_5/",
+        "shortcode": "Df9TPLLFn_5"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1198534115839638",
+        "postUrl": "https://www.facebook.com/reel/1198534115839638",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097112197559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "IapZ2zlM-Pc",
+        "videoUrl": "https://youtube.com/shorts/IapZ2zlM-Pc"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795165700.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795165700.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-20T14:00:37.896422+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795183159.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18038190116899287",
+        "permalink": "https://www.instagram.com/reel/Df90jYeDreo/",
+        "shortcode": "Df90jYeDreo"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.check: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\", name=\"Submit clip\").locator(\"input[type='checkbox']\").first\n    - locator resolved to <input class=\"sr-only\" type=\"checkbox\"/>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span aria-hidden=\"true\" class=\"grid size-[22px] shrink-0 place-items-center rounded-[7px] border-[1.5px] transition-colors duration-150 border-black/20 dark:border-white/25\"></span> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <span aria-hidden=\"true\" class=\"grid size-[22px] shrink-0 place-items-center rounded-[7px] border-[1.5px] transition-colors duration-150 border-black/20 dark:border-white/25\"></span> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    57 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <span aria-hidden=\"true\" class=\"grid size-[22px] shrink-0 place-items-center rounded-[7px] border-[1.5px] transition-colors duration-150 border-black/20 dark:border-white/25\"></span> intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1168321632443339",
+        "postUrl": "https://www.facebook.com/reel/1168321632443339",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097273987559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "NdeJEwa8pOk",
+        "videoUrl": "https://youtube.com/shorts/NdeJEwa8pOk"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-20T14:02:41.000Z",
+            "flagged": false,
+            "id": "d085100d-fe8f-4c7f-b569-f2e574131486",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "abd7b9f5-06b0-403e-ab00-610bf05e0b66",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-20T14:02:41.000Z",
+              "durationSeconds": 0,
+              "id": "a3089091-8a6e-41fe-ab18-227361faabe1",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "NdeJEwa8pOk",
+              "postUrl": "https://www.youtube.com/watch?v=NdeJEwa8pOk",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/NdeJEwa8pOk/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-20T14:02:41.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=NdeJEwa8pOk",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-20T14:02:41.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795183159.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795183159.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-20T17:07:55.168593+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795194419.mp4",
+      "creator": "Valorant",
+      "instagram": {
+        "mediaId": "18162245803506905",
+        "permalink": "https://www.instagram.com/reel/Df-J-eFDosm/",
+        "shortcode": "Df-J-eFDosm"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1144596498302528",
+        "postUrl": "https://www.facebook.com/reel/1144596498302528",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097372711559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "I_BKP3_2S1I",
+        "videoUrl": "https://youtube.com/shorts/I_BKP3_2S1I"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795194419.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795194419.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-21T00:05:02.026910+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795219477.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18105762761566924",
+        "permalink": "https://www.instagram.com/reel/Df-5t3xjFCv/",
+        "shortcode": "Df-5t3xjFCv"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1099240733075812",
+        "postUrl": "https://www.facebook.com/reel/1099240733075812",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097539067559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "qejbxhJ1DeU",
+        "videoUrl": "https://youtube.com/shorts/qejbxhJ1DeU"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795219477.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795219477.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-21T05:09:11.741827+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795237725.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18160559392576915",
+        "permalink": "https://www.instagram.com/reel/Df_chZ6EeTd/",
+        "shortcode": "Df_chZ6EeTd"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T05:09:56.000Z",
+            "flagged": false,
+            "id": "d2e9d742-9f43-4a02-a887-4bae6ef904d2",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "e7dd6ae8-9e1c-4733-b242-e8b10fb697a6",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-21T05:09:56.000Z",
+              "durationSeconds": 29,
+              "id": "2da33b7e-9f36-4e06-ae5a-6cc40248cbc8",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df_chZ6EeTd",
+              "postUrl": "https://www.instagram.com/reel/Df_chZ6EeTd/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/921303888_2379474089494146_4821763561153722924_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTA2OTIzMjAxMDA5Mzc4OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=GqnZD5zGvkUQ7kNvwFQi0ik&_nc_oc=AdqxnLpdU8C2dM9RJV7S0IUt38Q6XECQXIQfbXWEEa24WV_KHHzz2d4scPSM44RF2a8Nz1MA1eHmHF_v_hFxf3th&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=F8XEiaAIx8CG1_UF6ceh9A&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQSPnAey83uq_ubQPKJLg64mQTLQxHozyaj38-HsDSKjMA&oe=6B06F218",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-21T05:09:56.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T05:09:56.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1120085874119164",
+        "postUrl": "https://www.facebook.com/reel/1120085874119164",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097638901559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "JL9X4M0Qgqw",
+        "videoUrl": "https://youtube.com/shorts/JL9X4M0Qgqw"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T05:10:26.000Z",
+            "flagged": false,
+            "id": "c27d0cb6-102c-4b04-8960-11dd21a225af",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "84bb3089-bc9e-49cc-b519-a6931464bbcd",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-21T05:10:26.000Z",
+              "durationSeconds": 0,
+              "id": "98b19dd0-1a8f-4bce-a377-b4f566ca7a62",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "JL9X4M0Qgqw",
+              "postUrl": "https://www.youtube.com/watch?v=JL9X4M0Qgqw",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/JL9X4M0Qgqw/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-21T05:10:26.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=JL9X4M0Qgqw",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T05:10:26.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795237725.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795237725.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-21T09:11:19.158375+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795252258.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18197819536396645",
+        "permalink": "https://www.instagram.com/reel/Df_4Oi6IVqP/",
+        "shortcode": "Df_4Oi6IVqP"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T09:12:05.000Z",
+            "flagged": false,
+            "id": "c23c0004-23ca-4feb-8f53-79d79e4657a3",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "ee150acd-4365-4fe9-9702-8c1f022e1d49",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-21T09:12:05.000Z",
+              "durationSeconds": 29,
+              "id": "13e9b255-351d-4263-9a53-a52338fa95ed",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "Df_4Oi6IVqP",
+              "postUrl": "https://www.instagram.com/reel/Df_4Oi6IVqP/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/921754027_1032979913166163_3526512443653563348_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTE5MTA4MTMwNzAzNjMwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=UNJMUS7822sQ7kNvwHxKapu&_nc_oc=Ado79awm5oMaOMFDEId1BZn_QAHichbtFi0sUu5YnBwqRzuZ4cq-gnJcb7qhbOfKBwY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=EJ1t5uTLsKRQw3p7jP8jcg&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQSAJZBqiorKOb3rND7CdGzBpMLXs4qMhsGE1baXr3-GSA&oe=6B072D56",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-21T09:12:05.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T09:12:05.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1547249220576252",
+        "postUrl": "https://www.facebook.com/reel/1547249220576252",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097740475559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "ZMTix6QIzIw",
+        "videoUrl": "https://youtube.com/shorts/ZMTix6QIzIw"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T09:12:33.000Z",
+            "flagged": false,
+            "id": "b81ae0cc-9a03-450a-92a2-3a2ceb709ba0",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "76131731-8d38-4ac7-ac2b-2dab95f829a5",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-21T09:12:33.000Z",
+              "id": "022149b8-1f17-4324-82ff-9d3dc4c71dd0",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "ZMTix6QIzIw",
+              "postUrl": "https://www.youtube.com/watch?v=ZMTix6QIzIw",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://img.youtube.com/vi/ZMTix6QIzIw/maxresdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-21T09:12:33.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=ZMTix6QIzIw",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T09:12:33.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795252258.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795252258.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-21T13:03:24.383278+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795266185.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18108122237373730",
+        "permalink": "https://www.instagram.com/reel/DgASyE6ETOv/",
+        "shortcode": "DgASyE6ETOv"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T13:04:00.000Z",
+            "flagged": false,
+            "id": "50b04b38-d228-4e35-a726-bfee72680622",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "79bb61d9-9931-4211-9be4-c4c842fc63e8",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-21T13:04:00.000Z",
+              "durationSeconds": 29,
+              "id": "53acb3ee-9e42-46fc-abc6-090230fc3e7b",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgASyE6ETOv",
+              "postUrl": "https://www.instagram.com/reel/DgASyE6ETOv/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lax3-2.cdninstagram.com/v/t51.71878-15/921147671_1100092399511447_8056439277638006630_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTMwNzg3MjIwNDE3NDI1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=6EOj4fKLROMQ7kNvwHNl9Vf&_nc_oc=AdqGVDmHGqgKkFqjA7DCGwLFeSNehLRq5Z1ju57aAWiF0khQFCkkANyemPGFbl6U3Jc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=65q4sQtVslK8tSoARQyZlA&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQQFINP95W90ifQziQ0cXETNrrV_FG1Fdf9kvkuYLJjvFA&oe=6B076F3C",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-21T13:04:00.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T13:04:00.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1169293082706255",
+        "postUrl": "https://www.facebook.com/reel/1169293082706255",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097851331559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "KSCaRRddV-A",
+        "videoUrl": "https://youtube.com/shorts/KSCaRRddV-A"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-21T13:04:23.000Z",
+            "flagged": false,
+            "id": "03a5209f-88e0-4276-9776-ca312d01fb2c",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "050d59f3-7471-4a52-8b1a-716b2b6db848",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-21T13:04:23.000Z",
+              "durationSeconds": 0,
+              "id": "69944ad7-823b-4d01-becd-3cfc373546b5",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "KSCaRRddV-A",
+              "postUrl": "https://www.youtube.com/watch?v=KSCaRRddV-A",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/KSCaRRddV-A/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-21T13:04:23.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=KSCaRRddV-A",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-21T13:04:23.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795266185.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795266185.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-21T17:15:48.992001+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795281320.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "error": "HTTP Error 400: Bad Request"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1116222331030603",
+        "postUrl": "https://www.facebook.com/reel/1116222331030603",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122097972735559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "-ky9tZhGRBA",
+        "videoUrl": "https://youtube.com/shorts/-ky9tZhGRBA"
+      },
+      "contentRewards": {
+        "success": true,
+        "submissionId": "b1c096c3-91e2-43df-907e-698221cd85ef",
+        "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+        "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+        "reviewStatus": "tracking",
+        "referenceId": "c7b1e73a-e4ed-4b38-bf9d-9e6480528cd3"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "submissionId": "b1c096c3-91e2-43df-907e-698221cd85ef",
+          "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+          "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+          "reviewStatus": "tracking",
+          "referenceId": "c7b1e73a-e4ed-4b38-bf9d-9e6480528cd3",
+          "status": "pending",
+          "platform": "youtube",
+          "postId": "-ky9tZhGRBA",
+          "postUrl": "https://www.youtube.com/watch?v=-ky9tZhGRBA"
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795281320.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795281320.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-22T00:06:54.384316+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795305990.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18168220393492259",
+        "permalink": "https://www.instagram.com/reel/DgBeuAZjY9q/",
+        "shortcode": "DgBeuAZjY9q"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1659648629290947",
+        "postUrl": "https://www.facebook.com/reel/1659648629290947",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098210287559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "MOPOT4HwW5I",
+        "videoUrl": "https://youtube.com/shorts/MOPOT4HwW5I"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795305990.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795305990.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-22T05:06:02.085044+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795323933.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18166659787502198",
+        "permalink": "https://www.instagram.com/reel/DgCA9RmDnH1/",
+        "shortcode": "DgCA9RmDnH1"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-22T05:06:51.000Z",
+            "flagged": false,
+            "id": "f035362d-2548-4dc5-9e3e-c9193b789116",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "a8e5b694-619a-48b3-9be2-a3fc45d0559b",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-22T05:06:51.000Z",
+              "durationSeconds": 42,
+              "id": "a0dd96a6-1409-4352-b617-9c87829cb1dc",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgCA9RmDnH1",
+              "postUrl": "https://www.instagram.com/reel/DgCA9RmDnH1/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/922379292_2183575682254052_6371337337116282612_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTc5MjQyNjg1NzU1ODUxNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=NpzHzR4LPLUQ7kNvwEtl6me&_nc_oc=AdobmoqZgR3hxX6-xXmCx8XMwYi5DLD6HzCcgZfsu3FIKCP_BwiT8Gc2kaBFE0OKCUs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=hfdgFwT1QScc4dump9ltgQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQQ8HtVPO7nRozjc1TFQwpxQOF8IsKXKK7pcc0GHK86JDQ&oe=6B086313",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-22T05:06:51.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-22T05:06:51.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "2057850864922542",
+        "postUrl": "https://www.facebook.com/reel/2057850864922542",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098345023559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "u4lbNjnAh0U",
+        "videoUrl": "https://youtube.com/shorts/u4lbNjnAh0U"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-22T05:07:22.000Z",
+            "flagged": false,
+            "id": "beb80467-4cb8-45a7-aa70-f1de2e1ac340",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "4ce7ea3d-0570-4629-9fe8-d59d1ef01601",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-22T05:07:22.000Z",
+              "durationSeconds": 0,
+              "id": "70daa9ac-83b4-468a-81ac-fe7f92d26577",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "u4lbNjnAh0U",
+              "postUrl": "https://www.youtube.com/watch?v=u4lbNjnAh0U",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/u4lbNjnAh0U/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-22T05:07:22.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=u4lbNjnAh0U",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-22T05:07:22.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795323933.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795323933.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-22T09:20:22.126724+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795339198.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "17905709394672198",
+        "permalink": "https://www.instagram.com/reel/DgCeFMxDFpm/",
+        "shortcode": "DgCeFMxDFpm"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1865474941130195",
+        "postUrl": "https://www.facebook.com/reel/1865474941130195",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098493577559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "RZtHi1NX6OQ",
+        "videoUrl": "https://youtube.com/shorts/RZtHi1NX6OQ"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795339198.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795339198.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-22T13:06:15.950943+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795352754.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "error": "HTTP Error 400: Bad Request"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "3243328519195379",
+        "postUrl": "https://www.facebook.com/reel/3243328519195379",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098629237559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "PlUTh1s54Hk",
+        "videoUrl": "https://youtube.com/shorts/PlUTh1s54Hk"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-22T13:07:43.000Z",
+            "flagged": false,
+            "id": "9b4016b8-ab9b-4924-a368-799d3fef51bc",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "d1ae82fd-f049-4fe2-8090-50215094aba8",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-22T13:07:43.000Z",
+              "durationSeconds": 0,
+              "id": "72e3105e-6b1e-4c9a-8a09-3ffd5967f377",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "PlUTh1s54Hk",
+              "postUrl": "https://www.youtube.com/watch?v=PlUTh1s54Hk",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/PlUTh1s54Hk/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-22T13:07:43.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=PlUTh1s54Hk",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-22T13:07:43.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795352754.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795352754.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-22T17:12:48.749206+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795367543.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18077139593502647",
+        "permalink": "https://www.instagram.com/reel/DgDUIQNjdfM/",
+        "shortcode": "DgDUIQNjdfM"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-22T17:13:37.000Z",
+            "flagged": false,
+            "id": "a48690b7-4ad6-489a-967a-62b8cfce2ff6",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "169da1ca-8909-4835-930a-a4a9dfe41f99",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-22T17:13:37.000Z",
+              "durationSeconds": 37,
+              "id": "9428be94-ba3e-4dd9-9454-0a7a2fbdda89",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgDUIQNjdfM",
+              "postUrl": "https://www.instagram.com/reel/DgDUIQNjdfM/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/926583027_1783495369407951_6471294033304527779_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjE1ODIxOTE0NzQwMTE2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=l9Olo2PMUoQQ7kNvwFdP5kD&_nc_oc=AdoK8N2tvt_iP5E-4t-qv8r2T1SZQez-v0J3PuS9cKUYR0lLTlogCXugk3Qg_YlC_F8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=aSfHu1izGkK_5Qt9birlGw&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQQqBnhv-ukPGiLz5vtgAx4wz9P3ZQgCOx-Yytj5FeNu2Q&oe=6B09112F",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-22T17:13:37.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-22T17:13:37.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1156365244019316",
+        "postUrl": "https://www.facebook.com/reel/1156365244019316",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098784385559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "0hbsTXjQ_nQ",
+        "videoUrl": "https://youtube.com/shorts/0hbsTXjQ_nQ"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-22T17:14:05.000Z",
+            "flagged": false,
+            "id": "05156b87-659c-42a3-bd53-364381af8990",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "befd7014-327e-48dc-805c-3c4f3448f238",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-22T17:14:05.000Z",
+              "durationSeconds": 0,
+              "id": "9710cbc9-2720-4491-869a-099715387965",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "0hbsTXjQ_nQ",
+              "postUrl": "https://www.youtube.com/watch?v=0hbsTXjQ_nQ",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/0hbsTXjQ_nQ/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-22T17:14:05.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=0hbsTXjQ_nQ",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-22T17:14:05.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795367543.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795367543.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-23T00:10:23.214583+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795392600.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "17964862110000558",
+        "permalink": "https://www.instagram.com/reel/DgED6p8DsL0/",
+        "shortcode": "DgED6p8DsL0"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "edgeFallback": {
+          "status": "submitted_ui",
+          "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+          "url": "https://www.instagram.com/reel/DgED6p8DsL0/"
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1160489350291948",
+        "postUrl": "https://www.facebook.com/reel/1160489350291948",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122098977903559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "VaHa85AWn_w",
+        "videoUrl": "https://youtube.com/shorts/VaHa85AWn_w"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-23T00:12:08.000Z",
+            "flagged": false,
+            "id": "3d0eafce-d374-4cde-b65b-6d09a47c255b",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "31c5f8ee-b511-4908-94ff-f2c332d54adb",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-23T00:12:08.000Z",
+              "durationSeconds": 0,
+              "id": "2bb74bf0-5d3b-4f2e-979d-3f9a6a6d009a",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "VaHa85AWn_w",
+              "postUrl": "https://www.youtube.com/watch?v=VaHa85AWn_w",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/VaHa85AWn_w/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-23T00:12:08.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=VaHa85AWn_w",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T00:12:08.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795392600.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795392600.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-23T05:11:20.859735+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795410657.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18131986984873893",
+        "permalink": "https://www.instagram.com/reel/DgEmXF4Do_q/",
+        "shortcode": "DgEmXF4Do_q"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-23T05:12:14.000Z",
+            "flagged": false,
+            "id": "18f36305-94cb-4f9d-bf4c-2489667bfc01",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "27d2b88a-9ae1-4676-916a-e0ac9d57f483",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-23T05:12:14.000Z",
+              "durationSeconds": 29,
+              "id": "2e31fa40-67ca-4959-92e4-50d140a7453b",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgEmXF4Do_q",
+              "postUrl": "https://www.instagram.com/reel/DgEmXF4Do_q/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/925270313_1628652151832380_6881058737804065347_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjUxOTg3ODY1NTM4MTQ4Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=dCCkPcMsmhMQ7kNvwE-WRCG&_nc_oc=AdpSJu5yoZ4SVlZXLML-523gW9TT1INqKKwdArHEfrZKCj58VvbEfuOOaOMPxnWy8v4lzghhnLaF9O0pcRGr2riO&_nc_ad=z-m&_nc_cid=3&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=HJEE28Tu3pzxTggojm_kGw&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQR_4tZBUQwFp5sCGeT74fUfAgqMqpsdCrM8Kq2MRSoLrg&oe=6B09A1FD",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-23T05:12:14.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T05:12:14.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "4613958418889662",
+        "postUrl": "https://www.facebook.com/reel/4613958418889662",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099096565559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "4SaXkze9fAw",
+        "videoUrl": "https://youtube.com/shorts/4SaXkze9fAw"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-23T05:12:49.000Z",
+            "flagged": false,
+            "id": "d1d9d46c-9236-4070-8ce7-f4b3b8d17ec7",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "0b065911-82b6-47ec-89d9-d1da5066bdbc",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-23T05:12:49.000Z",
+              "durationSeconds": 0,
+              "id": "5a566c21-80ec-4188-8485-5d5034529005",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "4SaXkze9fAw",
+              "postUrl": "https://www.youtube.com/watch?v=4SaXkze9fAw",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/4SaXkze9fAw/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-23T05:12:49.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=4SaXkze9fAw",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T05:12:49.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795410657.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795410657.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-23T09:05:40.245658+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795424713.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18120107051042857",
+        "permalink": "https://www.instagram.com/reel/DgFBLLojuM7/",
+        "shortcode": "DgFBLLojuM7"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-23T09:06:36.000Z",
+            "flagged": false,
+            "id": "9e337b53-73c2-4b42-9586-b1025993c840",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "6b61cbb2-eb0a-42ae-8fd8-d0969ad778b9",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-23T09:06:36.000Z",
+              "durationSeconds": 36,
+              "id": "e546befa-f378-4f98-8276-eee387eb4a63",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgFBLLojuM7",
+              "postUrl": "https://www.instagram.com/reel/DgFBLLojuM7/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/923596114_1199995545693958_1721152812628662211_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjYzNzgwNzQ1OTg4NTg4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=HKJytJlDdVgQ7kNvwGTmuqQ&_nc_oc=AdrDCAALfkaXvLfpAX5panLAa4nFkQ3S-cCeEiDAi5BV6sdGhp1Mgx5jzQEB5asNrkc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=2rp5tQbW-aiJkEuBlMsZUg&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQR04JdB3w7C15anUIrZAQ5ifdrXFZfZ49xrQsaQuCcA-A&oe=6B09D2A0",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-23T09:06:36.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T09:06:36.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "29117551797908344",
+        "postUrl": "https://www.facebook.com/reel/29117551797908344",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099238711559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "fQp1-AlQJgA",
+        "videoUrl": "https://youtube.com/shorts/fQp1-AlQJgA"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-23T09:07:04.000Z",
+            "flagged": false,
+            "id": "e40d173a-ad2b-4688-b75d-1e631b34d15a",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "3e704501-d21c-4509-94bc-46ec178ae7c5",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-23T09:07:04.000Z",
+              "durationSeconds": 0,
+              "id": "b77fbd6e-297c-4344-ae48-61b2f72c299b",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "fQp1-AlQJgA",
+              "postUrl": "https://www.youtube.com/watch?v=fQp1-AlQJgA",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/fQp1-AlQJgA/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-23T09:07:04.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=fQp1-AlQJgA",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T09:07:04.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795424713.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795424713.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-23T13:11:44.814207+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795439480.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "17914838514603530",
+        "permalink": "https://www.instagram.com/reel/DgFdVX1DpD_/",
+        "shortcode": "DgFdVX1DpD_"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-23T13:12:31.000Z",
+            "flagged": false,
+            "id": "15ede839-e26a-4240-b61d-b0cb03c86dd1",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "b798f250-8ace-45b2-8136-2d16e2ba681f",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-23T13:12:31.000Z",
+              "durationSeconds": 34,
+              "id": "9ce98cf0-eba5-4f27-b90e-771db541d713",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgFdVX1DpD_",
+              "postUrl": "https://www.instagram.com/reel/DgFdVX1DpD_/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-dfw6-1.cdninstagram.com/v/t51.71878-15/921954935_1492339172795873_1222645030165418107_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjc2MTY1MzA1MTU2MDE5MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=6GWMw8RYTjQQ7kNvwGQ5Cwy&_nc_oc=AdrSCcEFX0DjXLUtOkcdTwQwZmxXldQXzlMAy-jGqQSo_GbXNvisFctH6Lch1CurQ08&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=0wtJFNuchx-pVl2COh6_XQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRR2TcM7MSMF0diUUUl4LbxRQAR9vBdB_By81pN1Giwmg&oe=6B0A060A",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-23T13:12:31.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T13:12:31.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1830242548424381",
+        "postUrl": "https://www.facebook.com/reel/1830242548424381",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099366889559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "ad4T37Kua_A",
+        "videoUrl": "https://youtube.com/shorts/ad4T37Kua_A"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-23T13:12:58.000Z",
+            "flagged": false,
+            "id": "8aa26f7f-ae4a-46d4-a0d7-40e476b98f26",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "7d61028b-46f9-4d08-b946-3020ccbc0f40",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-23T13:12:58.000Z",
+              "durationSeconds": 0,
+              "id": "144ca664-fab1-4c2e-9e3d-fc003a7e0db4",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "ad4T37Kua_A",
+              "postUrl": "https://www.youtube.com/watch?v=ad4T37Kua_A",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/ad4T37Kua_A/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-23T13:12:58.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=ad4T37Kua_A",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-23T13:12:58.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795439480.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795439480.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:05:25.001206+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795453507.mp4",
+      "creator": "IShowSpeed",
+      "instagram": {
+        "mediaId": "18100546250446575",
+        "permalink": "https://www.instagram.com/reel/DgF4EldjiHH/",
+        "shortcode": "DgF4EldjiHH"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1173351591797937",
+        "postUrl": "https://www.facebook.com/reel/1173351591797937",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099520747559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "yMM87jPwFRA",
+        "videoUrl": "https://youtube.com/shorts/yMM87jPwFRA"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795453507.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795453507.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-24T00:11:06.525856+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795479038.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18059304599654471",
+        "permalink": "https://www.instagram.com/reel/DgGoyxTjlg0/",
+        "shortcode": "DgGoyxTjlg0"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "edgeFallback": {
+          "status": "submitted_ui",
+          "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+          "url": "https://www.instagram.com/reel/DgGoyxTjlg0/"
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1181741337749571",
+        "postUrl": "https://www.facebook.com/reel/1181741337749571",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099796771559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "u5hbkhCx-y4",
+        "videoUrl": "https://youtube.com/shorts/u5hbkhCx-y4"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T00:12:56.000Z",
+            "flagged": false,
+            "id": "e6d2a6aa-e038-488f-a893-5770fbb861e3",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "f94720fb-f72b-4c88-9b67-d10d202f6a4d",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-24T00:12:56.000Z",
+              "durationSeconds": 0,
+              "id": "21d8ca66-c849-4168-a1dd-446e0f2e0c7b",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "u5hbkhCx-y4",
+              "postUrl": "https://www.youtube.com/watch?v=u5hbkhCx-y4",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/u5hbkhCx-y4/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-24T00:12:56.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=u5hbkhCx-y4",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T00:12:56.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795479038.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795479038.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-24T05:06:53.345885+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795496787.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "17992936119117691",
+        "permalink": "https://www.instagram.com/reel/DgHKpOaDshP/",
+        "shortcode": "DgHKpOaDshP"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T05:07:51.000Z",
+            "flagged": false,
+            "id": "09f03b0c-ca99-481c-a4cb-f20f13a2127f",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "91f2e40f-0d19-4bd4-8de8-c97fbf819f27",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-24T05:07:51.000Z",
+              "durationSeconds": 37,
+              "id": "d1c8697f-9bde-4998-9936-3fe022df19da",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgHKpOaDshP",
+              "postUrl": "https://www.instagram.com/reel/DgHKpOaDshP/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/923864512_1684845776524856_3529067132736901481_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzI0MjQwNDM5NDE1ODE1OTE4MDA5NTA0NDI4ODI1MzE4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=daSRzfwRCNEQ7kNvwHBaUpK&_nc_oc=Adpr53J9qog3-z9RqcIvYeHW3j2__3Vx9caKez5lpfbRnvgL__J3BbjfMnuUgAodqQ_KjpoEFdGYf8VC1WzFSA8c&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=ZCYIuaP_gCAlktMMu9bWFw&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRQCYAgeJldyef5aUtc3GWbwZllAGC5dOjC1PdDV4uN6Q&oe=6B0AF559",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-24T05:07:51.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T05:07:51.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1931662411150429",
+        "postUrl": "https://www.facebook.com/reel/1931662411150429",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122099968839559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "-pv_W-pG8fg",
+        "videoUrl": "https://youtube.com/shorts/-pv_W-pG8fg"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T05:08:20.000Z",
+            "flagged": false,
+            "id": "95a2c321-5954-4633-bca0-054e6b88a5e6",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "a3833f74-30e0-4f65-9d27-05d124c2f6f8",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-24T05:08:20.000Z",
+              "durationSeconds": 0,
+              "id": "f5730cf5-9760-48be-a74a-461de1af0827",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "-pv_W-pG8fg",
+              "postUrl": "https://www.youtube.com/watch?v=-pv_W-pG8fg",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/-pv_W-pG8fg/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-24T05:08:20.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=-pv_W-pG8fg",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T05:08:20.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795496787.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795496787.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-24T09:04:35.062238+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795511049.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "17961683787253599",
+        "permalink": "https://www.instagram.com/reel/DgHl2FtDtmZ/",
+        "shortcode": "DgHl2FtDtmZ"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T09:05:24.000Z",
+            "flagged": false,
+            "id": "21659dfd-4b34-4ac2-a0cf-5b8ecf527fa6",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "25ded14d-399f-41aa-b127-a41b8f7b2e4b",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-24T09:05:24.000Z",
+              "durationSeconds": 37,
+              "id": "b4ebbd8d-cedc-42f0-b76b-a71f3d88a3bd",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgHl2FtDtmZ",
+              "postUrl": "https://www.instagram.com/reel/DgHl2FtDtmZ/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/924078144_1145530287857536_8705084051429314527_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzM2MjAzNTY1ODI1MDY0OTE4MDA5NTUyMDUzODI1MzE4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=XXk5RfH8SlwQ7kNvwGKuD1W&_nc_oc=Adrui0jz6f70Mzxzhvqy2UgVP9TfB3GxTIs1-ODQyOvgiLqREPdeKXNrmejVkuc76w4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=lvFq50fXrw1hPyNbueMOgA&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQTjR688KyikkLlrwR9UOGZCac3aXbqipdrZ1BQItMFIrA&oe=6B0B2FB1",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-24T09:05:24.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T09:05:24.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1494836856198999",
+        "postUrl": "https://www.facebook.com/reel/1494836856198999",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122100125055559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "TpnKiyhR09o",
+        "videoUrl": "https://youtube.com/shorts/TpnKiyhR09o"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T09:05:54.000Z",
+            "flagged": false,
+            "id": "3db820b8-7c1c-4df6-b511-25ff23453672",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "2bd39262-68ab-4a6e-9f0c-39c77390db8d",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-24T09:05:54.000Z",
+              "durationSeconds": 0,
+              "id": "b215b29d-1961-47be-bd15-345285d2c74e",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "TpnKiyhR09o",
+              "postUrl": "https://www.youtube.com/watch?v=TpnKiyhR09o",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/TpnKiyhR09o/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-24T09:05:54.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=TpnKiyhR09o",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T09:05:54.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795511049.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795511049.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-24T13:10:07.349018+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795525725.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "17890857594487073",
+        "permalink": "https://www.instagram.com/reel/DgIB8sDjg0i/",
+        "shortcode": "DgIB8sDjg0i"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-24T13:11:01.000Z",
+            "flagged": false,
+            "id": "7dffa0ee-ee30-4fd1-b379-decb6282ba63",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "200c5e1d-9592-4a4c-8f7a-deb316711639",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-24T13:11:01.000Z",
+              "durationSeconds": 29,
+              "id": "0fbed691-5919-4dd0-98bc-8fdb9e306804",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgIB8sDjg0i",
+              "postUrl": "https://www.instagram.com/reel/DgIB8sDjg0i/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/930410480_992385133483443_1327324624356540670_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzQ4NTYzNDQ1NzA0NjMwNjE4MDA5NjExMjQzODI1MzE4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=urewi0SA7cAQ7kNvwGBNzaQ&_nc_oc=AdoDaHet1jGCXN21knRwIMHYNl4OhxEaKDiTpV9MS7eR89DJTxRy4AICrm5IJMzjemA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=xy4xWGrAVmH2K2u4iMJ0GQ&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQR9jLAtp3xJaW89VMJdEeQ2-MYmnTlvEtSP228sPIwxXQ&oe=6B0B45AA",
+              "title": "KAI CENAT PLAYS GTA 6 FOR THE FIRST TIME! \ud83d\udc80\ud83d\udd25\nBro's reaction to Vice City graphics is genuinely priceless. Rockstar actually broke the internet with this.\n\nDrop your honest rating of GTA 6 so far (1-10) \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips & streamer fails!\n#gta6 #kaicenat #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-24T13:11:01.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T13:11:01.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1864230594760269",
+        "postUrl": "https://www.facebook.com/reel/1864230594760269",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122100277257559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "r5p2fWNb1Hk",
+        "videoUrl": "https://youtube.com/shorts/r5p2fWNb1Hk"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "1d2bcb00-c904-415f-aa82-f95b96baad86",
+            "campaignName": "Kai Cenat - $10,000 GTA 6 Pool Campaign",
+            "createdAt": "2026-11-24T13:11:31.000Z",
+            "flagged": false,
+            "id": "8638c7cc-e4a2-494d-bcf5-6eddd508f829",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "5960ea84-7539-47a9-b2f5-c37ba9885fa4",
+            "referenceId": "869e2f31-dd4d-4288-aaaf-8aa4ab7230f3",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-24T13:11:31.000Z",
+              "durationSeconds": 0,
+              "id": "c6bd5d14-050c-4eca-922a-ee0b4e6b15b6",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "r5p2fWNb1Hk",
+              "postUrl": "https://www.youtube.com/watch?v=r5p2fWNb1Hk",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/r5p2fWNb1Hk/hqdefault.jpg",
+              "title": "KAI CENAT FIRST TIME PLAYING GTA 6! \ud83d\udc80 Mind Blown! #Shorts",
+              "updatedAt": "2026-11-24T13:11:31.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=r5p2fWNb1Hk",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T13:11:31.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795525725.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795525725.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-24T17:08:16.760448+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795540012.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18128351272700632",
+        "permalink": "https://www.instagram.com/reel/DgIdMshDglP/",
+        "shortcode": "DgIdMshDglP"
+      },
+      "contentRewards_instagram": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T17:09:25.000Z",
+            "flagged": false,
+            "id": "1842d18c-9f8a-49e3-a179-d8e77c422649",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "2a135a2a-f8c7-4abe-9e6f-49ac7d1a60a6",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "54877793317",
+              "comments": "0",
+              "createdAt": "2026-11-24T17:09:25.000Z",
+              "durationSeconds": 36,
+              "id": "16da76df-dd7d-4a77-a5a2-fbd79fa0e62d",
+              "likes": "0",
+              "platform": "instagram",
+              "postId": "DgIdMshDglP",
+              "postUrl": "https://www.instagram.com/reel/DgIdMshDglP/",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://scontent-mia5-2.cdninstagram.com/v/t51.71878-15/932044672_1429926572461474_3335057394897595832_n.jpg?stp=dst-jpg_e15_p360x360_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzYwNTQ4MTcxOTQwMDc4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=0lkMYmeSokEQ7kNvwGyiPMI&_nc_oc=AdrsZfq_FSeRo5NxlJeGHY8D9bJKak1QmOIclLVr1gYribPCYCeHmBAVlLdMhHryOtQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=BG4j0AZcIw8-O6s-gKhRMg&_nc_ss=7a39b&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQRqtFsHlpL342TTHqDi49AnM6lUjXD4qG8kWGxrRoxu3A&oe=6B0B802A",
+              "title": "LACY LOSES HIS MIND PLAYING GTA 6! \ud83d\udc80\ud83d\udd25\nBro really thought he could survive Vice City on day 1. Best GTA 6 stream moment so far!\n\nDrop your honest rating of GTA 6 in the comments \ud83d\udc47\nFollow @gamezone_brief for daily insane GTA 6 clips!\n#LACY #gta6 #grandtheftautovi #vicecity #gta6gameplay #streamerfails #gaming #viralclips",
+              "updatedAt": "2026-11-24T17:09:25.000Z",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T17:09:25.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1722665472902877",
+        "postUrl": "https://www.facebook.com/reel/1722665472902877",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122100431613559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "Z3cr-fA2cN8",
+        "videoUrl": "https://youtube.com/shorts/Z3cr-fA2cN8"
+      },
+      "contentRewards_youtube": {
+        "success": true,
+        "data": {
+          "data": {
+            "adjudicationLocked": false,
+            "autoTracked": false,
+            "campaignId": "a5c63fad-cd53-4b81-9305-4a2d1696872a",
+            "campaignName": "$12,500 LACY GTA VI Marathon Pool Campaign",
+            "createdAt": "2026-11-24T17:09:53.000Z",
+            "flagged": false,
+            "id": "9feea242-6122-4829-996e-75b621302573",
+            "isDeleted": false,
+            "manuallySubmitted": false,
+            "organizationId": "fe520411-733d-5812-a383-b56f9575d049",
+            "referenceId": "2a9f77e2-38ca-476d-9925-5242cb18e199",
+            "reviewStatus": "tracking",
+            "socialMediaPost": {
+              "authorId": "UCf2VUuiBA1WI1zGcqsZzA2g",
+              "comments": "0",
+              "createdAt": "2026-11-24T17:09:53.000Z",
+              "durationSeconds": 0,
+              "id": "1d91ae85-9d89-429d-be8a-7d62085caf61",
+              "likes": "0",
+              "platform": "youtube",
+              "postId": "Z3cr-fA2cN8",
+              "postUrl": "https://www.youtube.com/watch?v=Z3cr-fA2cN8",
+              "shares": "0",
+              "status": "active",
+              "thumbnailUrl": "https://i.ytimg.com/vi/Z3cr-fA2cN8/hqdefault.jpg",
+              "title": "LACY LOSES HIS MIND IN GTA 6! \ud83d\udc80 Vice City Chaos #Shorts",
+              "updatedAt": "2026-11-24T17:09:53.000Z",
+              "videoUrl": "https://www.youtube.com/watch?v=Z3cr-fA2cN8",
+              "views": "0"
+            },
+            "status": "pending",
+            "updatedAt": "2026-11-24T17:09:53.000Z",
+            "userId": "69c635e0-7c89-4c73-a3bb-580fe7b259eb",
+            "captionWarnings": []
+          },
+          "success": true
+        }
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795540012.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795540012.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-25T00:13:43.345620+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795565557.mp4",
+      "creator": "Lacy",
+      "instagram": {
+        "mediaId": "18110860466288412",
+        "permalink": "https://www.instagram.com/reel/DgJN4dejqtU/",
+        "shortcode": "DgJN4dejqtU"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "3018891201824916",
+        "postUrl": "https://www.facebook.com/reel/3018891201824916",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122100671883559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "SLr8NXNAfBI",
+        "videoUrl": "https://youtube.com/shorts/SLr8NXNAfBI"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795565557.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\lacy_viral_1795565557.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-25T05:34:03.468198+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795584749.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18211473361371073",
+        "permalink": "https://www.instagram.com/reel/DgJyjP7u5DJ/",
+        "shortcode": "DgJyjP7u5DJ"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "2298972990949665",
+        "postUrl": "https://www.facebook.com/reel/2298972990949665",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122100855243559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "Qi5BZF-RPH0",
+        "videoUrl": "https://youtube.com/shorts/Qi5BZF-RPH0"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795584749.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795584749.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-25T09:20:53.842849+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795598371.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18120871010011086",
+        "permalink": "https://www.instagram.com/reel/DgKMga3OmYL/",
+        "shortcode": "DgKMga3OmYL"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Could not locate submission form in Edge UI or API."
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "2173087636753542",
+        "postUrl": "https://www.facebook.com/reel/2173087636753542",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101003881559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "AqyK6kPDPWY",
+        "videoUrl": "https://youtube.com/shorts/AqyK6kPDPWY"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795598371.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795598371.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-25T13:23:53.797987+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795612911.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18383948728211526",
+        "permalink": "https://www.instagram.com/reel/DgKoUcTuaz3/",
+        "shortcode": "DgKoUcTuaz3"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1170663545384557",
+        "postUrl": "https://www.facebook.com/reel/1170663545384557",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101186977559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "geotOynoDEs",
+        "videoUrl": "https://youtube.com/shorts/geotOynoDEs"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795612911.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795612911.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-25T17:03:00.213495+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795626147.mp4",
+      "creator": "IShowSpeed",
+      "instagram": {
+        "mediaId": "18149607544575330",
+        "permalink": "https://www.instagram.com/reel/DgLBZZEutBO/",
+        "shortcode": "DgLBZZEutBO"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1885578136143876",
+        "postUrl": "https://www.facebook.com/reel/1885578136143876",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101342719559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "-9CHTHlSG2k",
+        "videoUrl": "https://youtube.com/shorts/-9CHTHlSG2k"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795626147.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795626147.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-26T00:06:41.208051+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795651498.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18120531677097423",
+        "permalink": "https://www.instagram.com/reel/DgLx4LJOuq8/",
+        "shortcode": "DgLx4LJOuq8"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1913644599619965",
+        "postUrl": "https://www.facebook.com/reel/1913644599619965",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101568841559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "8pjsfY5nOX0",
+        "videoUrl": "https://youtube.com/shorts/8pjsfY5nOX0"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795651498.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\jynxzi_viral_1795651498.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-26T05:43:58.268675+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795671703.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "17972637596964471",
+        "permalink": "https://www.instagram.com/reel/DgMYei1OXdk/",
+        "shortcode": "DgMYei1OXdk"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "2143044516337370",
+        "postUrl": "https://www.facebook.com/reel/2143044516337370",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101733751559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "TBPSH4YS7YE",
+        "videoUrl": "https://youtube.com/shorts/TBPSH4YS7YE"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795671703.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795671703.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-26T09:06:16.192051+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795683951.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18003901250972523",
+        "permalink": "https://www.instagram.com/reel/DgMvoS7uJ09/",
+        "shortcode": "DgMvoS7uJ09"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Could not locate submission form in Edge UI or API."
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1167534962538799",
+        "postUrl": "https://www.facebook.com/reel/1167534962538799",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101844955559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "RhCeZBb_p7Y",
+        "videoUrl": "https://youtube.com/shorts/RhCeZBb_p7Y"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795683951.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795683951.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-26T13:05:49.630719+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795698324.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18234665185328517",
+        "permalink": "https://www.instagram.com/reel/DgNLCsoOcWK/",
+        "shortcode": "DgNLCsoOcWK"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1556840514179083",
+        "postUrl": "https://www.facebook.com/reel/1556840514179083",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122101979331559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "YkVu--z9Z6M",
+        "videoUrl": "https://youtube.com/shorts/YkVu--z9Z6M"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795698324.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795698324.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-26T17:01:55.848094+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795712488.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "18401025841200270",
+        "permalink": "https://www.instagram.com/reel/DgNmEjOidBP/",
+        "shortcode": "DgNmEjOidBP"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1672665051171313",
+        "postUrl": "https://www.facebook.com/reel/1672665051171313",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122102114223559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "epCdpOKAuj4",
+        "videoUrl": "https://youtube.com/shorts/epCdpOKAuj4"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795712488.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795712488.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-27T00:11:34.457151+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795738267.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18139843433503458",
+        "permalink": "https://www.instagram.com/reel/DgOXOzbBOta/",
+        "shortcode": "DgOXOzbBOta"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1842120903598555",
+        "postUrl": "https://www.facebook.com/reel/1842120903598555",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122102337927559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "IprwokoyHnM",
+        "videoUrl": "https://youtube.com/shorts/IprwokoyHnM"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795738267.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795738267.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-27T05:13:47.936204+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795756397.mp4",
+      "creator": "GTA 6",
+      "instagram": {
+        "mediaId": "17965604688253792",
+        "permalink": "https://www.instagram.com/reel/DgO50XhJABj/",
+        "shortcode": "DgO50XhJABj"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1171110499188372",
+        "postUrl": "https://www.facebook.com/reel/1171110499188372",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122102497581559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "AD1hNJ68NF8",
+        "videoUrl": "https://youtube.com/shorts/AD1hNJ68NF8"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795756397.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\ishowspeed_viral_1795756397.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-27T09:07:10.469592+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795770395.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18021522623765754",
+        "permalink": "https://www.instagram.com/reel/DgPUhi4p7AB/",
+        "shortcode": "DgPUhi4p7AB"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1044975361954879",
+        "postUrl": "https://www.facebook.com/reel/1044975361954879",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122102667231559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "-XLmvWU86dU",
+        "videoUrl": "https://youtube.com/shorts/-XLmvWU86dU"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795770395.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795770395.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-11-27T13:04:03.853615+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795784561.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18129447976906672",
+        "permalink": "https://www.instagram.com/reel/DgPvozvhwM7/",
+        "shortcode": "DgPvozvhwM7"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1497390809004866",
+        "postUrl": "https://www.facebook.com/reel/1497390809004866",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122102820933559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "jBV3TcJzZIQ",
+        "videoUrl": "https://youtube.com/shorts/jBV3TcJzZIQ"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795784561.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1795784561.ass"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-01T13:17:09.546468+00:00",
+      "file": "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1796131003.mp4",
+      "creator": "Kai Cenat",
+      "instagram": {
+        "mediaId": "18133651858915026",
+        "permalink": "https://www.instagram.com/reel/DgaEUSpAvwL/",
+        "shortcode": "DgaEUSpAvwL"
+      },
+      "contentRewards_instagram": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "facebook": {
+        "status": "published",
+        "videoId": "1821011888950431",
+        "postUrl": "https://www.facebook.com/reel/1821011888950431",
+        "response": {
+          "success": true,
+          "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+          "post_id": "122107211277559543"
+        }
+      },
+      "youtube": {
+        "status": "published",
+        "videoId": "YKUlNvWmDhM",
+        "videoUrl": "https://youtube.com/shorts/YKUlNvWmDhM"
+      },
+      "contentRewards_youtube": {
+        "success": false,
+        "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"Submit clip\").first\n    - locator resolved to <button disabled type=\"button\" class=\"inline-flex cursor-pointer items-center justify-center gap-2 rounded-full font-medium tracking-display outline-none disabled:cursor-not-allowed disabled:opacity-50 sm:flex-none text-white h-[var(--cr-height-control-lg)] flex-none px-[var(--cr-space-14)] text-[14px] leading-none tracking-display transition-transform duration-150 hover:scale-[1.02] hover:opacity-100 active:scale-[0.98] active:opacity-100\">Submit clip</button>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is not enabled\n    - retrying click action\n      - waiting 100ms\n    58 \u00d7 waiting for element to be visible, enabled and stable\n       - element is not enabled\n     - retrying click action\n       - waiting 500ms\n"
+      },
+      "cleanup": {
+        "recycledFiles": [
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1796131003.mp4",
+          "C:\\Files\\Python automation\\Videos\\out\\clipping\\kai_cenat_viral_1796131003.ass"
+        ]
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-02T07:34:22.845876+00:00",
+  "clipped_segments": [
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=o0UeucVxYCA",
+      "start_sec": 7019.74,
+      "end_sec": 7054.74,
+      "timestamp": "2026-11-20T00:20:08.283097+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=o0UeucVxYCA",
+      "start_sec": 8119.59,
+      "end_sec": 8159.59,
+      "timestamp": "2026-11-20T05:19:26.098633+00:00"
+    },
+    {
+      "creator": "jynxzi",
+      "stream_url": "https://www.youtube.com/watch?v=UgAvjzb6o2g",
+      "start_sec": 7889.28,
+      "end_sec": 7919.28,
+      "timestamp": "2026-11-20T09:10:42.239097+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 3900.85,
+      "end_sec": 3940.85,
+      "timestamp": "2026-11-20T14:02:42.222826+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=o0UeucVxYCA",
+      "start_sec": 5603.14,
+      "end_sec": 5638.14,
+      "timestamp": "2026-11-20T17:09:11.821241+00:00"
+    },
+    {
+      "creator": "jynxzi",
+      "stream_url": "https://www.youtube.com/watch?v=UgAvjzb6o2g",
+      "start_sec": 7057.59,
+      "end_sec": 7087.59,
+      "timestamp": "2026-11-21T00:06:28.413611+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 2628.33,
+      "end_sec": 2658.33,
+      "timestamp": "2026-11-21T05:10:26.654293+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 4306.64,
+      "end_sec": 4336.64,
+      "timestamp": "2026-11-21T09:12:33.606609+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 4204.04,
+      "end_sec": 4234.04,
+      "timestamp": "2026-11-21T13:04:23.956320+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 4464.13,
+      "end_sec": 4504.13,
+      "timestamp": "2026-11-21T17:17:55.235993+00:00"
+    },
+    {
+      "creator": "jynxzi",
+      "stream_url": "https://www.youtube.com/watch?v=Q31GfI-kGB8",
+      "start_sec": 6911.66,
+      "end_sec": 6941.66,
+      "timestamp": "2026-11-22T00:08:15.793649+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2936928367",
+      "start_sec": 5345.1,
+      "end_sec": 5385.1,
+      "timestamp": "2026-11-22T05:07:22.985653+00:00"
+    },
+    {
+      "creator": "jynxzi",
+      "stream_url": "https://www.youtube.com/watch?v=Q31GfI-kGB8",
+      "start_sec": 7607.41,
+      "end_sec": 7637.41,
+      "timestamp": "2026-11-22T09:21:49.509713+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 3369.69,
+      "end_sec": 3399.69,
+      "timestamp": "2026-11-22T13:07:44.303023+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937151108",
+      "start_sec": 873.79,
+      "end_sec": 908.79,
+      "timestamp": "2026-11-22T17:14:06.540908+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937823418",
+      "start_sec": 2819.51,
+      "end_sec": 2849.51,
+      "timestamp": "2026-11-23T00:12:08.554760+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 3113.96,
+      "end_sec": 3143.96,
+      "timestamp": "2026-11-23T05:12:49.490122+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 6671.28,
+      "end_sec": 6706.28,
+      "timestamp": "2026-11-23T09:07:04.663191+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 6765.05,
+      "end_sec": 6800.05,
+      "timestamp": "2026-11-23T13:12:58.631590+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=izXcd-bU72k",
+      "start_sec": 3776.69,
+      "end_sec": 3806.69,
+      "timestamp": "2026-11-23T17:06:27.594580+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 3928.74,
+      "end_sec": 3963.74,
+      "timestamp": "2026-11-24T00:12:56.747806+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 7418.69,
+      "end_sec": 7453.69,
+      "timestamp": "2026-11-24T05:08:20.488660+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 3802.09,
+      "end_sec": 3837.09,
+      "timestamp": "2026-11-24T09:05:54.394038+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 2925.89,
+      "end_sec": 2955.89,
+      "timestamp": "2026-11-24T13:11:31.659291+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2937946695",
+      "start_sec": 6992.43,
+      "end_sec": 7027.43,
+      "timestamp": "2026-11-24T17:09:53.412325+00:00"
+    },
+    {
+      "creator": "lacy",
+      "stream_url": "https://www.twitch.tv/videos/2939638120",
+      "start_sec": 6091.19,
+      "end_sec": 6121.19,
+      "timestamp": "2026-11-25T00:14:51.988335+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 2895.54,
+      "end_sec": 2925.54,
+      "timestamp": "2026-11-25T05:35:19.672609+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 2599.35,
+      "end_sec": 2629.35,
+      "timestamp": "2026-11-25T09:23:13.556637+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 5507.34,
+      "end_sec": 5547.34,
+      "timestamp": "2026-11-25T13:25:33.162410+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 4356.9,
+      "end_sec": 4396.9,
+      "timestamp": "2026-11-25T17:04:43.158143+00:00"
+    },
+    {
+      "creator": "jynxzi",
+      "stream_url": "https://www.youtube.com/watch?v=aOOi7njlTEc",
+      "start_sec": 4641.54,
+      "end_sec": 4671.54,
+      "timestamp": "2026-11-26T00:08:04.421648+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 7754.04,
+      "end_sec": 7784.04,
+      "timestamp": "2026-11-26T05:45:13.586977+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 2732.45,
+      "end_sec": 2762.45,
+      "timestamp": "2026-11-26T09:08:37.473013+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 5143.9,
+      "end_sec": 5173.9,
+      "timestamp": "2026-11-26T13:08:39.881027+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 3298.07,
+      "end_sec": 3328.07,
+      "timestamp": "2026-11-26T17:03:25.911436+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 5184.4,
+      "end_sec": 5214.4,
+      "timestamp": "2026-11-27T00:14:30.145440+00:00"
+    },
+    {
+      "creator": "ishowspeed",
+      "stream_url": "https://www.youtube.com/watch?v=91c96JtcIFg",
+      "start_sec": 5355.71,
+      "end_sec": 5385.71,
+      "timestamp": "2026-11-27T05:15:13.213486+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 3983.54,
+      "end_sec": 4013.54,
+      "timestamp": "2026-11-27T09:09:56.030957+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 2445.33,
+      "end_sec": 2475.33,
+      "timestamp": "2026-11-27T13:07:14.690806+00:00"
+    },
+    {
+      "creator": "kai_cenat",
+      "stream_url": "https://www.youtube.com/watch?v=VZqAPdUvqnQ",
+      "start_sec": 6300.49,
+      "end_sec": 6330.49,
+      "timestamp": "2026-12-01T13:19:59.832511+00:00"
+    }
+  ],
+  "daily_publish_count": 0,
+  "last_publish_date": "2026-12-02",
+  "last_creator_index": 3
+}

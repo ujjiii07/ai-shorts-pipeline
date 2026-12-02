@@ -1,0 +1,74 @@
+{
+  "round": 1,
+  "mp4Sha256": "b7883481452d370327745cc0ff387c545bcf2d522e6f2a403b88d1e7c3e9645a",
+  "propsSha256": "c8a11bcffeba5bc30924ccc3b74bf704ae3965629ba68f47c43388c49fa0e3bf",
+  "episodeSha256": "3acea20687a1bb1ff3e243ada96a94ee2bb660f0fedc43e118a49dd4290caf94",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited props.json sfxCues; confirmed only allowed cues (whoosh, ding, boom) are present. Zero conch or shankh sounds."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-17/evening/curiosity-hi-pm-fosbury-flop-high-jump-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Centered white high-jump crossbar goal frame, dual stadium floodlight towers on green turf with center circle, and coach character holding glowing lightbulb prop.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Bright daylight stadium arena featuring twin floodlight towers, white goal crossbar, green pitch markings, and coach holding glowing lightbulb.",
+      "characterFraming": "Speaker framed cleanly on left margin at x=-0.70 with zero phone bezel obstruction and grounded shadow.",
+      "captionLegibility": "Top badge JUMPING UNDER THE BAR and Hinglish subtitle jahan athlete bar have high contrast and yellow highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-ridicule",
+      "visiblePropsObserved": "Sunset twilight stadium arena with illuminated floodlight towers, white goal crossbar, and coach speaker with concerned reaction.",
+      "characterFraming": "Coach positioned cleanly at left safe margin with clear separation from the background crossbar.",
+      "captionLegibility": "Top badge THE WORLD LAUGHED and lower subtitle text render with crisp strokes and yellow active word.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-paradox",
+      "visiblePropsObserved": "Warm sunset stadium horizon with glowing sun orb, white high jump crossbar goal, and gesturing coach explaining center of mass.",
+      "characterFraming": "Character maintained in left third of 9:16 vertical canvas with clear headroom and grounded stance.",
+      "captionLegibility": "Top badge THE PHYSICS PARADOX and physics paradox subtitles show clear typography and sharp outlines.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-gold",
+      "visiblePropsObserved": "Dusk crimson stadium sky with twin illuminated floodlight beams, central white goal frame, and coach celebrating Olympic record.",
+      "characterFraming": "Speaker framed cleanly within vertical safe zones, zero clipping on mobile screen bezels.",
+      "captionLegibility": "Top badge 7 FEET 4 INCHES and record-breaking subtitles render with pristine contrast in lower third.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-legacy",
+      "visiblePropsObserved": "Golden divine sunset over athletic stadium field with twin floodlight masts, central crossbar goal, and confident coach character.",
+      "characterFraming": "Speaker grounded on left turf margin with excellent spacing from stadium goal and safe bottom margin.",
+      "captionLegibility": "Top badge TRUST THE SCIENCE and comment CTA subtitle ka hausla rakhte are razor sharp and fully readable.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "All five beats and standalone cover verified in pristine broadcast condition. High jump stadium environment, clean 9:16 margins, and zero banned audio."
+}

@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-12",
+  "audio": {
+    "bannedSfxSubstrings": ["shankh", "conch"],
+    "allowedSfxFiles": ["whoosh.wav", "ding.wav", "bow-twang.wav", "boom.wav"],
+    "notes": "Permanently banned shankh.wav per user feedback; use only subtle whoosh/ding/bow-twang/boom SFX."
+  },
+  "hooks": {
+    "requireCuriosityGapHook": true,
+    "requireHighStakesCuriosity": true,
+    "forbidDryAcademicTrivia": true,
+    "bannedHinglishFirstWords": ["ruko", "wait"],
+    "preferredHinglishOpeners": [
+      "Kya aapko pata hai",
+      "Kya apko pta hai",
+      "Kya aap jaante hain"
+    ],
+    "highStakesPillars": [
+      "extreme_danger_survival",
+      "mind_bending_illusion_paradox",
+      "underdog_impossible_invention",
+      "hidden_secret_or_deception"
+    ],
+    "rejectDateFirstOpeners": true,
+    "requireVisualHookBeat1": true,
+    "requireTextOverlayBeat1": true,
+    "textOverlayMaxWords": 8,
+    "bannedOpeningPatterns": [
+      "In this video",
+      "Today we",
+      "Have you ever wondered",
+      "Let me tell you",
+      "So basically"
+    ],
+    "requireMidScriptTeaser": true,
+    "midTeaserBeatRange": [3, 4],
+    "requireEndFollowCta": true,
+    "requireClosingCommentCta": true,
+    "preferredEnglishCommentCta": "Comment below!",
+    "preferredHinglishCommentCta": "Comment kijiye!",
+    "notes": "Curiosity topics and Beat 1 hooks must never be dry textbook lectures; they must frame real principles around high-stakes survival, shocking paradoxes, impossible underdog breakthroughs, or hidden deceptions."
+  },
+  "duration": {
+    "minBeats": 5,
+    "maxBeats": 9,
+    "targetMinSec": 45,
+    "targetIdealMaxSec": 60,
+    "hardMaxSec": 80,
+    "minWordsProduction": 92,
+    "maxWordsProduction": 195,
+    "estimatedWps": 2.35
+  },
+  "visuals": {
+    "defaultVisualEngine": "whatif",
+    "defaultCharacterModel": "enhanced",
+    "requireScriptDrivenSvgScenes": true,
+    "requireCharacterAttireAndPropAlignment": true,
+    "forbidAnachronisticPropsInAncientEpics": true,
+    "ancientEpicCategories": ["Ramayana", "Mahabharata"],
+    "modernPropKindsForbiddenInAncientEpics": [
+      "cannon_battery",
+      "rocket",
+      "atom_model",
+      "modern_ship",
+      "steam_locomotive",
+      "steel_truss_crane",
+      "gear_system"
+    ],
+    "modernCharPropsForbiddenInAncientEpics": [
+      "cannonball",
+      "tablet",
+      "flask",
+      "telescope"
+    ],
+    "modernRolesForbiddenInAncientEpics": [
+      "engineer",
+      "scientist",
+      "boss",
+      "naval_captain"
+    ],
+    "unmodeledPhysicalSubjects": [
+      "airplane",
+      "aircraft",
+      "jetliner",
+      "airliner",
+      "aeroplane",
+      "plane",
+      "jet",
+      "helicopter",
+      "submarine",
+      "car",
+      "automobile",
+      "tank",
+      "motorcycle",
+      "bicycle",
+      "smartphone",
+      "microscope",
+      "telescope",
+      "drone"
+    ],
+    "requireDomainMatchedHeroProps": true,
+    "requireScriptDrivenDiverseEnvironments": true,
+    "minDistinctEnvironments": 2,
+    "domainEnvironmentRequirements": {
+      "maritime": ["harbor_port", "ocean_coast", "shipyard_dock"],
+      "railway": ["railroad_tracks", "factory_industrial", "workshop_lab"],
+      "aviation": ["aviation_runway", "airport_hangar", "workshop_lab", "city_skyline"],
+      "space": ["space_cosmos", "science_lab", "control_room"],
+      "sports": ["stadium_arena"],
+      "subterranean": ["underground_mine", "canyon_gorge", "workshop_lab"],
+      "arctic": ["arctic_tundra"],
+      "desert": ["desert_dunes", "canyon_gorge"],
+      "medical": ["medical_clinic", "science_lab"],
+      "control_telemetry": ["control_room", "science_lab"]
+    }
+  },
+  "critic": {
+    "minScoreToApprove": 8,
+    "maxScoreWithoutIssuesCap": 9,
+    "requireAdversarialRevisionPass": true,
+    "minRound1Improvements": 2,
+    "forbidLightweightCriticModels": true,
+    "notes": "Round 1 Critic must identify >=2 actionable improvements and force a revised v2 manifest (changed SHA-256) before Round 2 Critic can approve."
+  },
+  "publishing": {
+    "youtubeSelfDeclaredMadeForKids": false,
+    "requireCriticApprovalBeforePublish": true,
+    "requireCleanupAfterPublish": true,
+    "sendCleanedFilesToRecycleBin": true
+  },
+  "engagement": {
+    "autoPostPinnedComment": true,
+    "autoPostFbComment": true,
+    "autoPostIgComment": true,
+    "commentDelaySeconds": 5
+  },
+  "seo": {
+    "youtube": {
+      "titleMaxChars": 100,
+      "requireKeywordInFirst5Words": true,
+      "minHashtags": 5,
+      "maxHashtags": 8
+    },
+    "instagram": {
+      "captionMaxChars": 2200,
+      "minHashtags": 15,
+      "maxHashtags": 20,
+      "requireHashtagTierMix": true
+    },
+    "facebook": {
+      "titleMaxChars": 80,
+      "requireShareCta": true,
+      "maxHashtags": 6
+    }
+  },
+  "tts": {
+    "preferredEnglishEngine": "kokoro",
+    "defaultEnglishVoice": "am_michael",
+    "fallbackEngine": "edge-tts"
+  }
+}

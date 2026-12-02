@@ -1,0 +1,115 @@
+{
+  "sceneId": "scene-01",
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "storyBasis": "The Sunk Cost Fallacy: Why Walking Away Is Your Greatest Asset. Panel 1: Water pitcher pouring liquid into cracked leaking wooden bucket; Panel 2: Battered sailing ship tossed in stormy ocean waves with heavy iron anchor jammed in undersea rock pinnacles; Panel 3: Classic mechanical balance scale with heavy sunk stone blocks weighing down left pan vs glowing golden spheres on right pan; Panel 4: Sharp steel shears cleanly cutting the anchor line while the freed vessel sails toward a rising sun.",
+  "sceneDurationMs": 45816,
+  "elements": [
+    {
+      "id": "step_1",
+      "label": "Water Pitcher Pouring into Cracked Bucket",
+      "sequence": 1,
+      "narrativeRole": "Counter-intuitive truth: pouring resources into failing venture wastes future",
+      "subtitle": "The time and money you poured into a failing project are gone forever. Clinging to a losing bet just to justify past effort only guarantees wasting your future.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 60,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 200,
+        "durationMs": 9265,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [160, 260],
+        "end": [760, 420],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_2",
+      "label": "Ship with Jammed Anchor in Jagged Undersea Rocks",
+      "sequence": 2,
+      "narrativeRole": "Physical visual metaphor: sea captain refusing to cut anchor rope during storm",
+      "subtitle": "Picture a ship captain whose heavy iron anchor is jammed in underwater rocks. As stormy waves flood the deck, he refuses to cut the rope because the anchor was expensive.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 510,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 9615,
+        "durationMs": 10055,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [440, 560],
+        "end": [720, 920],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_3",
+      "label": "Mechanical Balance Scale: Sunk Weights vs Future Value",
+      "sequence": 3,
+      "narrativeRole": "Schematic breakdown: economic marginal decision theory ignoring sunk past",
+      "subtitle": "Look at the balance scale. In economic decision theory, rational choice requires marginal benefit to exceed marginal cost, completely ignoring sunk past outlays. Stop paying twice for the same mistake.",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 980,
+        "width": 960,
+        "height": 450
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 19820,
+        "durationMs": 12987,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [200, 1220],
+        "end": [880, 1140],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "step_4",
+      "label": "Shears Cutting Anchor Line and Ship Sailing Free into Sunrise",
+      "sequence": 4,
+      "narrativeRole": "Actionable takeaway: cutting the line is highest ROI + closing CTA",
+      "subtitle": "Take a sharp pair of shears and cleanly cut the anchor line. When a path offers zero upside, walking away is your highest return on investment. Have you fallen into this trap? Comment below!",
+      "type": "structure",
+      "region": {
+        "x": 60,
+        "y": 1450,
+        "width": 960,
+        "height": 440
+      },
+      "reveal": {
+        "direction": "left_to_right",
+        "startMs": 32957,
+        "durationMs": 12359,
+        "maskPaddingPx": 16,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [240, 1680],
+        "end": [840, 1680],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

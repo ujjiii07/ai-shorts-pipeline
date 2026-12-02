@@ -1,0 +1,8 @@
+{
+  "lastChannel": "whatif-verse",
+  "lastRun": "2026-11-30T19:00:05.072353+05:30",
+  "status": "failed",
+  "details": {
+    "error": "Command '['C:\\\\Users\\\\ujjwa\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe', 'C:\\\\Files\\\\Python automation\\\\Videos\\\\scripts\\\\automation\\\\pipeline.py', '--channel', 'whatif-verse', '--slot', 'evening']' returned non-zero exit status 2."
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "episodeId": "sample-vasa-curiosity-warship",
+  "track": "curiosity",
+  "category": "history",
+  "topicTitle": "Why the Deadliest Warship Sank 20 Minutes After Launch",
+  "bgmMood": "curiosity-mystery",
+  "fps": 30,
+  "beats": [
+    {
+      "id": "beat-01-hook",
+      "environment": "harbor_port",
+      "skyMood": "daylight",
+      "camera": "wide_establishing",
+      "headlineBadge": "SANK IN 20 MINUTES?",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "worried",
+          "prop": "telescope",
+          "x": -0.72,
+          "y": 0,
+          "z": 1.85,
+          "facing": 1,
+          "scale": 0.68,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "warship_galleon",
+          "x": -0.24,
+          "y": -0.05,
+          "z": -3.5,
+          "scale": 0.72,
+          "rotYDeg": 66,
+          "action": "sail",
+          "accentColor": "#FACC15"
+        },
+        {
+          "kind": "story_banner",
+          "x": 0.78,
+          "y": 0,
+          "z": 1.85,
+          "scale": 0.42,
+          "rotYDeg": -14,
+          "action": "pulse",
+          "accentColor": "#0284C7",
+          "label": "64 CANNONS",
+          "subLabel": "ZERO SHOTS FIRED"
+        }
+      ],
+      "sfx": [
+        { "file": "whoosh.wav", "offsetProgress": 0.03, "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "beat-02-demand",
+      "environment": "royal_hall",
+      "skyMood": "sunset",
+      "camera": "two_shot_dialogue",
+      "headlineBadge": "THE KING'S DEMAND",
+      "characters": [
+        {
+          "id": "shipbuilder",
+          "role": "engineer",
+          "mood": "worried",
+          "prop": "scroll",
+          "x": -0.78,
+          "y": 0,
+          "z": 0.6,
+          "facing": 1,
+          "scale": 0.68,
+          "speaking": false,
+          "motion": "idle"
+        },
+        {
+          "id": "king",
+          "role": "royal_king",
+          "mood": "angry",
+          "prop": "cannonball",
+          "x": 0.78,
+          "y": 0,
+          "z": 0.6,
+          "facing": -1,
+          "scale": 0.7,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "cannon_battery",
+          "x": 0,
+          "y": 0,
+          "z": -1.45,
+          "scale": 0.88,
+          "rotYDeg": 12,
+          "action": "shake"
+        },
+        {
+          "kind": "palace_throne",
+          "x": 0,
+          "y": 0,
+          "z": -3.3,
+          "scale": 0.85,
+          "rotYDeg": 0,
+          "action": "static"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.14, "volume": 0.4 }
+      ]
+    },
+    {
+      "id": "beat-03-test",
+      "environment": "shipyard_dock",
+      "skyMood": "sunset",
+      "camera": "overhead_reveal",
+      "headlineBadge": "TERRIFYING SECRET TEST",
+      "characters": [
+        {
+          "id": "captain",
+          "role": "naval_captain",
+          "mood": "worried",
+          "prop": "none",
+          "x": 0.82,
+          "y": 0,
+          "z": 1.85,
+          "facing": -1,
+          "scale": 0.68,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "warship_galleon",
+          "x": -0.22,
+          "y": -0.05,
+          "z": -4.9,
+          "scale": 0.74,
+          "rotYDeg": 68,
+          "action": "tilt_test",
+          "accentColor": "#FACC15"
+        },
+        {
+          "kind": "balance_scale",
+          "x": -0.95,
+          "y": 0,
+          "z": 0.25,
+          "scale": 0.58,
+          "rotYDeg": 18,
+          "action": "tip_over",
+          "accentColor": "#EF4444"
+        }
+      ],
+      "sfx": [
+        { "file": "whoosh.wav", "offsetProgress": 0.08, "volume": 0.42 }
+      ]
+    },
+    {
+      "id": "beat-04-climax",
+      "environment": "ocean_coast",
+      "skyMood": "daylight",
+      "camera": "overhead_reveal",
+      "headlineBadge": "ONE ORDINARY GUST",
+      "shakeAmount": 0.45,
+      "characters": [],
+      "props": [
+        {
+          "kind": "warship_galleon",
+          "x": -0.24,
+          "y": -0.05,
+          "z": -4.3,
+          "scale": 0.74,
+          "rotYDeg": 62,
+          "action": "sink",
+          "accentColor": "#FACC15"
+        }
+      ],
+      "sfx": [
+        { "file": "boom.wav", "offsetProgress": 0.28, "volume": 0.52 }
+      ]
+    },
+    {
+      "id": "beat-05-twist",
+      "environment": "harbor_port",
+      "skyMood": "dusk_crimson",
+      "camera": "wide_establishing",
+      "headlineBadge": "SPEAK UP OR SINK?",
+      "characters": [
+        {
+          "id": "engineer",
+          "role": "engineer",
+          "mood": "neutral",
+          "prop": "scroll",
+          "x": 0.82,
+          "y": 0,
+          "z": 1.9,
+          "facing": -1,
+          "scale": 0.68,
+          "speaking": true,
+          "motion": "idle"
+        }
+      ],
+      "props": [
+        {
+          "kind": "warship_galleon",
+          "x": -0.38,
+          "y": -0.05,
+          "z": -3.7,
+          "scale": 0.7,
+          "rotYDeg": 66,
+          "action": "submerged",
+          "accentColor": "#38BDF8"
+        }
+      ],
+      "sfx": [
+        { "file": "ding.wav", "offsetProgress": 0.12, "volume": 0.42 }
+      ]
+    }
+  ],
+  "variants": {
+    "en": {
+      "coverHeadline": "WHY THIS WARSHIP SANK IN 20 MINUTES",
+      "coverHighlightWords": ["WARSHIP", "SANK"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Wait—", "spoken": "Wait," },
+            { "display": "why", "spoken": "why" },
+            { "display": "would", "spoken": "would", "pageBreakAfter": true },
+            { "display": "the", "spoken": "the" },
+            { "display": "deadliest", "spoken": "deadliest" },
+            { "display": "warship", "spoken": "warship", "pageBreakAfter": true },
+            { "display": "on", "spoken": "on" },
+            { "display": "earth", "spoken": "earth" },
+            { "display": "sink", "spoken": "sink", "pageBreakAfter": true },
+            { "display": "twenty", "spoken": "twenty" },
+            { "display": "minutes", "spoken": "minutes" },
+            { "display": "after", "spoken": "after", "pageBreakAfter": true },
+            { "display": "launch,", "spoken": "launch," },
+            { "display": "before", "spoken": "before" },
+            { "display": "firing", "spoken": "firing", "pageBreakAfter": true },
+            { "display": "one", "spoken": "one" },
+            { "display": "shot?", "spoken": "shot?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Because", "spoken": "Because" },
+            { "display": "Sweden's", "spoken": "Sweden's" },
+            { "display": "king", "spoken": "king", "pageBreakAfter": true },
+            { "display": "demanded", "spoken": "demanded" },
+            { "display": "two", "spoken": "two" },
+            { "display": "heavy", "spoken": "heavy", "pageBreakAfter": true },
+            { "display": "bronze", "spoken": "bronze" },
+            { "display": "cannon", "spoken": "cannon" },
+            { "display": "decks", "spoken": "decks", "pageBreakAfter": true },
+            { "display": "on", "spoken": "on" },
+            { "display": "one", "spoken": "one" },
+            { "display": "narrow", "spoken": "narrow", "pageBreakAfter": true },
+            { "display": "hull.", "spoken": "hull." }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "When", "spoken": "When" },
+            { "display": "thirty", "spoken": "thirty" },
+            { "display": "sailors", "spoken": "sailors", "pageBreakAfter": true },
+            { "display": "ran", "spoken": "ran" },
+            { "display": "across", "spoken": "across" },
+            { "display": "deck,", "spoken": "deck,", "pageBreakAfter": true },
+            { "display": "Vasa", "spoken": "Vasa" },
+            { "display": "rolled", "spoken": "rolled" },
+            { "display": "so", "spoken": "so", "pageBreakAfter": true },
+            { "display": "violently", "spoken": "violently" },
+            { "display": "they", "spoken": "they" },
+            { "display": "halted", "spoken": "halted", "pageBreakAfter": true },
+            { "display": "the", "spoken": "the" },
+            { "display": "test!", "spoken": "test!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Nobody", "spoken": "Nobody" },
+            { "display": "dared", "spoken": "dared" },
+            { "display": "tell", "spoken": "tell", "pageBreakAfter": true },
+            { "display": "the", "spoken": "the" },
+            { "display": "king", "spoken": "king" },
+            { "display": "no.", "spoken": "no.", "pageBreakAfter": true },
+            { "display": "One", "spoken": "One" },
+            { "display": "ordinary", "spoken": "ordinary" },
+            { "display": "breeze", "spoken": "breeze", "pageBreakAfter": true },
+            { "display": "poured", "spoken": "poured" },
+            { "display": "sea", "spoken": "sea" },
+            { "display": "through", "spoken": "through", "pageBreakAfter": true },
+            { "display": "her", "spoken": "her" },
+            { "display": "open", "spoken": "open" },
+            { "display": "gun", "spoken": "gun" },
+            { "display": "ports!", "spoken": "ports!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Centuries", "spoken": "Centuries" },
+            { "display": "in", "spoken": "in" },
+            { "display": "freezing", "spoken": "freezing", "pageBreakAfter": true },
+            { "display": "mud", "spoken": "mud" },
+            { "display": "kept", "spoken": "kept" },
+            { "display": "her", "spoken": "her", "pageBreakAfter": true },
+            { "display": "intact", "spoken": "intact" },
+            { "display": "as", "spoken": "as" },
+            { "display": "a", "spoken": "a" },
+            { "display": "warning.", "spoken": "warning.", "pageBreakAfter": true },
+            { "display": "Would", "spoken": "Would" },
+            { "display": "you", "spoken": "you" },
+            { "display": "have", "spoken": "have", "pageBreakAfter": true },
+            { "display": "told", "spoken": "told" },
+            { "display": "the", "spoken": "the" },
+            { "display": "king", "spoken": "king" },
+            { "display": "no?", "spoken": "no?", "pageBreakAfter": true },
+            { "display": "Comment", "spoken": "Comment" },
+            { "display": "below!", "spoken": "below!" }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "Why Would the Deadliest Warship Sink in 20 Minutes? (Zero Shots Fired)",
+          "description": "Sweden's 64-gun warship Vasa looked invincible in 1628—so why did one light breeze sink her twenty minutes into her maiden voyage?",
+          "hashtags": ["#Shorts", "#HistoryFacts", "#Engineering", "#VasaShip", "#NavalHistory"]
+        },
+        "instagram": {
+          "title": "Why the Deadliest Warship Sank in 20 Minutes",
+          "description": "She failed a terrifying secret stability test, yet nobody dared tell the king no.",
+          "hashtags": ["#history", "#engineering", "#shipwreck", "#vasa", "#reels"]
+        },
+        "facebook": {
+          "title": "Why Did One Gust Sink Sweden's Greatest Warship?",
+          "description": "The wild engineering flaw behind the 1628 Vasa disaster—and why speaking truth to power matters.",
+          "hashtags": ["#History", "#EngineeringFail", "#Vasa", "#DidYouKnow"]
+        }
+      }
+    },
+    "hinglish": {
+      "coverHeadline": "KYUN DOOBA YEH KHATARNAK JAHAAZ?",
+      "coverHighlightWords": ["DOOBA", "JAHAAZ"],
+      "cues": [
+        {
+          "tokens": [
+            { "display": "Kya", "spoken": "क्या" },
+            { "display": "aapko", "spoken": "आपको" },
+            { "display": "pata", "spoken": "पता" },
+            { "display": "hai,", "spoken": "है,", "pageBreakAfter": true },
+            { "display": "duniya", "spoken": "दुनिया" },
+            { "display": "ka", "spoken": "का", "pageBreakAfter": true },
+            { "display": "sabse", "spoken": "सबसे" },
+            { "display": "khatarnak", "spoken": "ख़तरनाक" },
+            { "display": "jahaaz", "spoken": "जहाज़", "pageBreakAfter": true },
+            { "display": "bees", "spoken": "बीस" },
+            { "display": "minute", "spoken": "मिनट" },
+            { "display": "mein", "spoken": "में", "pageBreakAfter": true },
+            { "display": "kyun", "spoken": "क्यों" },
+            { "display": "doob", "spoken": "डूब" },
+            { "display": "gaya,", "spoken": "गया,", "pageBreakAfter": true },
+            { "display": "bina", "spoken": "बिना" },
+            { "display": "ek", "spoken": "एक" },
+            { "display": "goli", "spoken": "गोली" },
+            { "display": "chale?", "spoken": "चले?" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Kyunki", "spoken": "क्योंकि" },
+            { "display": "Sweden", "spoken": "स्वीडन" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "raja", "spoken": "राजा" },
+            { "display": "ne", "spoken": "ने" },
+            { "display": "zidd", "spoken": "ज़िद्द", "pageBreakAfter": true },
+            { "display": "mein", "spoken": "में" },
+            { "display": "ek", "spoken": "एक" },
+            { "display": "patle", "spoken": "पतले", "pageBreakAfter": true },
+            { "display": "jahaaz", "spoken": "जहाज़" },
+            { "display": "par", "spoken": "पर" },
+            { "display": "do", "spoken": "दो", "pageBreakAfter": true },
+            { "display": "bhaari", "spoken": "भारी" },
+            { "display": "gun", "spoken": "गन" },
+            { "display": "decks", "spoken": "डेक्स", "pageBreakAfter": true },
+            { "display": "laga", "spoken": "लगा" },
+            { "display": "diye.", "spoken": "दिए।" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Jab", "spoken": "जब" },
+            { "display": "tees", "spoken": "तीस" },
+            { "display": "sailors", "spoken": "सेलर्स", "pageBreakAfter": true },
+            { "display": "ne", "spoken": "ने" },
+            { "display": "daudkar", "spoken": "दौड़कर" },
+            { "display": "balance", "spoken": "बैलेंस", "pageBreakAfter": true },
+            { "display": "check", "spoken": "चेक" },
+            { "display": "kiya,", "spoken": "किया," },
+            { "display": "jahaaz", "spoken": "जहाज़", "pageBreakAfter": true },
+            { "display": "itna", "spoken": "इतना" },
+            { "display": "jhuka", "spoken": "झुका" },
+            { "display": "ki", "spoken": "कि", "pageBreakAfter": true },
+            { "display": "dar", "spoken": "डर" },
+            { "display": "se", "spoken": "से" },
+            { "display": "test", "spoken": "टेस्ट", "pageBreakAfter": true },
+            { "display": "rokna", "spoken": "रोकना" },
+            { "display": "pada!", "spoken": "पड़ा!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Par", "spoken": "पर" },
+            { "display": "raja", "spoken": "राजा" },
+            { "display": "ko", "spoken": "को", "pageBreakAfter": true },
+            { "display": "mana", "spoken": "मना" },
+            { "display": "kaun", "spoken": "कौन" },
+            { "display": "karta?", "spoken": "करता?", "pageBreakAfter": true },
+            { "display": "Ek", "spoken": "एक" },
+            { "display": "hawa", "spoken": "हवा" },
+            { "display": "ke", "spoken": "के", "pageBreakAfter": true },
+            { "display": "jhonke", "spoken": "झोंके" },
+            { "display": "ne", "spoken": "ने" },
+            { "display": "samundar", "spoken": "समंदर", "pageBreakAfter": true },
+            { "display": "khule", "spoken": "खुले" },
+            { "display": "gun", "spoken": "गन" },
+            { "display": "ports", "spoken": "पोर्ट्स", "pageBreakAfter": true },
+            { "display": "mein", "spoken": "में" },
+            { "display": "bhar", "spoken": "भर" },
+            { "display": "diya!", "spoken": "दिया!" }
+          ]
+        },
+        {
+          "tokens": [
+            { "display": "Sadiyon", "spoken": "सदियों" },
+            { "display": "tak", "spoken": "तक" },
+            { "display": "thande", "spoken": "ठंडे", "pageBreakAfter": true },
+            { "display": "kichad", "spoken": "कीचड़" },
+            { "display": "ne", "spoken": "ने" },
+            { "display": "ise", "spoken": "इसे", "pageBreakAfter": true },
+            { "display": "saboot", "spoken": "सबूत" },
+            { "display": "ki", "spoken": "की" },
+            { "display": "tarah", "spoken": "तरह", "pageBreakAfter": true },
+            { "display": "bachaya.", "spoken": "बचाया।" },
+            { "display": "Kya", "spoken": "क्या" },
+            { "display": "aap", "spoken": "आप", "pageBreakAfter": true },
+            { "display": "raja", "spoken": "राजा" },
+            { "display": "ko", "spoken": "को" },
+            { "display": "sach", "spoken": "सच", "pageBreakAfter": true },
+            { "display": "batate?", "spoken": "बताते?", "pageBreakAfter": true },
+            { "display": "Comment", "spoken": "कमेंट" },
+            { "display": "kijiye!", "spoken": "कीजिए!" }
+          ]
+        }
+      ],
+      "seo": {
+        "youtube": {
+          "title": "Duniya Ka Sabse Khatarnak Jahaaz 20 Minute Mein Kaise Doob Gaya?",
+          "description": "Bina ek bhi goli chale 64 topon wala Vasa jahaaz pehli hi yatra mein samundar mein samaya! Jaaniye raja ki ek galti ka raaz.",
+          "hashtags": ["#Shorts", "#HistoryHindi", "#EngineeringHindi", "#VasaShip", "#FactsHindi"]
+        },
+        "instagram": {
+          "title": "Kyun Dooba Vasa Warship 20 Minute Mein?",
+          "description": "Test mein hi fail ho gaya tha jahaaz, par raja ke darr se kisi ne sach nahi bola!",
+          "hashtags": ["#hinglish", "#historyfacts", "#engineering", "#vasaship", "#reelsindia"]
+        },
+        "facebook": {
+          "title": "Ek Choti Hawa Aur Doob Gaya Sabse Bada Jahaaz!",
+          "description": "1628 ke Vasa warship ki asli engineering mystery aur shock kar dene wala sach.",
+          "hashtags": ["#HistoryHindi", "#ScienceFacts", "#VasaWarship", "#Reels"]
+        }
+      }
+    }
+  }
+}

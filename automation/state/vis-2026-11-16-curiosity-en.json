@@ -1,0 +1,82 @@
+{
+  "round": 1,
+  "mp4Sha256": "9d7f48322e15ef036a2c04da5176ed25d831b8769ae8d645c12c9d4adcb7c5c6",
+  "propsSha256": "e0eb8f4073815a02ffafb5da68369a2bd3a7f9544649a029b0bac954f8f8b802",
+  "episodeSha256": "970f191ee9179a3d56df4369250c2c91c46bbf626d1344317e2ec7a9e84b2a6f",
+  "reviewerRole": "visual-qa-adversarial-critic",
+  "reviewerModel": "pro",
+  "scores": {
+    "propFidelity": 9,
+    "framingAndComposition": 9,
+    "captionReadability": 9,
+    "visualSenseScore": 9
+  },
+  "sfxVerification": {
+    "observedSfxCues": [
+      "auto-audio/sfx/boom.wav",
+      "auto-audio/sfx/ding.wav",
+      "auto-audio/sfx/whoosh.wav"
+    ],
+    "bannedSfxFound": false,
+    "notes": "Audited all 3 SFX cues in props.json; only allowed standard sounds (whoosh, ding, boom) are present. Zero shankh or conch audio detected."
+  },
+  "coverInspection": {
+    "imagePath": "out/daily/2026-11-16/morning/curiosity-en-am-cold-welding-space-vacuum-cover.png",
+    "headlineReadable": true,
+    "visibleObjectsObserved": "Glowing central celestial halo sphere, stylized sailing ship silhouette, and centered scientist explorer character with glasses and sash.",
+    "issues": []
+  },
+  "beatInspections": [
+    {
+      "beatIndex": 1,
+      "beatId": "beat-01-hook",
+      "visiblePropsObserved": "Rendered pulsing blue atom model at right, background space rocket silhouette, and glowing central cosmic star.",
+      "characterFraming": "Scientist character is cleanly framed at bottom center with clear vertical margin clearance and grounded shadow.",
+      "captionLegibility": "Opening question captions are high contrast and legible with active word highlighted in bright yellow.",
+      "defects": []
+    },
+    {
+      "beatIndex": 2,
+      "beatId": "beat-02-vacuum-clash",
+      "visiblePropsObserved": "Rendered spinning golden-yellow gear system in center with starry cosmos background and radiant central star.",
+      "characterFraming": "Dual character staging with worried engineer on left and animated scientist speaking on right with good spacing.",
+      "captionLegibility": "Cold welding definition captions are crisp with bold font and yellow highlighted active keyword.",
+      "defects": []
+    },
+    {
+      "beatIndex": 3,
+      "beatId": "beat-03-atomic-secret",
+      "visiblePropsObserved": "Spinning Earth globe prop rendered at right and pulsing green atomic model on deep space backdrop.",
+      "characterFraming": "Scientist character positioned at center-left with ample headroom and unobstructed speaker stance.",
+      "captionLegibility": "Microscopic oxide layer narration displayed with high contrast and yellow active word highlight.",
+      "defects": []
+    },
+    {
+      "beatIndex": 4,
+      "beatId": "beat-04-satellite-crisis",
+      "visiblePropsObserved": "Tilted shaking rocket spacecraft model at left and red-accented locked gear mechanism at right.",
+      "characterFraming": "Worried engineer character in distressed expression framed cleanly within 9:16 safe zones.",
+      "captionLegibility": "Disaster warning captions are centered above safe margin with high readability.",
+      "defects": []
+    },
+    {
+      "beatIndex": 5,
+      "beatId": "beat-05-golden-solution",
+      "visiblePropsObserved": "Spinning amber-gold gear system paired with pulsing Gold Coating Solution story banner.",
+      "characterFraming": "Engineer speaker framed solidly with proper margin boundaries and zero character overlap.",
+      "captionLegibility": "Spacecraft mechanism gold coating explanation rendered with bold legible captions.",
+      "defects": []
+    },
+    {
+      "beatIndex": 6,
+      "beatId": "beat-06-cta",
+      "visiblePropsObserved": "Spinning blue Earth globe prop and pulsing cyan atomic model under celestial cosmic lighting.",
+      "characterFraming": "Serene scientist character centered at bottom right with clear margins and no UI overlap.",
+      "captionLegibility": "Final dilemma question and Comment below! call to action are cleanly legible in bottom safe zone.",
+      "defects": []
+    }
+  ],
+  "issuesFound": [],
+  "decision": "approve",
+  "summary": "Pristine English curiosity reel render with sharp cover typography, clear 9:16 speaker margins, high-contrast yellow captions, and verified zero shankh audio."
+}
